@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "source": "cv-builder.html template buttons lines 515-520 + CSS classes cv-tpl-* lines 61-66",
+    "appVersion": "round 31 / publish 19",
+    "extracted": "2026-11-30"
+  },
+  "templates": [
+    {
+      "id": "classic",
+      "en": "Classic",
+      "ar": "كلاسيكي",
+      "descEn": "Navy headings, single column",
+      "descAr": "عناوين كحلية، عمود واحد",
+      "cssClass": "cv-tpl-classic"
+    },
+    {
+      "id": "modern",
+      "en": "Modern",
+      "ar": "عصري",
+      "descEn": "Teal headings, single column",
+      "descAr": "عناوين تركوازية، عمود واحد",
+      "cssClass": "cv-tpl-modern"
+    },
+    {
+      "id": "minimal",
+      "en": "Minimal",
+      "ar": "بسيط",
+      "descEn": "Plain black, maximum ATS safety",
+      "descAr": "أسود بسيط، أقصى أمان لـ ATS",
+      "cssClass": "cv-tpl-minimal"
+    },
+    {
+      "id": "ats",
+      "en": "ATS Plain",
+      "ar": "بسيط (ATS)",
+      "descEn": "The safest layout for online applications",
+      "descAr": "أأمن تنسيق للتقديم أونلاين",
+      "cssClass": "cv-tpl-ats"
+    },
+    {
+      "id": "gulf",
+      "en": "Gulf (2 pages)",
+      "ar": "الخليج (صفحتان)",
+      "descEn": "Nationality, visa status & availability up front",
+      "descAr": "الجنسية وحالة التأشيرة والتوفر في الأعلى",
+      "cssClass": "cv-tpl-gulf"
+    },
+    {
+      "id": "elegant",
+      "en": "Elegant",
+      "ar": "أنيق",
+      "descEn": "Serif headings, single column",
+      "descAr": "عناوين Serif، عمود واحد",
+      "cssClass": "cv-tpl-elegant"
+    }
+  ],
+  "siteDiff": {
+    "siteTemplates": [
+      {
+        "id": "ats",
+        "en": "ATS (default)",
+        "ar": "ATS (الافتراضي)",
+        "d": "Single column, safest for parsers"
+      },
+      {
+        "id": "classic",
+        "en": "Classic",
+        "ar": "كلاسيكي",
+        "d": "Serif headings, timeless"
+      },
+      {
+        "id": "modern",
+        "en": "Modern",
+        "ar": "عصري",
+        "d": "Navy top bar, gold accents"
+      },
+      {
+        "id": "minimal",
+        "en": "Minimal",
+        "ar": "بسيط",
+        "d": "Clean, lots of white space"
+      },
+      {
+        "id": "gulf",
+        "en": "Gulf",
+        "ar": "خليجي",
+        "d": "Nationality, visa & availability shown"
+      },
+      {
+        "id": "elegant",
+        "en": "Elegant",
+        "ar": "أنيق",
+        "d": "Serif, italic headings"
+      }
+    ],
+    "note": "Site has the same 6 template ids but different order (ATS first, as default) and different descriptions; app order is classic, modern, minimal, ats, gulf, elegant. App wins on conflicts: descriptions below are the app canonical ones."
+  }
+}

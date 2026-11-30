@@ -1,0 +1,537 @@
+{
+  "meta": {
+    "source": "cv-builder.html CVB_LIBRARY lines 1601-1611 + CVB_TITLE_EQ + CVB_ALTS + CVB_KEYWORDS line 699",
+    "appVersion": "round 31 / publish 19",
+    "extracted": "2026-11-30",
+    "counts": {
+      "titlesIT": 20,
+      "titlesGeneral": 13,
+      "titlesExperienced": 2,
+      "titlesTotal": 35,
+      "keywords": 47
+    }
+  },
+  "titles": {
+    "it": [
+      "IT Support Specialist",
+      "Help Desk Technician",
+      "Desktop Support Technician",
+      "Technical Support Specialist",
+      "IT Technician",
+      "Service Desk Analyst",
+      "NOC Technician",
+      "Network Technician",
+      "Junior Systems Administrator",
+      "Junior Network Engineer",
+      "Application Support Analyst",
+      "Computer Support Specialist",
+      "IT Operations Coordinator",
+      "Cloud Support Associate",
+      "BPO Technical Support Agent",
+      "Customer Support Specialist (IT)",
+      "Field Support Technician",
+      "Junior Cybersecurity Analyst",
+      "Junior Data Analyst",
+      "QA Tester / Junior QA Analyst"
+    ],
+    "general": [
+      "Administrative Assistant",
+      "Data Entry Clerk",
+      "Customer Service Representative",
+      "Sales Associate",
+      "Marketing Assistant",
+      "Human Resources Assistant",
+      "Junior Accountant",
+      "Office Assistant",
+      "Receptionist",
+      "Logistics Coordinator Assistant",
+      "Procurement Assistant",
+      "Banking Customer Service Representative",
+      "Call Center Agent"
+    ],
+    "experienced": [
+      "Network Administrator",
+      "System Administrator"
+    ],
+    "all": [
+      "IT Support Specialist",
+      "Help Desk Technician",
+      "Desktop Support Technician",
+      "Technical Support Specialist",
+      "IT Technician",
+      "Service Desk Analyst",
+      "NOC Technician",
+      "Network Technician",
+      "Junior Systems Administrator",
+      "Junior Network Engineer",
+      "Application Support Analyst",
+      "Computer Support Specialist",
+      "IT Operations Coordinator",
+      "Cloud Support Associate",
+      "BPO Technical Support Agent",
+      "Customer Support Specialist (IT)",
+      "Field Support Technician",
+      "Junior Cybersecurity Analyst",
+      "Junior Data Analyst",
+      "QA Tester / Junior QA Analyst",
+      "Administrative Assistant",
+      "Data Entry Clerk",
+      "Customer Service Representative",
+      "Sales Associate",
+      "Marketing Assistant",
+      "Human Resources Assistant",
+      "Junior Accountant",
+      "Office Assistant",
+      "Receptionist",
+      "Logistics Coordinator Assistant",
+      "Procurement Assistant",
+      "Banking Customer Service Representative",
+      "Call Center Agent",
+      "Network Administrator",
+      "System Administrator"
+    ]
+  },
+  "titleEquivalents": {
+    "it support specialist": {
+      "ar": "أخصائي دعم تقنية المعلومات",
+      "it": "Tecnico di supporto IT",
+      "fr": "Spécialiste du support informatique",
+      "es": "Especialista en soporte de TI",
+      "de": "IT-Support-Spezialist",
+      "tr": "BT Destek Uzmanı"
+    },
+    "help desk technician": {
+      "ar": "فني مكتب المساعدة",
+      "it": "Tecnico help desk",
+      "fr": "Technicien help desk",
+      "es": "Técnico de mesa de ayuda",
+      "de": "Helpdesk-Techniker",
+      "tr": "Yardım Masası Teknisyeni"
+    },
+    "desktop support technician": {
+      "ar": "فني دعم أجهزة سطح المكتب",
+      "it": "Tecnico di supporto desktop",
+      "fr": "Technicien support poste de travail",
+      "es": "Técnico de soporte de escritorio",
+      "de": "Desktop-Support-Techniker",
+      "tr": "Masaüstü Destek Teknisyeni"
+    },
+    "technical support specialist": {
+      "ar": "أخصائي الدعم الفني",
+      "it": "Specialista di supporto tecnico",
+      "fr": "Spécialiste du support technique",
+      "es": "Especialista en soporte técnico",
+      "de": "Spezialist für technischen Support",
+      "tr": "Teknik Destek Uzmanı"
+    },
+    "it technician": {
+      "ar": "فني تقنية معلومات",
+      "it": "Tecnico IT",
+      "fr": "Technicien informatique",
+      "es": "Técnico de TI",
+      "de": "IT-Techniker",
+      "tr": "BT Teknisyeni"
+    },
+    "service desk analyst": {
+      "ar": "محلل مكتب الخدمة",
+      "it": "Analista service desk",
+      "fr": "Analyste centre de services",
+      "es": "Analista de mesa de servicio",
+      "de": "Servicedesk-Analyst",
+      "tr": "Hizmet Masası Analisti"
+    },
+    "noc technician": {
+      "ar": "فني مركز عمليات الشبكة",
+      "it": "Tecnico NOC",
+      "fr": "Technicien NOC",
+      "es": "Técnico de NOC",
+      "de": "NOC-Techniker",
+      "tr": "NOC Teknisyeni"
+    },
+    "network technician": {
+      "ar": "فني شبكات",
+      "it": "Tecnico di rete",
+      "fr": "Technicien réseau",
+      "es": "Técnico de redes",
+      "de": "Netzwerktechniker",
+      "tr": "Ağ Teknisyeni"
+    },
+    "junior systems administrator": {
+      "ar": "مدير أنظمة مبتدئ",
+      "it": "Amministratore di sistemi junior",
+      "fr": "Administrateur systèmes junior",
+      "es": "Administrador de sistemas júnior",
+      "de": "Junior-Systemadministrator",
+      "tr": "Kıdemsiz Sistem Yöneticisi"
+    },
+    "junior network engineer": {
+      "ar": "مهندس شبكات مبتدئ",
+      "it": "Ingegnere di rete junior",
+      "fr": "Ingénieur réseau junior",
+      "es": "Ingeniero de redes júnior",
+      "de": "Junior-Netzwerkingenieur",
+      "tr": "Kıdemsiz Ağ Mühendisi"
+    },
+    "application support analyst": {
+      "ar": "محلل دعم التطبيقات",
+      "it": "Analista di supporto applicativo",
+      "fr": "Analyste support applicatif",
+      "es": "Analista de soporte de aplicaciones",
+      "de": "Application-Support-Analyst",
+      "tr": "Uygulama Destek Analisti"
+    },
+    "computer support specialist": {
+      "ar": "أخصائي دعم الحاسوب",
+      "it": "Specialista di supporto informatico",
+      "fr": "Spécialiste du support informatique",
+      "es": "Especialista en soporte informático",
+      "de": "Computersupport-Spezialist",
+      "tr": "Bilgisayar Destek Uzmanı"
+    },
+    "it operations coordinator": {
+      "ar": "منسق عمليات تقنية المعلومات",
+      "it": "Coordinatore delle operazioni IT",
+      "fr": "Coordinateur des opérations informatiques",
+      "es": "Coordinador de operaciones de TI",
+      "de": "IT-Betriebskoordinator",
+      "tr": "BT Operasyon Koordinatörü"
+    },
+    "cloud support associate": {
+      "ar": "مساعد دعم سحابي",
+      "it": "Associato di supporto cloud",
+      "fr": "Associé support cloud",
+      "es": "Asociado de soporte en la nube",
+      "de": "Cloud-Support-Mitarbeiter",
+      "tr": "Bulut Destek Uzmanı"
+    },
+    "bpo technical support agent": {
+      "ar": "وكيل دعم فني (BPO)",
+      "it": "Agente di supporto tecnico BPO",
+      "fr": "Agent de support technique BPO",
+      "es": "Agente de soporte técnico BPO",
+      "de": "Technischer Support-Agent (BPO)",
+      "tr": "BPO Teknik Destek Temsilcisi"
+    },
+    "customer support specialist (it)": {
+      "ar": "أخصائي دعم عملاء (تقنية)",
+      "it": "Specialista di supporto clienti (IT)",
+      "fr": "Spécialiste du support client (informatique)",
+      "es": "Especialista en atención al cliente (TI)",
+      "de": "Kundensupport-Spezialist (IT)",
+      "tr": "Müşteri Destek Uzmanı (BT)"
+    },
+    "field support technician": {
+      "ar": "فني دعم ميداني",
+      "it": "Tecnico di supporto sul campo",
+      "fr": "Technicien support terrain",
+      "es": "Técnico de soporte de campo",
+      "de": "Field-Support-Techniker",
+      "tr": "Saha Destek Teknisyeni"
+    },
+    "junior cybersecurity analyst": {
+      "ar": "محلل أمن سيبراني مبتدئ",
+      "it": "Analista junior di sicurezza informatica",
+      "fr": "Analyste junior en cybersécurité",
+      "es": "Analista júnior de ciberseguridad",
+      "de": "Junior-Cybersicherheitsanalyst",
+      "tr": "Kıdemsiz Siber Güvenlik Analisti"
+    },
+    "junior data analyst": {
+      "ar": "محلل بيانات مبتدئ",
+      "it": "Analista dati junior",
+      "fr": "Analyste de données junior",
+      "es": "Analista de datos júnior",
+      "de": "Junior-Datenanalyst",
+      "tr": "Kıdemsiz Veri Analisti"
+    },
+    "qa tester / junior qa analyst": {
+      "ar": "مختبِر جودة مبتدئ",
+      "it": "Tester QA junior",
+      "fr": "Testeur QA junior",
+      "es": "Probador QA júnior",
+      "de": "Junior-QA-Tester",
+      "tr": "Kıdemsiz QA Test Uzmanı"
+    },
+    "administrative assistant": {
+      "ar": "مساعد إداري",
+      "it": "Assistente amministrativo",
+      "fr": "Assistant administratif",
+      "es": "Asistente administrativo",
+      "de": "Verwaltungsassistent",
+      "tr": "İdari Asistan"
+    },
+    "data entry clerk": {
+      "ar": "موظف إدخال بيانات",
+      "it": "Addetto all'inserimento dati",
+      "fr": "Employé de saisie de données",
+      "es": "Empleado de entrada de datos",
+      "de": "Datenerfasser",
+      "tr": "Veri Giriş Elemanı"
+    },
+    "customer service representative": {
+      "ar": "ممثل خدمة عملاء",
+      "it": "Addetto al servizio clienti",
+      "fr": "Représentant du service client",
+      "es": "Representante de atención al cliente",
+      "de": "Kundendienstmitarbeiter",
+      "tr": "Müşteri Hizmetleri Temsilcisi"
+    },
+    "sales associate": {
+      "ar": "مساعد مبيعات",
+      "it": "Addetto alle vendite",
+      "fr": "Vendeur",
+      "es": "Asociado de ventas",
+      "de": "Verkaufsmitarbeiter",
+      "tr": "Satış Danışmanı"
+    },
+    "marketing assistant": {
+      "ar": "مساعد تسويق",
+      "it": "Assistente marketing",
+      "fr": "Assistant marketing",
+      "es": "Asistente de marketing",
+      "de": "Marketingassistent",
+      "tr": "Pazarlama Asistanı"
+    },
+    "human resources assistant": {
+      "ar": "مساعد موارد بشرية",
+      "it": "Assistente risorse umane",
+      "fr": "Assistant ressources humaines",
+      "es": "Asistente de recursos humanos",
+      "de": "Personalassistent",
+      "tr": "İnsan Kaynakları Asistanı"
+    },
+    "junior accountant": {
+      "ar": "محاسب مبتدئ",
+      "it": "Contabile junior",
+      "fr": "Comptable junior",
+      "es": "Contable júnior",
+      "de": "Junior-Buchhalter",
+      "tr": "Kıdemsiz Muhasebeci"
+    },
+    "office assistant": {
+      "ar": "مساعد مكتبي",
+      "it": "Assistente d'ufficio",
+      "fr": "Assistant de bureau",
+      "es": "Asistente de oficina",
+      "de": "Büroassistent",
+      "tr": "Ofis Asistanı"
+    },
+    "receptionist": {
+      "ar": "موظف استقبال",
+      "it": "Addetto alla reception",
+      "fr": "Réceptionniste",
+      "es": "Recepcionista",
+      "de": "Rezeptionist",
+      "tr": "Resepsiyonist"
+    },
+    "logistics coordinator assistant": {
+      "ar": "مساعد منسق لوجستيات",
+      "it": "Assistente coordinatore logistico",
+      "fr": "Assistant coordinateur logistique",
+      "es": "Asistente de coordinador de logística",
+      "de": "Assistent des Logistikkoordinators",
+      "tr": "Lojistik Koordinatör Asistanı"
+    },
+    "procurement assistant": {
+      "ar": "مساعد مشتريات",
+      "it": "Assistente acquisti",
+      "fr": "Assistant achats",
+      "es": "Asistente de compras",
+      "de": "Einkaufsassistent",
+      "tr": "Satın Alma Asistanı"
+    },
+    "banking customer service representative": {
+      "ar": "ممثل خدمة عملاء بنكية",
+      "it": "Addetto al servizio clienti bancario",
+      "fr": "Représentant du service client bancaire",
+      "es": "Representante de atención al cliente bancario",
+      "de": "Bankkundendienstmitarbeiter",
+      "tr": "Banka Müşteri Hizmetleri Temsilcisi"
+    },
+    "call center agent": {
+      "ar": "وكيل مركز اتصال",
+      "it": "Operatore di call center",
+      "fr": "Agent de centre d'appels",
+      "es": "Agente de centro de llamadas",
+      "de": "Callcenter-Agent",
+      "tr": "Çağrı Merkezi Temsilcisi"
+    },
+    "network administrator": {
+      "ar": "مدير شبكات",
+      "it": "Amministratore di rete",
+      "fr": "Administrateur réseau",
+      "es": "Administrador de red",
+      "de": "Netzwerkadministrator",
+      "tr": "Ağ Yöneticisi"
+    },
+    "system administrator": {
+      "ar": "مدير أنظمة",
+      "it": "Amministratore di sistema",
+      "fr": "Administrateur système",
+      "es": "Administrador de sistemas",
+      "de": "Systemadministrator",
+      "tr": "Sistem Yöneticisi"
+    }
+  },
+  "alternatives": {
+    "summary": [
+      {
+        "en": "IT Support Specialist with hands-on experience in Windows, Active Directory and network troubleshooting, supporting [number] users a day and resolving [number]% of tickets at first contact.",
+        "ar": "أخصائي دعم فني بخبرة عملية في Windows وActive Directory وتشخيص أعطال الشبكات، أدعم [عدد] مستخدمًا يوميًا وأحل [نسبة]% من التذاكر من أول تواصل."
+      },
+      {
+        "en": "Fresh BIS graduate (2025) with practical training in help-desk support, TCP/IP, DNS and DHCP, and a graduation project in [project] using [tools].",
+        "ar": "خريج نظم معلومات إدارية جديد (2025) بتدريب عملي في دعم Help Desk وTCP/IP وDNS وDHCP، ومشروع تخرج في [المشروع] باستخدام [الأدوات]."
+      },
+      {
+        "en": "Technical Support Specialist | Windows & Networking | CCNA (in progress) — practical experience from [place], focused on fast first-contact resolution.",
+        "ar": "أخصائي دعم فني | Windows والشبكات | CCNA (قيد الدراسة) — خبرة عملية من [المكان]، مع تركيز على الحل السريع من أول تواصل."
+      }
+    ],
+    "bullets": [
+      {
+        "before": "Responsible for reporting",
+        "after": "Prepared a weekly fault report covering [number] tickets, cutting repeat faults by [number]%."
+      },
+      {
+        "before": "Handled customer calls.",
+        "after": "Resolved 50+ customer inquiries daily with a 95% satisfaction score."
+      },
+      {
+        "before": "Worked on the network.",
+        "after": "Configured VLANs and DHCP for [number] devices, restoring connectivity within [time]."
+      },
+      {
+        "before": "Helped users with computers.",
+        "after": "Supported [number] users a day on Windows and printers, resolving [number]% of issues at first contact."
+      },
+      {
+        "before": "Responsible for the graduation project.",
+        "after": "Built [project] with [tools] as my graduation project, delivering [result] for [number] users."
+      }
+    ],
+    "skills": [
+      {
+        "before": "spreadsheets",
+        "after": "Microsoft Excel"
+      },
+      {
+        "before": "computers",
+        "after": "Windows 11, Hardware Troubleshooting"
+      },
+      {
+        "before": "networks",
+        "after": "TCP/IP, DNS, DHCP"
+      },
+      {
+        "before": "support",
+        "after": "Help Desk, Ticketing System, Remote Desktop"
+      }
+    ]
+  },
+  "keywords": [
+    "network",
+    "networks",
+    "networking",
+    "tcp/ip",
+    "dns",
+    "dhcp",
+    "vpn",
+    "firewall",
+    "ccna",
+    "windows",
+    "active directory",
+    "lan",
+    "wan",
+    "router",
+    "switch",
+    "troubleshoot",
+    "support",
+    "help desk",
+    "hardware",
+    "software",
+    "security",
+    "subnet",
+    "الشبكة",
+    "شبكات",
+    "دعم",
+    "أمن",
+    "راوتر",
+    "سويتش",
+    "réseau",
+    "reseau",
+    "red",
+    "netzwerk",
+    "ağ",
+    "rete",
+    "support technique",
+    "soporte técnico",
+    "soporte tecnico",
+    "assistenza",
+    "dépannage",
+    "solución de problemas",
+    "risoluzione dei problemi",
+    "fehlerbehebung",
+    "sorun giderme",
+    "müşteri",
+    "cliente",
+    "kundendienst",
+    "client"
+  ],
+  "skillsLibrary": {
+    "it": [
+      "Windows 10",
+      "Windows 11",
+      "Active Directory",
+      "Microsoft 365",
+      "Office 365",
+      "TCP/IP",
+      "DNS",
+      "DHCP",
+      "VPN",
+      "Remote Desktop",
+      "Ticketing System",
+      "ServiceNow",
+      "Zendesk",
+      "Jira",
+      "Hardware Troubleshooting",
+      "Software Installation",
+      "Network Troubleshooting",
+      "Printer Support",
+      "Customer Service",
+      "Problem Solving"
+    ],
+    "networking": [
+      "CCNA",
+      "VLAN",
+      "OSPF",
+      "Subnetting",
+      "IPv6",
+      "Routing",
+      "Switching",
+      "Firewall",
+      "Cisco IOS",
+      "Wireshark",
+      "Network Monitoring"
+    ],
+    "general": [
+      "Communication Skills",
+      "Time Management",
+      "Teamwork",
+      "Microsoft Excel",
+      "Data Entry",
+      "English (B2)",
+      "Documentation",
+      "Adaptability"
+    ]
+  },
+  "diffsVsSite": {
+    "siteTitlesCount": 33,
+    "missingInSite": [
+      "Network Administrator",
+      "System Administrator"
+    ],
+    "extraInSite": [],
+    "note": "Brief said TITLES (33) — that is the SITE count (20 IT + 13 general). The APP has 35: the same 33 plus 2 experienced-only titles (Network Administrator, System Administrator), which the app explicitly marks \"NOT offered to a zero-experience user by default\". App wins: site should add the 2 experienced titles (marked experienced-only). SKILLS: the app skills library (CVB_LIBRARY.it 20 + net 11 + general 8 = 39 entries) vs the site SKILLS list (22 entries) differ substantially — site-only skills: Windows Server, Networking (TCP/IP), DNS / DHCP, Troubleshooting, Help Desk Ticketing, Printers & Hardware, PowerShell, Linux (basic), Customer Support, Communication, CCTV, Backup & Restore. App-library skills missing from the site: Windows 10, Office 365, TCP/IP, DNS, DHCP, Remote Desktop, Ticketing System, ServiceNow, Zendesk, Jira, Hardware Troubleshooting, Software Installation, Network Troubleshooting, Printer Support, Customer Service, VLAN, OSPF, IPv6, Routing, Switching, Firewall, Cisco IOS, Wireshark, Network Monitoring, Communication Skills, Teamwork, Data Entry, English (B2), Documentation, Adaptability. App wins on conflicts. KEYWORDS (CVB_KEYWORDS, 47 entries) are lowercase ATS match tokens, not display skills — they are a separate array in this file."
+  }
+}
