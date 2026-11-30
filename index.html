@@ -13,6 +13,25 @@
   --line:#DBE2EA; --line-strong:#C3CEDB; --good:#067647; --good-bg:#DCFAE6;
   --warn:#B54708; --warn-bg:#FFFAEB; --bad:#B42318; --bad-bg:#FEF3F2; --accent:#0EA5E9;
 }
+html[data-theme="dark"]{
+  --bg:#0B1424; --surface:#152238; --surface-2:#1B2C47; --ink:#E6EDF5; --muted:#93A3B8;
+  --line:#27394F; --line-strong:#3A4F6A; --gold-text:#FFD666; --gold-soft:#2A2410;
+  --good:#34D399; --good-bg:#0E3B2C; --warn:#FBBF24; --warn-bg:#3A2E0A; --bad:#F87171; --bad-bg:#3B1414;
+  --accent:#38BDF8;
+}
+html[data-theme="dark"] a{color:#8FB8F5}
+html[data-theme="dark"] section.block h2{color:#E6EDF5}
+html[data-theme="dark"] section.block h3{color:#BFD0E6}
+html[data-theme="dark"] .mistake summary{color:#E6EDF5}
+html[data-theme="dark"] input[type=text],html[data-theme="dark"] input[type=email],html[data-theme="dark"] input[type=tel],html[data-theme="dark"] input[type=url],html[data-theme="dark"] select,html[data-theme="dark"] textarea{background:var(--surface);color:var(--ink)}
+html[data-theme="dark"] .tpl{background:var(--surface)}
+html[data-theme="dark"] .tpl.on{background:#1B2C47}
+html[data-theme="dark"] .btn.secondary{background:var(--surface);color:var(--ink)}
+html[data-theme="dark"] .note.blue{background:#0F2A44;border-color:#1E4A73}
+html[data-theme="dark"] th{background:var(--navy-800)}
+html[data-theme="dark"] .score-num{background:var(--surface-2)}
+html[data-theme="dark"] .miss-chip{border-color:#7F1D1D}
+html[data-theme="dark"] .hit-chip{border-color:#14532D}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-size:16px}
@@ -43,7 +62,7 @@ nav.main a:hover{background:rgba(255,255,255,.12);color:#fff}
 .stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:10px 14px;min-width:120px}
 .stat b{display:block;font-size:1.25rem;color:var(--gold)}
 .stat span{font-size:.82rem;color:#CFE0F2}
-section.block{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;margin:22px 0}
+section.block{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;margin:22px 0;scroll-margin-top:140px}
 section.block h2{margin-top:0;color:var(--navy-900);font-size:1.35rem}
 section.block h3{color:var(--navy-800);margin-bottom:.4em}
 .note{background:var(--gold-soft);border:1px solid #F0D58A;border-radius:10px;padding:12px 14px;font-size:.95rem}
@@ -55,7 +74,7 @@ input[type=text],input[type=email],input[type=tel],input[type=url],select,textar
 input:focus,select:focus,textarea:focus{outline:3px solid #BFD8F5;border-color:var(--navy-600)}
 textarea{min-height:84px;resize:vertical}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
-@media(max-width:640px){.grid2{grid-template-columns:1fr}.hero h1{font-size:1.5rem}}
+@media(max-width:640px){.grid2{grid-template-columns:1fr}.hero h1{font-size:1.5rem}section.block{scroll-margin-top:230px}}
 /* wizard */
 .wiz-steps{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 16px}
 .wiz-step{flex:1;min-width:90px;text-align:center;padding:9px 4px;border-radius:10px;background:var(--surface-2);border:1px solid var(--line);font-size:.85rem;font-weight:700;color:var(--muted);cursor:pointer}
@@ -83,7 +102,7 @@ textarea{min-height:84px;resize:vertical}
 #cvPreview h2{font-size:14px;text-transform:uppercase;letter-spacing:.5px;color:var(--navy-900);border-bottom:1px solid var(--line);padding-bottom:3px;margin:16px 0 6px}
 #cvPreview p,#cvPreview li{font-size:13.5px;margin:4px 0}
 #cvPreview ul{margin:4px 0;padding-inline-start:20px}
-#cvPreview .cv-job{margin:8px 0}
+#cvPreview .cv-example-badge{background:var(--gold-soft);border:1px dashed var(--gold-500);color:var(--gold-text);border-radius:8px;padding:8px 10px;font-size:12px;margin-bottom:12px;text-align:center;font-weight:700}
 #cvPreview .cv-job b{font-size:13.5px}
 /* templates */
 #cvPreview.tpl-classic h1{font-family:Georgia,serif}
@@ -145,6 +164,7 @@ footer.site .credit{color:#fff;font-weight:700}
     <a href="#export" data-en="Export" data-ar="تصدير">تصدير</a>
     <a href="https://amrmahdey3-dotcom.github.io/apps/" target="_blank" rel="noopener">Amr Mahdey Apps ↗</a>
   </nav>
+  <button class="langbtn" id="themeBtn" type="button">🌙 ليلي</button>
   <button class="langbtn" id="langBtn" type="button">English</button>
 </div></header>
 
@@ -157,7 +177,7 @@ footer.site .credit{color:#fff;font-weight:700}
   </div>
   <div class="stats">
     <div class="stat"><b>6</b><span data-en="ATS-safe templates" data-ar="قوالب آمنة على ATS">قوالب آمنة على ATS</span></div>
-    <div class="stat"><b>60–80%</b><span data-en="keyword-match target" data-ar="هدف مطابقة الكلمات">هدف مطابقة الكلمات</span></div>
+    <div class="stat"><b><span dir="ltr">60–80%</span></b><span data-en="keyword-match target" data-ar="هدف مطابقة الكلمات">هدف مطابقة الكلمات</span></div>
     <div class="stat"><b>10</b><span data-en="researched mistakes" data-ar="أخطاء موثقة بالبحث">أخطاء موثقة بالبحث</span></div>
     <div class="stat"><b>0</b><span data-en="EGP — free, offline" data-ar="جنيه — مجاني، أوفلاين">جنيه — مجاني، أوفلاين</span></div>
   </div>
@@ -181,10 +201,10 @@ footer.site .credit{color:#fff;font-weight:700}
   <!-- Step 1 -->
   <div class="wiz-panel on" data-panel="0">
     <div class="grid2">
-      <div><label for="fName" data-en="Full name" data-ar="الاسم الكامل">الاسم الكامل</label><input id="fName" type="text" autocomplete="name" placeholder="—"></div>
+      <div><label for="fName" data-en="Full name" data-ar="الاسم الكامل">الاسم الكامل</label><input id="fName" type="text" autocomplete="name" placeholder="e.g. Ahmed Mohamed"></div>
       <div><label for="fCity" data-en="City / location" data-ar="المدينة / الموقع">المدينة / الموقع</label><input id="fCity" type="text" placeholder="e.g. Menoufia, Egypt"></div>
       <div><label for="fPhone" data-en="Phone (with country code)" data-ar="الهاتف (بكود الدولة)">الهاتف (بكود الدولة)</label><input id="fPhone" type="tel" placeholder="+20 …"></div>
-      <div><label for="fEmail" data-en="Email — professional, firstname.lastname@…" data-ar="البريد الإلكتروني — مهني، firstname.lastname@…">البريد الإلكتروني — مهني، firstname.lastname@…</label><input id="fEmail" type="email" placeholder="name@example.com"></div>
+      <div><label for="fEmail" data-en="Email — professional" data-ar="البريد الإلكتروني — مهني">البريد الإلكتروني — مهني</label><input id="fEmail" type="email" placeholder="firstname.lastname@example.com"></div>
       <div><label for="fLinked" data-en="LinkedIn URL" data-ar="رابط LinkedIn">رابط LinkedIn</label><input id="fLinked" type="url" placeholder="linkedin.com/in/…"></div>
       <div><label for="fNationality" data-en="Nationality (for Egypt / Gulf roles)" data-ar="الجنسية (لوظائف مصر / الخليج)">الجنسية (لوظائف مصر / الخليج)</label><input id="fNationality" type="text" placeholder="Egyptian"></div>
       <div><label for="fMilitary" data-en="Military status (Egypt — if asked)" data-ar="الموقف من التجنيد (مصر — إن طُلب)">الموقف من التجنيد (مصر — إن طُلب)</label>
@@ -345,7 +365,7 @@ footer.site .credit{color:#fff;font-weight:700}
   <h2 data-en="7) Export — Word, PDF, plain text" data-ar="٧) التصدير — Word و PDF ونص عادي">٧) التصدير — Word و PDF ونص عادي</h2>
   <p data-en="Safest format for online applications is plain .docx (4% parse failure — ResumeAdapter Q1 2026). Text-based PDF is fine if the text is selectable. Never send a scanned/image PDF or a designed Canva-style PDF for online applications." data-ar="أأمن صيغة للتقديم أونلاين هي .docx العادية (4% فشل تحليل — ResumeAdapter الربع الأول 2026). والـ PDF النصي مقبول إن كان النص قابلاً للتحديد. ولا ترسل أبداً PDF ممسوحاً ضوئياً أو مصمماً على طراز Canva للتقديم أونلاين.">أأمن صيغة للتقديم أونلاين هي .docx العادية (4% فشل تحليل — ResumeAdapter الربع الأول 2026). والـ PDF النصي مقبول إن كان النص قابلاً للتحديد. ولا ترسل أبداً PDF ممسوحاً ضوئياً أو مصمماً على طراز Canva للتقديم أونلاين.</p>
   <div class="toolbar">
-    <button class="btn navy" type="button" id="expDoc" data-en="Download Word (.doc)" data-ar="تحميل Word (.doc)">تحميل Word (.doc)</button>
+    <button class="btn navy" type="button" id="expDoc" data-en="Download Word (.docx)" data-ar="تحميل Word (.docx)">تحميل Word (.docx)</button>
     <button class="btn" type="button" id="expPrint" data-en="Print / Save as PDF" data-ar="طباعة / حفظ PDF">طباعة / حفظ PDF</button>
     <button class="btn secondary" type="button" id="expTxt" data-en="Plain text (.txt — ATS version)" data-ar="نص عادي (.txt — نسخة ATS)">نص عادي (.txt — نسخة ATS)</button>
     <button class="btn secondary" type="button" id="expCoverTxt" data-en="Cover letter (.txt)" data-ar="خطاب التقديم (.txt)">خطاب التقديم (.txt)</button>
@@ -355,7 +375,7 @@ footer.site .credit{color:#fff;font-weight:700}
     <button class="btn small secondary" type="button" id="loadJsonBtn" data-en="Restore from backup" data-ar="استعادة من نسخة احتياطية">استعادة من نسخة احتياطية</button>
     <input type="file" id="loadJson" accept=".json" hidden>
   </div>
-  <p class="kbd-hint" data-en="File name: FirstName-LastName-Role — e.g. Amr-Mahdey-IT-Support-Specialist.doc. Before you send, check: right company name everywhere, right file name, correct attachments, LinkedIn dates match the CV." data-ar="اسم الملف: الاسم-المسمى — مثال: Amr-Mahdey-IT-Support-Specialist.doc. وقبل الإرسال تحقق: اسم الشركة الصحيح في كل مكان، واسم الملف الصحيح، والمرفقات الصحيحة، وتواريخ LinkedIn مطابقة للسيرة.">اسم الملف: الاسم-المسمى — مثال: Amr-Mahdey-IT-Support-Specialist.doc. وقبل الإرسال تحقق: اسم الشركة الصحيح في كل مكان، واسم الملف الصحيح، والمرفقات الصحيحة، وتواريخ LinkedIn مطابقة للسيرة.</p>
+  <p class="kbd-hint" data-en="File name: FirstName-LastName-Role — e.g. Amr-Mahdey-IT-Support-Specialist.docx. Before you send, check: right company name everywhere, right file name, correct attachments, LinkedIn dates match the CV." data-ar="اسم الملف: الاسم-المسمى — مثال: Amr-Mahdey-IT-Support-Specialist.docx. وقبل الإرسال تحقق: اسم الشركة الصحيح في كل مكان، واسم الملف الصحيح، والمرفقات الصحيحة، وتواريخ LinkedIn مطابقة للسيرة.">اسم الملف: الاسم-المسمى — مثال: Amr-Mahdey-IT-Support-Specialist.docx. وقبل الإرسال تحقق: اسم الشركة الصحيح في كل مكان، واسم الملف الصحيح، والمرفقات الصحيحة، وتواريخ LinkedIn مطابقة للسيرة.</p>
   <p class="note blue" data-en="Your data is saved automatically in this browser only (localStorage). Nothing is sent to any server. Use the JSON backup before clearing browser data." data-ar="بياناتك تُحفظ تلقائياً في هذا المتصفح فقط (localStorage). ولا شيء يُرسل لأي سيرفر. استخدم النسخة الاحتياطية JSON قبل مسح بيانات المتصفح.">بياناتك تُحفظ تلقائياً في هذا المتصفح فقط (localStorage). ولا شيء يُرسل لأي سيرفر. استخدم النسخة الاحتياطية JSON قبل مسح بيانات المتصفح.</p>
 </section>
 
@@ -376,6 +396,18 @@ footer.site .credit{color:#fff;font-weight:700}
 <script>
 "use strict";
 /* CV Builder site — Amr Mahdey. HTML/CSS/JS only, localStorage, no server. */
+/* ---------- theme (dark mode, persists) ---------- */
+const root=document.documentElement;
+function applyTheme(dark){
+  root.setAttribute("data-theme",dark?"dark":"light");
+  const b=document.getElementById("themeBtn"); if(b)b.textContent=dark?"☀️ نهاري":"🌙 ليلي";
+  try{localStorage.setItem("cvb-theme",dark?"dark":"light");}catch(e){}
+}
+document.getElementById("themeBtn").addEventListener("click",()=>{
+  applyTheme(root.getAttribute("data-theme")!=="dark");
+});
+try{if(localStorage.getItem("cvb-theme")==="dark")applyTheme(true);}catch(e){}
+
 const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const LS_KEY="cvb-site-v1";
@@ -523,6 +555,26 @@ $("altSummary").addEventListener("click",()=>{
 /* ---------- preview ---------- */
 const H={en:{summary:"Professional Summary",exp:"Work Experience",edu:"Education",skills:"Skills",proj:"Projects",langs:"Languages",certs:"Certifications"},
          ar:{summary:"نبذة مهنية",exp:"الخبرة العملية",edu:"التعليم",skills:"المهارات",proj:"المشاريع",langs:"اللغات",certs:"الشهادات"}};
+function isEmptyCV(){
+  return !state.name&&!state.title&&!state.summary&&!state.degree&&!state.school&&!state.langs&&!state.certs
+    &&!state.phone&&!state.email&&!state.city&&!state.linkedin
+    &&!state.skills.length&&!state.skillsCustom
+    &&!state.exp.some(e=>e.title||e.company||e.bullets)
+    &&!state.proj.some(p=>p.title||p.desc);
+}
+/* Example preview shown until the user enters their own data — generic placeholder person, clearly marked مثال. Never exported, never counted. */
+function examplePreviewHTML(){
+  const badge=uiLang==="ar"?"مثال توضيحي — استبدل هذه البيانات ببياناتك الحقيقية":"Example preview — replace this data with your own real information";
+  return `<div class="cv-example-badge">${esc(badge)}</div>
+    <h1>Example Name — اسم مثال</h1>
+    <div class="cv-title">IT Support Specialist</div>
+    <div class="cv-contact">example@example.com | +20 100 000 0000 | Cairo, Egypt</div>
+    <h2>Professional Summary</h2><p>IT Support Specialist with practical experience in Windows and network troubleshooting, supporting users and resolving daily technical issues.</p>
+    <h2>Work Experience</h2><div class="cv-job"><b>IT Support Technician</b> — Example Company <span>(January 2024 – Present)</span><ul><li>Resolved daily user issues and documented solutions for the team.</li></ul></div>
+    <h2>Education</h2><p><b>Bachelor of Business Information Systems</b> — Example University (2021 – 2025)</p>
+    <h2>Skills</h2><p>Windows 11 • Active Directory • Networking (TCP/IP) • Troubleshooting</p>
+    <h2>Languages</h2><p>Arabic (Native), English (Intermediate)</p>`;
+}
 function cvText(){
   const L=H[state.docLang]; const allSkills=[...state.skills,...(state.skillsCustom?state.skillsCustom.split(",").map(s=>s.trim()).filter(Boolean):[])];
   const expHtml=state.exp.filter(e=>e.title||e.company).map(e=>{
@@ -560,35 +612,35 @@ function review(){
   const quantified=/\d/.test(state.exp.map(e=>e.bullets).join(" ")+state.proj.map(p=>p.desc).join(" "));
   const typoHits=Object.keys(TYPO_MAP).filter(w=>new RegExp("\\b"+w+"\\b","i").test(t));
   const checks=[
-   [!!state.name,"Name present","الاسم موجود"],
-   [!!state.phone,"Phone present","الهاتف موجود"],
-   [emailOk,"Valid email","بريد إلكتروني صحيح"],
-   [!unprof,"Professional email","بريد مهني"],
-   [!!state.linkedin,"LinkedIn URL present","رابط LinkedIn موجود"],
-   [!!state.title,"Job title = the ad's title","المسمى = مسمى الإعلان"],
-   [state.summary.length>40&&!cliché,"Summary present, no clichés","نبذة موجودة بلا كليشيهات"],
-   [state.skills.length+(state.skillsCustom?1:0)>=5,"At least 5 demonstrable skills","5 مهارات قابلة للإثبات على الأقل"],
-   [quantified,"At least one quantified achievement","إنجاز مرقّم واحد على الأقل"],
-   [wordCount()>=150&&wordCount()<=600,"Length 150–600 words","الطول 150–600 كلمة"],
-   [state.exp.every(e=>!e.title||e.dates)||state.exp.length===0,"Dates present on every role","تواريخ على كل وظيفة"],
-   [!state.photo,"No photo (best for online / ATS)","بلا صورة (الأفضل أونلاين)"],
-   [typoHits.length===0,"No common typos found","لا أخطاء إملائية شائعة"]];
+   [!!state.name,"Name present","الاسم موجود","Name","الاسم"],
+   [!!state.phone,"Phone present","الهاتف موجود","Phone","الهاتف"],
+   [emailOk,"Valid email","بريد إلكتروني صحيح","Valid email","بريد إلكتروني صحيح"],
+   [!unprof,"Professional email","بريد مهني","Professional email","بريد إلكتروني مهني"],
+   [!!state.linkedin,"LinkedIn URL present","رابط LinkedIn موجود","LinkedIn URL","رابط LinkedIn"],
+   [!!state.title,"Job title = the ad's title","المسمى = مسمى الإعلان","Job title matching the ad","مسمى مطابق للإعلان"],
+   [state.summary.length>40&&!cliché,"Summary present, no clichés","نبذة موجودة بلا كليشيهات","Summary without clichés","نبذة بلا كليشيهات"],
+   [state.skills.length+(state.skillsCustom?1:0)>=5,"At least 5 demonstrable skills","5 مهارات قابلة للإثبات على الأقل","At least 5 skills","5 مهارات على الأقل"],
+   [quantified,"At least one quantified achievement","إنجاز مرقّم واحد على الأقل","Quantified achievement","إنجاز مرقّم"],
+   [wordCount()>=150&&wordCount()<=600,"Length 150–600 words","الطول 150–600 كلمة","Length 150–600 words","طول 150–600 كلمة"],
+   [state.exp.every(e=>!e.title||e.dates)||state.exp.length===0,"Dates present on every role","تواريخ على كل وظيفة","Dates on every role","تواريخ على كل وظيفة"],
+   [!state.photo,"No photo (best for online / ATS)","بلا صورة (الأفضل أونلاين)","Remove the photo","إزالة الصورة"],
+   [typoHits.length===0,"No common typos found","لا أخطاء إملائية شائعة","Fix typos","تصحيح الأخطاء الإملائية"]];
   const ok=checks.filter(c=>c[0]).length;
   const score=Math.round(ok/checks.length*100);
-  const fixes=checks.filter(c=>!c[0]).slice(0,3).map(c=>uiLang==="ar"?c[2]:c[1]);
+  const fixes=checks.filter(c=>!c[0]).slice(0,3).map(c=>uiLang==="ar"?c[4]:c[3]);
   return {score,checks,fixes,typoHits};
 }
 function render(){
   const pv=$("cvPreview"); pv.className="tpl-"+state.tpl; pv.dir=state.docLang==="ar"?"rtl":"ltr";
-  pv.innerHTML=cvText().html;
+  pv.innerHTML=isEmptyCV()?examplePreviewHTML():cvText().html;
   const r=review();
   const sn=$("scoreNum"); sn.textContent=r.score;
   sn.className="score-num "+(r.score>=85?"good":r.score>=60?"mid":"low");
   $("scoreVerdict").textContent=r.score>=85?(uiLang==="ar"?"جاهزة للإرسال ✓":"Ready to send ✓"):r.score>=60?(uiLang==="ar"?"قريبة — أصلح أهم 3 عناصر":"Almost there — fix the top 3"): (uiLang==="ar"?"تحتاج عملاً":"Needs work");
-  $("scoreFix").textContent=r.fixes.length?(uiLang==="ar"?"أصلح أولاً: ":"Fix first: ")+r.fixes.join(" • "):(uiLang==="ar"?"كل الفحوصات ناجحة.":"All checks passed.");
+  $("scoreFix").textContent=r.fixes.length?(uiLang==="ar"?"أضف أولاً: ":"Add first: ")+r.fixes.join(" • "):(uiLang==="ar"?"كل الفحوصات ناجحة.":"All checks passed.");
   $("reviewList").innerHTML=r.checks.map(c=>`<li class="${c[0]?"ok":"no"}">${esc(uiLang==="ar"?c[2]:c[1])}</li>`).join("");
   const w=wordCount();
-  $("pageMeter").textContent=w<=600?(uiLang==="ar"?`صفحة واحدة ✓ (${w} كلمة)`:`1 page ✓ (${w} words)`):(uiLang==="ar"?`قد تتجاوز صفحة واحدة (${w} كلمة) — قصّر أطول النقاط`:`May exceed 1 page (${w} words) — shorten the longest bullets`);
+  $("pageMeter").textContent=w===0?(uiLang==="ar"?"لا كلمات بعد — ابدأ بملء بياناتك في الخطوة ١":"No words yet — start filling in your details in step 1"):w<=600?(uiLang==="ar"?`صفحة واحدة ✓ (${w} كلمة)`:`1 page ✓ (${w} words)`):(uiLang==="ar"?`قد تتجاوز صفحة واحدة (${w} كلمة) — قصّر أطول النقاط`:`May exceed 1 page (${w} words) — shorten the longest bullets`);
   if(r.typoHits.length)$("scoreFix").textContent+=" | "+(uiLang==="ar"?"أخطاء إملائية محتملة: ":"Possible typos: ")+r.typoHits.join(", ");
 }
 
@@ -676,7 +728,7 @@ function fileName(ext){const n=(state.name||"CV").trim().replace(/\s+/g,"-");con
 function download(blob,name){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);}
 $("expDoc").addEventListener("click",()=>{
   const html=`<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>CV</title></head><body>${cvText().html}</body></html>`;
-  download(new Blob(["\ufeff",html],{type:"application/msword"}),fileName("doc"));});
+  download(new Blob(["\ufeff",html],{type:"application/vnd.openxmlformats-officedocument.wordprocessingml.document"}),fileName("docx"));});
 $("expPrint").addEventListener("click",()=>window.print());
 $("expTxt").addEventListener("click",()=>download(new Blob([cvText().text],{type:"text/plain;charset=utf-8"}),fileName("txt")));
 $("expCoverTxt").addEventListener("click",()=>{if(!$("coverOut").value)$("genCover").click();download(new Blob([$("coverOut").value],{type:"text/plain;charset=utf-8"}),"Cover-Letter.txt");});
