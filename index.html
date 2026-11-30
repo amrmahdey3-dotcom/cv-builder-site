@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>باني السيرة الذاتية | CV Builder — Amr Mahdey</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A1B33'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23FFD666' font-family='sans-serif' font-weight='bold'%3E%D9%85%3C/text%3E%3C/svg%3E">
 <meta name="description" content="باني سيرة ذاتية مجاني بالعربي — سيرة إنجليزية جاهزة للـ ATS، قوالب آمنة، فاحص كلمات، وأخطاء شائعة موثقة. يعمل من المتصفح، من غير سيرفر ولا حساب.">
 <style>
 :root{
@@ -145,14 +146,182 @@ footer.site a{color:var(--gold)}
 footer.site .credit{color:#fff;font-weight:700}
 .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
 .kbd-hint{font-size:.85rem;color:var(--muted)}
+/* AMUI xnav (shared/nav-v1.html) — CSS only, from the real style block.
+   Extracted line-anchored: the file's header comment contains a literal
+   style-tag string, so a naive style-block regex pulls ~15 lines of usage
+   prose into the stylesheet and the CSS parser drops the xnav rule that
+   follows it. NOTE: never write a literal closing style tag inside a
+   comment in this block — the HTML parser ends the style element there. */
+.amui-xnav{background:linear-gradient(135deg,var(--navy-900,#10233F),var(--navy-950,#0A1B33));color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,214,102,.35)}
+.amui-xnav-row{display:flex;align-items:center;gap:2px;max-width:1080px;margin:0 auto;padding:6px 12px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.amui-xnav-row::-webkit-scrollbar{display:none}
+.amui-xnav-brand{font-weight:800;font-size:.95rem;color:#fff;text-decoration:none;padding:6px 10px;flex:none}
+.amui-xnav-brand span{color:var(--gold,#FFD666)}
+.amui-xnav-row a.amui-xlink{color:var(--gold,#FFD666);text-decoration:none;padding:6px 9px;border-radius:8px;font-size:.88rem;flex:none}
+.amui-xnav-row a.amui-xlink:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.amui-xnav-row a.amui-xlink[aria-current="page"]{background:rgba(255,214,102,.18);color:#fff;font-weight:700}
+.amui-xnav-sep{color:rgba(255,255,255,.35);flex:none;padding:0 2px}
+.amui-xfoot{background:linear-gradient(135deg,var(--navy-900,#10233F),var(--navy-950,#0A1B33));color:#CFE0F2;margin-top:32px}
+.amui-xfoot-inner{max-width:1080px;margin:0 auto;padding:20px 16px 24px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.amui-xfoot-links{display:flex;flex-wrap:wrap;gap:6px 16px}
+.amui-xfoot a{color:var(--gold,#FFD666);text-decoration:none;font-size:.92rem}
+.amui-xfoot a:hover{color:#fff;text-decoration:underline}
+.amui-xfoot-credit{font-size:.9rem;color:#CFE0F2}
+.amui-xfoot-credit b{color:#fff}
+
+
+/* AMUI shared snippet (shared/amui-shared-snippet.css v1) — :root brace fixed on inject, see report */
+/* AMUI:START — Amr Mahdey UI shared snippet v1 (extracted 2026-11-30)
+   Source: ~/workspace/apps/template/amr-mahdey-ui.css v7.0 (round 31 / publish 19).
+   Contains ONLY what is provably shared across the apps:
+   (1) the v5 extension tokens (section A) — byte-identical in all 5 app files;
+   (2) the RTL-hardening rules (section D, round 31) + the one [dir="rtl"] rule
+       from section C (switch knob direction).
+   DELIBERATELY EXCLUDED:
+   - Base palette / type / spacing tokens (:root light + body.dark) — drift-audit §B:
+     CV Builder's values differ; unifying them now would change its pixels.
+   - The icon registry (section B, 64 --ic-* data-URI vars) — provably shared in the
+     apps, but the sites use their own inline SVG icons; registry lives at
+     ~/workspace/apps/template/icons.json if a site agent needs it.
+   - Section C shared rules (buttons, cards, modals, toasts, grids) — they reference
+     per-app tokens (--brand, --surface, --line, ...) whose values differ per app.
+   - Self-hosted @font-face rules — the sites do not share the apps' fonts/ layout.
+   Usage: paste this whole block between the AMUI:START / AMUI:END markers in a
+   site's <style>. All RTL rules are scoped to [dir="rtl"], so LTR renders are
+   unaffected. */
+/* ---- A. Extended tokens (v5, byte-identical in all 5 app files) ---- */
+:root{--sp-7:28px;--sp-10:40px;--sp-12:48px;--sp-16:64px;--fs-xs:11px;--fs-h3:15px;--fs-lead:17px;--z-nav:20;--z-modal:100;--z-toast:120;--focus-ring:0 0 0 3px rgba(14,165,233,.35);--ease:.15s ease;--container:1080px;--container-wide:1200px;--container-xl:1280px}
+/* ---- C. (one rule) RTL switch knob — from section C, line 150 ---- */
+[dir="rtl"] .r28-switch input:checked+.track::after{transform:translateX(-20px)}
+/* ---- D. RTL hardening (v7, round 31) ----
+   Every rule here is scoped to [dir="rtl"] (or to opt-in utility
+   classes no element uses yet), so LTR renders are pixel-identical
+   to v6. Verified on /tmp copies: LTR screenshots before/after are
+   identical (see template/rtl-audit.md §5). What the shared source
+   CANNOT fix — per-app selectors that outrank these rules, inline
+   styles, and JS-rendered markup — is listed per file in the audit
+   as exact fixes for the file agents. */
+
+/* D.0 Safe-area insets are PHYSICAL screen edges: in RTL the
+   inline-start edge is the physical right edge, so it must take
+   the right inset (and vice versa). LTR keeps the v6 values. */
+[dir="rtl"] main{padding-inline-start:max(16px,env(safe-area-inset-right,0px));padding-inline-end:max(16px,env(safe-area-inset-left,0px))}
+
+/* D.1 Directional icons flip; symmetric icons never do. Mark an
+   icon directional in markup: class="ic ic--dir", class="flip-rtl",
+   or svg[data-dir="flip"]. Applies to arrows, chevrons, send,
+   undo/redo, forward/back, external-link arrows. (The portal's
+   .open-link arrow already flips per-app; this is the shared rule
+   for the other four files.) */
+[dir="rtl"] .ic--dir,[dir="rtl"] .flip-rtl,[dir="rtl"] svg[data-dir="flip"]{transform:scaleX(-1)}
+
+/* D.2 Nav / tab fade edges mirror in RTL. (NetTools, Hub and HR
+   already carry this per-app; the shared rule covers the portal
+   and CV Builder navs too.) */
+[dir="rtl"] nav,[dir="rtl"] .tabs,[dir="rtl"] .tab-nav,[dir="rtl"] .nav-scroll{-webkit-mask-image:linear-gradient(to left,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(to left,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+
+/* D.3 Tables: cell text follows the reading direction. This beats
+   per-app `th,td{text-align:left}` on specificity, and the injected
+   region sits after the per-app rules, so it wins ties too.
+   Cells that must stay put (mono results, numbers) keep their own
+   rule — see the per-file fixes in rtl-audit.md. */
+[dir="rtl"] th,[dir="rtl"] td{text-align:start}
+
+/* D.4 Forms: fields and labels read from the inline-start side.
+   Latin-only fields NEVER flip — the type-specific rules below
+   beat the generic rule on specificity. */
+[dir="rtl"] input,[dir="rtl"] select,[dir="rtl"] textarea{text-align:start}
+[dir="rtl"] input::placeholder,[dir="rtl"] textarea::placeholder{text-align:start}
+[dir="rtl"] label{text-align:start}
+[dir="rtl"] input[type="email"],[dir="rtl"] input[type="tel"],[dir="rtl"] input[type="url"],[dir="rtl"] input[type="number"],[dir="rtl"] input[type="password"],[dir="rtl"] input.ltr,[dir="rtl"] select.ltr,[dir="rtl"] textarea.ltr{direction:ltr;text-align:left}
+
+/* D.5 Bidi isolation: numbers, Latin terms, code and keyboard hints
+   inside RTL sentences must not leak direction into neighbours.
+   Wrap them in <bdi>, a dir="ltr" span, .ltr, or .bidi-num.
+   .ltr is free to use in any file; nothing uses it yet, so LTR
+   renders cannot change. */
+.ltr{direction:ltr;unicode-bidi:isolate}
+.bidi-num{unicode-bidi:isolate}
+[dir="rtl"] code,[dir="rtl"] pre,[dir="rtl"] kbd,[dir="rtl"] .mono,[dir="rtl"] .r28-kbd{direction:ltr;unicode-bidi:isolate}
+[dir="rtl"] .r28-chip,[dir="rtl"] .r28-alert{unicode-bidi:isolate}
+
+/* D.6 Progress fill grows from the inline-start edge in RTL (the
+   block already aligns there by the over-constrained-margin rule);
+   only the gradient direction needs mirroring so the brand colour
+   stays at the leading edge. */
+[dir="rtl"] .r28-progress>i{background:linear-gradient(270deg,var(--brand),var(--accent))}
+
+/* D.7 Language switch cleanliness: the switch sets
+   documentElement.dir (ar -> rtl, else ltr) AND .lang. A page that
+   flips its strings without flipping dir is broken by definition —
+   never add a rule that hides [dir] dependence. The language menu
+   itself is anchored with inset-inline-end:0 in four files; CV
+   Builder's right:0 menu is a per-file fix (see rtl-audit.md). */
+[dir="rtl"] .lang-menu [role="menuitemradio"]{text-align:start}
+/* AMUI:END */
+/* Cross-cutting fix (2026-11-30): the shared cross-links bar must NOT be sticky —
+   a sticky bar would cover this site's own sticky header when scrolled. */
+.amui-xnav{position:static !important}
 @media print{
   body *{visibility:hidden}
   #cvPreview,#cvPreview *{visibility:visible}
   #cvPreview{position:absolute;inset:0;border:0;box-shadow:none;padding:0}
 }
+
+/* Amr Stats — anonymous visit counter dashboard */
+.amr-stats-section{padding:28px 0}
+.amr-stats{background:var(--surface,#FFFFFF);border:1px solid var(--line,#DBE2EA);border-radius:14px;padding:20px;box-shadow:0 2px 10px rgba(10,27,51,.06)}
+.amr-stats-title{font-size:1.25rem;margin-bottom:14px;color:var(--ink,#17222E)}
+.amr-stats-title::after{content:"";display:block;width:56px;height:3px;background:var(--gold,#FFD666);border-radius:2px;margin-top:6px}
+.amr-stats-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-bottom:14px}
+.amr-stats-card{background:var(--surface-2,#F5F8FB);border:1px solid var(--line,#DBE2EA);border-radius:12px;padding:14px;text-align:center}
+.amr-stats-num{font-size:1.6rem;font-weight:800;color:var(--brand,#1F4E8C);line-height:1.2}
+.amr-stats-lbl{font-size:.88rem;color:var(--muted,#5B6B7C);margin-top:2px}
+.amr-stats h4{font-size:1rem;margin:14px 0 6px;color:var(--ink,#17222E)}
+.amr-stats-regions{list-style:none}
+.amr-stats-regions li{display:flex;justify-content:space-between;gap:12px;padding:8px 2px;border-bottom:1px dashed var(--line,#DBE2EA);font-size:.95rem}
+.amr-stats-regions li:last-child{border-bottom:0}
+.amr-stats-regions b{color:var(--brand,#1F4E8C);white-space:nowrap}
+.amr-stats-note{font-size:.88rem;color:var(--muted,#5B6B7C);margin:10px 0}
+.amr-stats-age{font-size:.88rem;color:var(--muted,#5B6B7C);background:var(--gold-soft,#FEF3C7);border:1px solid var(--line,#DBE2EA);border-radius:10px;padding:10px 12px;margin-top:12px}
+.amr-stats-refresh{border:1px solid var(--gold-500,#E9B949);background:var(--gold,#FFD666);color:#1A1405;border-radius:10px;padding:8px 14px;cursor:pointer;font-size:.9rem;font-family:inherit;font-weight:700;margin-top:6px}
+.amr-stats-refresh:hover{filter:brightness(.97)}
+.amr-stats-empty{color:var(--muted,#5B6B7C);font-size:.92rem}
+.amr-stats-cloud{margin-top:6px}
+html[data-theme="dark"] .amr-stats{box-shadow:0 2px 12px rgba(0,0,0,.35)}
+html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
+/* Amr Stats v2 — mockup layout: chart, region bars, age bars */
+.amr-stats-chart{display:flex;align-items:flex-end;gap:8px;height:120px;padding:10px 4px 0;border-bottom:1px solid var(--line,#DBE2EA)}
+.amr-stats-chart-col{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;justify-content:flex-end}
+.amr-stats-chart-val{font-size:.8rem;font-weight:700;color:var(--brand,#1F4E8C)}
+.amr-stats-chart-bar{display:block;width:100%;max-width:34px;background:linear-gradient(180deg,var(--gold,#FFD666),var(--gold-500,#E9B949));border-radius:6px 6px 0 0}
+.amr-stats-chart-lbl{font-size:.72rem;color:var(--muted,#5B6B7C)}
+.amr-stats-bars,.amr-stats-agebars{list-style:none;margin:0;padding:0}
+.amr-stats-bars li,.amr-stats-agebars li{display:flex;align-items:center;gap:10px;padding:7px 2px;border-bottom:1px dashed var(--line,#DBE2EA);font-size:.95rem}
+.amr-stats-bars li:last-child,.amr-stats-agebars li:last-child{border-bottom:0}
+.amr-stats-bars b,.amr-stats-agebars b{color:var(--brand,#1F4E8C);white-space:nowrap}
+.amr-stats-bar-lbl{flex:0 0 110px;font-size:.9rem}
+.amr-stats-bar-track{flex:1;height:10px;background:var(--surface-2,#F5F8FB);border:1px solid var(--line,#DBE2EA);border-radius:6px;overflow:hidden}
+.amr-stats-bar-fill{display:block;height:100%;background:linear-gradient(90deg,var(--brand,#1F4E8C),var(--gold-500,#E9B949))}
+.amr-stats-daysline{font-size:.92rem;color:var(--muted,#5B6B7C);margin:0 0 10px}
+.amr-stats-sub{font-size:.82rem;color:var(--muted,#5B6B7C);font-weight:400}
 </style>
 </head>
 <body>
+<nav class="amui-xnav" aria-label="مواقع عمرو مهدي">
+  <div class="amui-xnav-row">
+    <a class="amui-xnav-brand" href="https://amrmahdey3-dotcom.github.io/apps/">عمرو مهدي <span>• تطبيقات</span></a>
+    <span class="amui-xnav-sep" aria-hidden="true">|</span>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/ccna-learn/">تعلم CCNA</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/cv-builder-site/" aria-current="page">باني السيرة الذاتية</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/job-search/">البحث عن شغل</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/hr-personnel/">شؤون الموظفين</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/free-tools/">أدوات مجانية</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/">الملف الشخصي</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/apps-store/">متجر التطبيقات</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/English-Learn/">تعلم الإنجليزية</a>
+  </div>
+</nav>
 <header class="site"><div class="wrap">
   <div class="brand">باني السيرة الذاتية <span>CV Builder</span></div>
   <nav class="main" aria-label="التنقل">
@@ -161,6 +330,8 @@ footer.site .credit{color:#fff;font-weight:700}
     <a href="#ats" data-en="ATS check" data-ar="فاحص ATS">فاحص ATS</a>
     <a href="#mistakes" data-en="Mistakes" data-ar="الأخطاء">الأخطاء</a>
     <a href="#salary" data-en="Salary" data-ar="المرتبات">المرتبات</a>
+    <a href="#verbs" data-en="Action verbs" data-ar="أفعال العمل">أفعال العمل</a>
+    <a href="#linkedin" data-en="LinkedIn" data-ar="LinkedIn">LinkedIn</a>
     <a href="#export" data-en="Export" data-ar="تصدير">تصدير</a>
     <a href="https://amrmahdey3-dotcom.github.io/apps/" target="_blank" rel="noopener">Amr Mahdey Apps ↗</a>
   </nav>
@@ -173,12 +344,12 @@ footer.site .credit{color:#fff;font-weight:700}
   <p class="lead" data-en="A guided builder for fresh graduates first, then everyone. Single-column, ATS-safe templates, a live readiness score, and the real mistakes that get CVs rejected — with the fix for each one. Everything runs in your browser: no account, no server, no fees." data-ar="باني موجَّه للخريجين الجدد أولاً، ثم للجميع. قوالب عمود واحد آمنة على أنظمة التتبع (ATS)، ودرجة جاهزية حية، والأخطاء الحقيقية التي ترفض السير الذاتية — مع إصلاح كل خطأ. كل شيء يعمل في متصفحك: من غير حساب، ومن غير سيرفر، ومن غير رسوم.">باني موجَّه للخريجين الجدد أولاً، ثم للجميع. قوالب عمود واحد آمنة على أنظمة التتبع (ATS)، ودرجة جاهزية حية، والأخطاء الحقيقية التي ترفض السير الذاتية — مع إصلاح كل خطأ. كل شيء يعمل في متصفحك: من غير حساب، ومن غير سيرفر، ومن غير رسوم.</p>
   <div class="cta-row">
     <a class="btn" href="#wizard" data-en="Start the 5-step builder →" data-ar="ابدأ الباني في 5 خطوات ←">ابدأ الباني في 5 خطوات ←</a>
-    <a class="btn ghost" href="#mistakes" data-en="See the 10 mistakes first" data-ar="شوف الأخطاء العشرة الأول">شوف الأخطاء العشرة الأول</a>
+    <a class="btn ghost" href="#mistakes" data-en="See the 16 mistakes first" data-ar="شوف الأخطاء الـ 16 الأول">شوف الأخطاء الـ 16 الأول</a>
   </div>
   <div class="stats">
     <div class="stat"><b>6</b><span data-en="ATS-safe templates" data-ar="قوالب آمنة على ATS">قوالب آمنة على ATS</span></div>
-    <div class="stat"><b><span dir="ltr">60–80%</span></b><span data-en="keyword-match target" data-ar="هدف مطابقة الكلمات">هدف مطابقة الكلمات</span></div>
-    <div class="stat"><b>10</b><span data-en="researched mistakes" data-ar="أخطاء موثقة بالبحث">أخطاء موثقة بالبحث</span></div>
+    <div class="stat"><b><span dir="ltr">60% – 80%</span></b><span data-en="keyword-match target" data-ar="هدف مطابقة الكلمات">هدف مطابقة الكلمات</span></div>
+    <div class="stat"><b>16</b><span data-en="researched mistakes" data-ar="أخطاء موثقة بالبحث">أخطاء موثقة بالبحث</span></div>
     <div class="stat"><b>0</b><span data-en="EGP — free, offline" data-ar="جنيه — مجاني، أوفلاين">جنيه — مجاني، أوفلاين</span></div>
   </div>
 </div></div>
@@ -307,7 +478,7 @@ footer.site .credit{color:#fff;font-weight:700}
 <!-- ============ ATS ============ -->
 <section class="block" id="ats">
   <h2 data-en="3) ATS checker — will the system read your CV?" data-ar="٣) فاحص ATS — هل سيقرأ النظام سيرتك؟">٣) فاحص ATS — هل سيقرأ النظام سيرتك؟</h2>
-  <p class="note red"><b data-en="Myth correction:" data-ar="تصحيح خرافة:">تصحيح خرافة:</b> <span data-en="The “75% of CVs are auto-rejected by ATS” claim is NOT real — it traces to a 2012 sales pitch, with no study ever published. What actually happens: ATS ranks and sorts. In interviews with 25 US recruiters across 10+ ATS platforms (Enhancv, 2025), 92% said their systems do NOT auto-reject CVs — they rank them. So the fix is the same: plain single-column format, exact keywords, real dates, contact details in the body." data-ar="ادعاء «75% من السير الذاتية تُرفض تلقائياً بواسطة ATS» غير حقيقي — مصدره عرض مبيعات من 2012، ولم يُنشر أي بحث يدعمه. ما يحدث فعلاً: أنظمة التتبع ترتّب وتصنّف. في مقابلات مع 25 مسؤول توظيف أمريكي عبر أكثر من 10 أنظمة (Enhancv، 2025)، قال 92% إن أنظمتهم لا ترفض السير تلقائياً — بل ترتبها. فالإصلاح هو نفسه: تنسيق بسيط بعمود واحد، وكلمات مفتاحية بالظبط، وتواريخ حقيقية، وبيانات تواصل في متن السيرة.">ادعاء «75% من السير الذاتية تُرفض تلقائياً بواسطة ATS» غير حقيقي — مصدره عرض مبيعات من 2012، ولم يُنشر أي بحث يدعمه. ما يحدث فعلاً: أنظمة التتبع ترتّب وتصنّف. في مقابلات مع 25 مسؤول توظيف أمريكي عبر أكثر من 10 أنظمة (Enhancv، 2025)، قال 92% إن أنظمتهم لا ترفض السير تلقائياً — بل ترتبها. فالإصلاح هو نفسه: تنسيق بسيط بعمود واحد، وكلمات مفتاحية بالظبط، وتواريخ حقيقية، وبيانات تواصل في متن السيرة.</span></p>
+  <p class="note red" id="mythNote"><b data-en="Myth correction:" data-ar="تصحيح خرافة:">تصحيح خرافة:</b> <span data-en="The claim “75% of CVs are auto-rejected by ATS” is NOT real — it traces to a 2012 sales pitch, and no study was ever published. What actually happens: 92% of recruiters interviewed across 10+ ATS platforms (2025) said their systems do NOT auto-reject CVs — they RANK and sort. Only 8% had content-based auto-reject switched on. But ranking is still fatal: a low rank means no human ever reads your CV. The fix is the same: plain single-column format, exact keywords, real dates, contact details in the body." data-ar="الادعاء «75% من السير تُرفض تلقائيًا بواسطة ATS» ليس حقيقيًا — مصدره عرض مبيعات من 2012، ولم يُنشر أي بحث يؤيده. ما يحدث فعلًا: 92% من مسؤولي التوظيف الذين شملهم بحث عبر أكثر من 10 منصات ATS (2025) قالوا إن أنظمتهم لا ترفض السير تلقائيًا — بل تُرتّبها وتفرزها. و8% فقط فعّلوا الرفض التلقائي. لكن الترتيب المنخفض قاتل أيضًا: فهو يعني أن لا إنسان سيقرأ سيرتك أبدًا. والإصلاح نفسه: عمود واحد بسيط، كلمات مفتاحية بالضبط، تواريخ حقيقية، وبيانات اتصال في نص السيرة.">الادعاء «75% من السير تُرفض تلقائيًا بواسطة ATS» ليس حقيقيًا — مصدره عرض مبيعات من 2012، ولم يُنشر أي بحث يؤيده. ما يحدث فعلًا: 92% من مسؤولي التوظيف الذين شملهم بحث عبر أكثر من 10 منصات ATS (2025) قالوا إن أنظمتهم لا ترفض السير تلقائيًا — بل تُرتّبها وتفرزها. و8% فقط فعّلوا الرفض التلقائي. لكن الترتيب المنخفض قاتل أيضًا: فهو يعني أن لا إنسان سيقرأ سيرتك أبدًا. والإصلاح نفسه: عمود واحد بسيط، كلمات مفتاحية بالضبط، تواريخ حقيقية، وبيانات اتصال في نص السيرة.</span></p>
   <label for="jdText" data-en="Paste the job ad here" data-ar="الصق نص الإعلان هنا">الصق نص الإعلان هنا</label>
   <textarea id="jdText" rows="5" placeholder="IT Support Specialist — Windows, Active Directory, networking, help desk…"></textarea>
   <div class="toolbar">
@@ -324,18 +495,80 @@ footer.site .credit{color:#fff;font-weight:700}
   <div id="bulletOut"></div>
 </section>
 
+
+<!-- ============ ACTION VERBS (Harvard) ============ -->
+<section class="block" id="verbs">
+  <h2 data-en="Action-verb dictionary — start every bullet with a strong verb" data-ar="قاموس أفعال العمل — ابدأ كل نقطة بفعل قوي">قاموس أفعال العمل — ابدأ كل نقطة بفعل قوي</h2>
+  <p data-en="Every bullet in your CV must start with an action verb in English — not “Responsible for” and not “I was in charge of”. Pick the strongest verb for what you actually did, then write what you did and the result with your own number. List from Harvard’s guide to a strong resume (Harvard FAS — Mignone Center for Career Success)." data-ar="كل نقطة في سيرتك يجب أن تبدأ بفعل عمل بالإنجليزية — لا بـ “Responsible for” ولا بـ “كنت مسؤولاً عن”. اختر الفعل الأقوى لما فعلته فعلاً، ثم اكتب ماذا فعلت والنتيجة برقمك أنت. القائمة من دليل جامعة هارفارد لإنشاء سيرة قوية (Harvard FAS — Mignone Center for Career Success).">كل نقطة في سيرتك يجب أن تبدأ بفعل عمل بالإنجليزية — لا بـ “Responsible for” ولا بـ “كنت مسؤولاً عن”. اختر الفعل الأقوى لما فعلته فعلاً، ثم اكتب ماذا فعلت والنتيجة برقمك أنت. القائمة من دليل جامعة هارفارد لإنشاء سيرة قوية (Harvard FAS — Mignone Center for Career Success).</p>
+  <h3>أفعال تقنية (للدعم الفني والشبكات)</h3>
+  <p dir="ltr" style="text-align:left">Installed, Configured, Maintained, Repaired, Upgraded, Optimized, Solved, Standardized, Streamlined, Designed, Built, Programmed, Operated, Overhauled, Remodeled, Devised, Engineered, Calculated, Computed, Assembled.</p>
+  <h3>أفعال مساعدة (للتعامل مع المستخدمين)</h3>
+  <p dir="ltr" style="text-align:left">Supported, Assisted, Diagnosed, Resolved, Guided, Trained, Educated, Clarified, Demonstrated, Facilitated, Expedited, Enhanced, Assessed, Coached, Counseled, Motivated, Provided, Served, Referred, Represented.</p>
+  <h3>أفعال تنظيمية (للتوثيق والمتابعة)</h3>
+  <p dir="ltr" style="text-align:left">Documented, Organized, Monitored, Implemented, Updated, Verified, Validated, Recorded, Tracked, Prioritized, Scheduled, Coordinated, Systematized, Simplified, Reduced, Launched, Prepared, Processed, Retrieved, Screened.</p>
+  <h3>أفعال تواصل (Communication)</h3>
+  <p dir="ltr" style="text-align:left">Addressed, Authored, Collaborated, Corresponded, Delivered, Developed, Directed, Documented, Drafted, Edited, Formulated, Influenced, Interpreted, Lectured, Liaised, Mediated, Negotiated, Persuaded, Presented, Promoted, Reported, Suggested, Translated, Wrote.</p>
+  <h3>أمثلة من الدعم الفني</h3>
+  <div class="before-after"><div class="ba-bad"><b>✕ قبل</b><br>Responsible for handling customer complaints.</div>
+  <div class="ba-good"><b>✓ بعد</b><br>Resolved [number] customer inquiries daily, documenting every fix so the team reuses it.</div></div>
+  <div class="before-after"><div class="ba-bad"><b>✕ قبل</b><br>Worked on computers and networks.</div>
+  <div class="ba-good"><b>✓ بعد</b><br>Installed and configured [number] Windows workstations and resolved connectivity issues for [number] users.</div></div>
+</section>
+
+<!-- ============ STAR METHOD (Columbia) ============ -->
+<section class="block" id="star">
+  <h2 data-en="The STAR method — turn any experience into an achievement bullet" data-ar="طريقة STAR — حوّل أي تجربة إلى نقطة إنجاز">طريقة STAR — حوّل أي تجربة إلى نقطة إنجاز</h2>
+  <p data-en="From Columbia University (Center for Career Education): a strong bullet answers 4 questions — Situation, Task, Action, Result. Start with the Action (an action verb), then add the Result if you can measure it. Not every bullet has to carry a number — the number goes where it is real." data-ar="من جامعة كولومبيا (Center for Career Education): كل نقطة قوية تجيب عن 4 أسئلة — الموقف، المهمة، الإجراء، النتيجة. ابدأ بالإجراء (فعل عمل)، ثم اذكر النتيجة إن استطعت قياسها. وليس كل نقطة يجب أن تحمل رقماً — الرقم يُضاف حيثما كان حقيقياً فقط.">من جامعة كولومبيا (Center for Career Education): كل نقطة قوية تجيب عن 4 أسئلة — الموقف، المهمة، الإجراء، النتيجة. ابدأ بالإجراء (فعل عمل)، ثم اذكر النتيجة إن استطعت قياسها. وليس كل نقطة يجب أن تحمل رقماً — الرقم يُضاف حيثما كان حقيقياً فقط.</p>
+  <p><b>الموقف:</b> ما المشكلة التي واجهتها؟ <b>المهمة:</b> ما الذي طُلب منك؟ <b>الإجراء:</b> ماذا فعلت أنت بالضبط وبأي أدوات؟ <b>النتيجة:</b> ماذا تغيّر بسببك؟</p>
+  <h3>مثال — مشروع التخرج</h3>
+  <div class="before-after"><div class="ba-bad"><b>✕ قبل</b><br>Graduation project about networks.</div>
+  <div class="ba-good"><b>✓ بعد (STAR)</b><br>Built a home network lab with [number] virtual machines in VirtualBox, configured DNS and DHCP, and documented [number] troubleshooting scenarios — used as my graduation project.</div></div>
+  <h3>مثال — تدريب أو عمل حر</h3>
+  <div class="before-after"><div class="ba-bad"><b>✕ قبل</b><br>Helped people fix computers.</div>
+  <div class="ba-good"><b>✓ بعد (STAR)</b><br>Diagnosed and repaired [number] customer PCs per week (hardware, Windows, printers), reducing repeat visits by [number]% through written fix notes for each case.</div></div>
+  <h3>مثال — بلا خبرة عمل إطلاقاً</h3>
+  <div class="before-after"><div class="ba-bad"><b>✕ قبل</b><br>No experience.</div>
+  <div class="ba-good"><b>✓ بعد (STAR)</b><br>Set up a home lab (Windows + Linux virtual machines, Packet Tracer), practised [number] troubleshooting scenarios from real support guides, and documented each fix in a personal log.</div></div>
+</section>
+
 <!-- ============ MISTAKES ============ -->
 <section class="block" id="mistakes">
-  <h2 data-en="4) The 10 mistakes that get CVs rejected — and the fix" data-ar="٤) الأخطاء العشرة التي ترفض السير الذاتية — والإصلاح">٤) الأخطاء العشرة التي ترفض السير الذاتية — والإصلاح</h2>
+  <h2 data-en="4) The 16 mistakes that get CVs rejected — and the fix" data-ar="٤) الأخطاء الـ 16 التي ترفض السير الذاتية — والإصلاح">٤) الأخطاء الـ 16 التي ترفض السير الذاتية — والإصلاح</h2>
   <p class="kbd-hint" data-en="Researched from recruiter surveys, HR/ATS studies and hiring-platform data (29 Nov 2026). Every figure carries its source. Where sources disagree, both are shown." data-ar="مبحوثة من استطلاعات مسؤولي التوظيف ودراسات الموارد البشرية وأنظمة التتبع وبيانات منصات التوظيف (29 نوفمبر 2026). كل رقم يحمل مصدره. وحيث تختلف المصادر، يُعرض الرقمان معاً.">مبحوثة من استطلاعات مسؤولي التوظيف ودراسات الموارد البشرية وأنظمة التتبع وبيانات منصات التوظيف (29 نوفمبر 2026). كل رقم يحمل مصدره. وحيث تختلف المصادر، يُعرض الرقمان معاً.</p>
   <div id="mistakeList"></div>
-  <p class="note" data-en="Also remember: a generic cover letter is rejected instantly by 72% of hiring managers (Resume Genius 2025) — and a weak one can sink a strong candidate. A cover letter is a shortlist-stage tiebreaker, not a first-pass gate: independent polls found 41% of hiring managers never read them, while vendor surveys say 83% do. Write one only when asked, keep it under 250 words, and personalise it." data-ar="وتذكّر أيضاً: خطاب التقديم العام يُرفض فوراً من 72% من مسؤولي التوظيف (Resume Genius 2025) — والضعيف منه قد يُسقط مرشحاً قوياً. خطاب التقديم عامل ترجيح في مرحلة القائمة المختصرة، وليس بوابة أولى: استطلاعات مستقلة وجدت أن 41% من مسؤولي التوظيف لا يقرؤونها أبداً، بينما استطلاعات البائعين تقول إن 83% يقرؤونها. اكتبه فقط عند الطلب، وأبقه تحت 250 كلمة، وخصّصه للشركة.">وتذكّر أيضاً: خطاب التقديم العام يُرفض فوراً من 72% من مسؤولي التوظيف (Resume Genius 2025) — والضعيف منه قد يُسقط مرشحاً قوياً. خطاب التقديم عامل ترجيح في مرحلة القائمة المختصرة، وليس بوابة أولى: استطلاعات مستقلة وجدت أن 41% من مسؤولي التوظيف لا يقرؤونها أبداً، بينما استطلاعات البائعين تقول إن 83% يقرؤونها. اكتبه فقط عند الطلب، وأبقه تحت 250 كلمة، وخصّصه للشركة.</p>
+  <p class="note" data-en="Also remember: a generic cover letter is rejected instantly by 72% of hiring managers (Resume Genius 2025) — and a weak one can sink a strong candidate. A cover letter is a shortlist-stage tiebreaker, not a first-pass gate: independent polls found 41% of hiring managers never read them, while vendor surveys say 83% do. Write one only when asked, keep it under 250 words (this site’s own limit), and personalise it." data-ar="وتذكّر أيضاً: خطاب التقديم العام يُرفض فوراً من 72% من مسؤولي التوظيف (Resume Genius 2025) — والضعيف منه قد يُسقط مرشحاً قوياً. خطاب التقديم عامل ترجيح في مرحلة القائمة المختصرة، وليس بوابة أولى: استطلاعات مستقلة وجدت أن 41% من مسؤولي التوظيف لا يقرؤونها أبداً، بينما استطلاعات البائعين تقول إن 83% يقرؤونها. اكتبه فقط عند الطلب، وأبقه تحت 250 كلمة (حد خاص بهذا الموقع)، وخصّصه للشركة.">وتذكّر أيضاً: خطاب التقديم العام يُرفض فوراً من 72% من مسؤولي التوظيف (Resume Genius 2025) — والضعيف منه قد يُسقط مرشحاً قوياً. خطاب التقديم عامل ترجيح في مرحلة القائمة المختصرة، وليس بوابة أولى: استطلاعات مستقلة وجدت أن 41% من مسؤولي التوظيف لا يقرؤونها أبداً، بينما استطلاعات البائعين تقول إن 83% يقرؤونها. اكتبه فقط عند الطلب، وأبقه تحت 250 كلمة، وخصّصه للشركة.</span></p>
+  <h3 data-en="Quick Harvard list: don’t" data-ar="قائمة سريعة من هارفارد: لا تفعل">قائمة سريعة من هارفارد: لا تفعل</h3>
+  <p class="kbd-hint" data-en="From Harvard’s guide to a strong resume (Harvard FAS — Mignone Center for Career Success)." data-ar="من دليل جامعة هارفارد لإنشاء سيرة قوية (Harvard FAS — Mignone Center for Career Success).">من دليل جامعة هارفارد لإنشاء سيرة قوية (Harvard FAS — Mignone Center for Career Success).</p>
+  <ul>
+    <li>لا تبدأ أي نقطة بضمير "أنا" (I / We) — ابدأ بفعل عمل.</li>
+    <li>لا تبدأ سطور الخبرة بالتاريخ — التاريخ في نهاية السطر.</li>
+    <li>لا تترك فجوة في التواريخ بلا شرح — الفجوة المفسرة بصدق أفضل من حذف التاريخ.</li>
+    <li>لا تختصر أسماء الشركات أو الشهادات بطريقة غير مفهومة.</li>
+    <li>لا تستخدم أسلوباً سردياً أو عامية أو لغة مزخرفة — اكتب لتعبّر، لا لتُبهر.</li>
+    <li>لا تضع صورة أو عمراً أو جنساً أو قائمة مراجع في السيرة المرسلة أونلاين.</li>
+  </ul>
+</section>
+
+
+<!-- ============ FRESH GRADUATE ============ -->
+<section class="block" id="freshgrad">
+  <h2 data-en="Fresh graduate? Start here" data-ar="حديث تخرج؟ ابدأ من هنا">حديث تخرج؟ ابدأ من هنا</h2>
+  <p data-en="Your CV does not need work experience — it needs proof you can do the job. These rules come from the Indeed guides for new graduates." data-ar="سيرتك لا تحتاج خبرة عمل — تحتاج دليلاً على أنك تستطيع الشغل. هذه القواعد من أدلة Indeed للخريجين الجدد:">سيرتك لا تحتاج خبرة عمل — تحتاج دليلاً على أنك تستطيع الشغل. هذه القواعد من أدلة Indeed للخريجين الجدد:</p>
+  <ol>
+    <li><b>التعليم أولاً:</b> ضع التعليم والمشاريع قبل الخبرة العملية — فعّل "وضع حديث التخرج" في الباني (الخطوة ٢).</li>
+    <li><b>مشروع التخرج = وظيفة:</b> اكتبه كخبرة — الأدوات التي استخدمتها، دورك أنت، والنتيجة.</li>
+    <li><b>كل تجربة تُحسب:</b> تدريب صيفي، عمل تطوعي، عمل حر، مختبر منزلي (Home Lab) — كلها خبرة إن كتبتها كإنجاز بأدوات ونتيجة.</li>
+    <li><b>صفحة واحدة فقط:</b> سيرة الخريج الجديد صفحة واحدة، بترتيب زمني عكسي (الأحدث أولاً).</li>
+    <li><b>نبذة مهنية قصيرة:</b> 3–4 سطور — من أنت، وأقوى مهاراتك، ودليل واحد حقيقي.</li>
+    <li><b>اذكر فقط ما تستطيع إثباته:</b> لا تكتب مهارة لا تستطيع شرحها في المقابلة، ولا تكتب "معتمد" من غير شهادة حقيقية.</li>
+  </ol>
 </section>
 
 <!-- ============ SALARY ============ -->
 <section class="block" id="salary">
   <h2 data-en="5) Know your real salary before you apply" data-ar="٥) اعرف راتبك الحقيقي قبل ما تقدم">٥) اعرف راتبك الحقيقي قبل ما تقدم</h2>
   <p data-en="IT support in Egypt is a ladder, minimum first — “from X to Y”, not one number. All figures below are from verified research; certificates add no verified pay premium." data-ar="الدعم الفني في مصر سلّم، الحد الأدنى أولاً — «من X إلى Y»، وليس رقماً واحداً. كل الأرقام بالأسفل من بحث موثّق؛ والشهادات لا تضيف علاوة أجر موثقة.">الدعم الفني في مصر سلّم، الحد الأدنى أولاً — «من X إلى Y»، وليس رقماً واحداً. كل الأرقام بالأسفل من بحث موثّق؛ والشهادات لا تضيف علاوة أجر موثقة.</p>
+  <div id="salaryTableWrap">
   <table>
     <tr><th data-en="Stage" data-ar="المرحلة">المرحلة</th><th data-en="Monthly pay (EGP)" data-ar="الراتب الشهري (جنيه)">الراتب الشهري (جنيه)</th></tr>
     <tr><td data-en="Starting — some companies" data-ar="البداية — بعض الشركات">البداية — بعض الشركات</td><td>5,000</td></tr>
@@ -345,12 +578,30 @@ footer.site .credit{color:#fff;font-weight:700}
     <tr><td data-en="Sometimes, after 1–2 years" data-ar="أحياناً، بعد سنة أو سنتين">أحياناً، بعد سنة أو سنتين</td><td>20,000</td></tr>
     <tr><td data-en="Separate track: BPO, English B2/C1 — net incl. KPIs" data-ar="مسار منفصل: BPO بإنجليزية B2/C1 — صافي شامل الحوافز">مسار منفصل: BPO بإنجليزية B2/C1 — صافي شامل الحوافز</td><td>19,000 – 19,500</td></tr>
   </table>
-  <p class="kbd-hint" data-en="Gulf guide (from the Hub’s verified figures): Saudi Arabia ~SAR 5,000, Kuwait ~KWD 400, Bahrain ~BHD 500, Qatar ~QAR 5,000 — labelled as indicative, not survey ranges. Always check the ad and the cost of living before you accept." data-ar="دليل الخليج (من أرقام الـ Hub الموثقة): السعودية ~5,000 ريال، الكويت ~400 دينار، البحرين ~500 دينار، قطر ~5,000 ريال — موسومة كاسترشادية، وليست نطاقات مسحية. راجع الإعلان وتكلفة المعيشة دائماً قبل القبول.">دليل الخليج (من أرقام الـ Hub الموثقة): السعودية ~5,000 ريال، الكويت ~400 دينار، البحرين ~500 دينار، قطر ~5,000 ريال — موسومة كاسترشادية، وليست نطاقات مسحية. راجع الإعلان وتكلفة المعيشة دائماً قبل القبول.</p>
+  <h3>دليل الخليج (من أرقام الـ Hub الموثقة)</h3>
+  <table>
+    <tr><th>الدولة</th><th>الراتب الشهري</th></tr>
+    <tr><td>السعودية — دعم فني</td><td><span dir="ltr">SAR 7,000 – 10,000</span> (إعلان الرياض، نوفمبر 2026، خبرة +سنة)</td></tr>
+    <tr><td>قطر — دعم فني / Help Desk</td><td><span dir="ltr">QAR 3,000 – 4,500</span> (إعلان الدوحة؛ متوسط Indeed ‏~4,214)</td></tr>
+    <tr><td>الكويت — دعم فني (خريج جديد)</td><td><span dir="ltr">KWD 250 – 600</span> (ثقة منخفضة — استرشادي فقط)</td></tr>
+    <tr><td>البحرين — دعم فني (مبتدئ)</td><td><span dir="ltr">BHD 280 – 400</span> (ثقة منخفضة — استرشادي فقط)</td></tr>
+  </table>
+  <p class="kbd-hint">مسار منفصل: حساب فرنسي (B2 فرنسية + B1 إنجليزية) حتى 31,975 جنيه صافي — علاوة لغة، وليس راتب دعم فني عادي. الشهادات لا تضيف علاوة أجر موثقة (علاوة 0). الأجر بالساعة 34 جنيه صافي من 1 يناير 2027؛ والعلاوة السنوية 3% على الأقل من الأجر التأميني (حد أدنى 350 جنيه) من السنة المالية 2027. راجع الإعلان وتكلفة المعيشة دائماً قبل القبول.</p>
+  </div>
 </section>
 
 <!-- ============ COVER LETTER + EXPORT ============ -->
 <section class="block" id="coverletter">
-  <h2 data-en="6) Cover letter — short, personal, ≤ 250 words" data-ar="٦) خطاب التقديم — قصير، شخصي، ≤ 250 كلمة">٦) خطاب التقديم — قصير، شخصي، ≤ 250 كلمة</h2>
+  <h2 data-en="6) Cover letter — short, personal, ≤ 250 words (site rule)" data-ar="٦) خطاب التقديم — قصير، شخصي، ≤ 250 كلمة (قاعدة الموقع)">٦) خطاب التقديم — قصير، شخصي، ≤ 250 كلمة (قاعدة الموقع)</h2>
+  <p>خطابك عينة كتابة وجزء من الفرز — اكتبه فقط عند الطلب، وخصّصه للشركة، ولا تعيد كتابة سيرتك. البنية حسب إرشادات جامعة هارفارد:</p>
+  <ol>
+    <li><b>الافتتاحية (جملتان):</b> اسم الوظيفة بالظبط، وأقوى سبب واحد يجعلك مناسباً.</li>
+    <li><b>الإثبات (4–6 جمل):</b> قصة واحدة — مشروع واحد، رقم واحد حقيقي، ونتيجة واحدة.</li>
+    <li><b>الملاءمة (3–4 جمل):</b> لماذا هذه الشركة تحديداً — شيء محدد من الإعلان أو من موقع الشركة، لا ينطبق على أي شركة أخرى.</li>
+    <li><b>الخاتمة (جملتان):</b> توفرك للبدء، وشكر قصير.</li>
+  </ol>
+  <p class="note"><b>ملاحظة عن الطول:</b> إرشادات هارفارد تقول "صفحة واحدة كحد أقصى" (عملياً حوالي 250–400 كلمة). حد الـ 250 كلمة في هذا الموقع قاعدة خاصة بالموقع — أشد من هارفارد — لأن القصير المخصص يُقرأ أكثر من الطويل العام. التزم بحد الموقع عند استخدام المولّد هنا.</p>
+  <p class="kbd-hint">ومتى لا يُقرأ أصلاً؟ المصادر تختلف: استطلاعات البائعين تقول إن 83% من مسؤولي التوظيف يقرؤون الخطابات، بينما استطلاعات مستقلة وجدت أن 41% لا يقرؤونها أبداً. فالخطاب عامل ترجيح في مرحلة القائمة المختصرة، وليس بوابة أولى — والخطاب العام الضعيف يضر أكثر من غيابه. اكتبه فقط عند الطلب، وخصّصه دائماً.</p>
   <div class="grid2">
     <div><label for="clCompany" data-en="Company" data-ar="الشركة">الشركة</label><input id="clCompany" type="text" placeholder=""></div>
     <div><label for="clRole" data-en="Role" data-ar="الوظيفة">الوظيفة</label><input id="clRole" type="text" placeholder="IT Support Specialist"></div>
@@ -359,13 +610,33 @@ footer.site .credit{color:#fff;font-weight:700}
   </div>
   <div class="toolbar"><button class="btn small" type="button" id="genCover" data-en="Generate cover letter" data-ar="ولّد خطاب التقديم">ولّد خطاب التقديم</button></div>
   <textarea id="coverOut" rows="6" readonly placeholder=""></textarea>
+  <p id="clCount" class="kbd-hint"></p>
+</section>
+
+
+<!-- ============ LINKEDIN CONSISTENCY ============ -->
+<section class="block" id="linkedin">
+  <h2 data-en="Match LinkedIn with your CV — before you apply" data-ar="طابِق LinkedIn مع سيرتك — قبل ما تقدم">طابِق LinkedIn مع سيرتك — قبل ما تقدم</h2>
+  <p data-en="The recruiter compares LinkedIn with your CV before calling you. 67% of employers research candidates on social media before deciding (CareerBuilder 2026). Check these five points — saved in this browser only:" data-ar="مسؤول التوظيف يقارن LinkedIn بسيرتك قبل الاتصال بك. 67% من أصحاب العمل يبحثون عن المرشحين على وسائل التواصل قبل القرار (CareerBuilder 2026). تحقق من هذه النقاط الخمس — تُحفظ في متصفحك فقط:">مسؤول التوظيف يقارن LinkedIn بسيرتك قبل الاتصال بك. 67% من أصحاب العمل يبحثون عن المرشحين على وسائل التواصل قبل القرار (CareerBuilder 2026). تحقق من هذه النقاط الخمس — تُحفظ في متصفحك فقط:</p>
+  <div id="liList"></div>
+  <p id="liVerdict" class="kbd-hint"></p>
+  <div class="toolbar">
+    <button class="btn small" type="button" id="liCopyTitle" data-en="Copy my title as LinkedIn headline" data-ar="انسخ المسمى كعنوان LinkedIn">انسخ المسمى كعنوان LinkedIn</button>
+    <button class="btn small secondary" type="button" id="liCopySkills" data-en="Copy my skills list" data-ar="انسخ قائمة المهارات">انسخ قائمة المهارات</button>
+  </div>
+  <h3>عنوانك المهني (Headline)</h3>
+  <p>الصيغة: المسمى المستهدف | مهارتان أو ثلاث | دليل واحد أو سنة التخرج. مثال: IT Support Specialist | Windows, Networking, Troubleshooting | BIS Graduate 2025. ولا تترك العنوان الافتراضي "Student at …"، ولا تكتب "طموح" أو "شغوف" بدل مهارة حقيقية.</p>
+  <h3>النبذة (About) والمشاريع</h3>
+  <p><b>النبذة:</b> 3 فقرات قصيرة — من أنت وماذا تريد، ثم الدليل (مشاريع، مختبر، شهادات)، ثم ما تبحث عنه وكيف يصلون إليك. ضع المسمى المستهدف في أول سطرين.</p>
+  <p><b>المشاريع:</b> مشروعان على الأقل — جملة واحدة لكل مشروع: ماذا فعلت، وبأي أدوات، وما النتيجة — مع رابط إن وُجد.</p>
+  <p class="note"><b>تذكير:</b> توثيق الهوية على LinkedIn اختياري تماماً — LinkedIn نفسها تقول إن إضافة التوثيق غير مطلوبة لإكمال البروفايل أو التقديم. التوثيق إشارة ثقة إضافية فقط، وليس شرطاً للتقديم.</p>
 </section>
 
 <section class="block" id="export">
   <h2 data-en="7) Export — Word, PDF, plain text" data-ar="٧) التصدير — Word و PDF ونص عادي">٧) التصدير — Word و PDF ونص عادي</h2>
-  <p data-en="Safest format for online applications is plain .docx (4% parse failure — ResumeAdapter Q1 2026). Text-based PDF is fine if the text is selectable. Never send a scanned/image PDF or a designed Canva-style PDF for online applications." data-ar="أأمن صيغة للتقديم أونلاين هي .docx العادية (4% فشل تحليل — ResumeAdapter الربع الأول 2026). والـ PDF النصي مقبول إن كان النص قابلاً للتحديد. ولا ترسل أبداً PDF ممسوحاً ضوئياً أو مصمماً على طراز Canva للتقديم أونلاين.">أأمن صيغة للتقديم أونلاين هي .docx العادية (4% فشل تحليل — ResumeAdapter الربع الأول 2026). والـ PDF النصي مقبول إن كان النص قابلاً للتحديد. ولا ترسل أبداً PDF ممسوحاً ضوئياً أو مصمماً على طراز Canva للتقديم أونلاين.</p>
+  <p data-en="The Word file this site downloads is a Word-compatible .doc file (Word opens it directly) — it is NOT a genuine .docx (OOXML) file. The 4% parse-failure figure (ResumeAdapter Q1 2026) refers to genuine .docx files. Safest version for online applications is plain text (.txt), or a genuine .docx saved from Word itself. Text-based PDF is fine if the text is selectable. Never send a scanned/image PDF or a designed Canva-style PDF for online applications." data-ar="ملف Word الذي ينزّله هذا الموقع هو ملف .doc متوافق مع Word (يفتحه Word مباشرة) — وليس ملف .docx حقيقي (OOXML). ونسبة فشل التحليل 4% (ResumeAdapter الربع الأول 2026) تخص ملفات .docx الحقيقية. وأأمن نسخة للتقديم أونلاين هي النص العادي (.txt)، أو ملف .docx حقيقي محفوظ من Word نفسه. والـ PDF النصي مقبول إن كان النص قابلاً للتحديد. ولا ترسل أبداً PDF ممسوحاً ضوئياً أو مصمماً على طراز Canva للتقديم أونلاين.">ملف Word الذي ينزّله هذا الموقع هو ملف .doc متوافق مع Word (يفتحه Word مباشرة) — وليس ملف .docx حقيقي (OOXML). ونسبة فشل التحليل 4% (ResumeAdapter الربع الأول 2026) تخص ملفات .docx الحقيقية. وأأمن نسخة للتقديم أونلاين هي النص العادي (.txt)، أو ملف .docx حقيقي محفوظ من Word نفسه. والـ PDF النصي مقبول إن كان النص قابلاً للتحديد. ولا ترسل أبداً PDF ممسوحاً ضوئياً أو مصمماً على طراز Canva للتقديم أونلاين.</p>
   <div class="toolbar">
-    <button class="btn navy" type="button" id="expDoc" data-en="Download Word (.docx)" data-ar="تحميل Word (.docx)">تحميل Word (.docx)</button>
+    <button class="btn navy" type="button" id="expDoc" data-en="Download Word (.doc)" data-ar="تحميل Word (.doc)">تحميل Word (.doc)</button>
     <button class="btn" type="button" id="expPrint" data-en="Print / Save as PDF" data-ar="طباعة / حفظ PDF">طباعة / حفظ PDF</button>
     <button class="btn secondary" type="button" id="expTxt" data-en="Plain text (.txt — ATS version)" data-ar="نص عادي (.txt — نسخة ATS)">نص عادي (.txt — نسخة ATS)</button>
     <button class="btn secondary" type="button" id="expCoverTxt" data-en="Cover letter (.txt)" data-ar="خطاب التقديم (.txt)">خطاب التقديم (.txt)</button>
@@ -375,7 +646,7 @@ footer.site .credit{color:#fff;font-weight:700}
     <button class="btn small secondary" type="button" id="loadJsonBtn" data-en="Restore from backup" data-ar="استعادة من نسخة احتياطية">استعادة من نسخة احتياطية</button>
     <input type="file" id="loadJson" accept=".json" hidden>
   </div>
-  <p class="kbd-hint" data-en="File name: FirstName-LastName-Role — e.g. Amr-Mahdey-IT-Support-Specialist.docx. Before you send, check: right company name everywhere, right file name, correct attachments, LinkedIn dates match the CV." data-ar="اسم الملف: الاسم-المسمى — مثال: Amr-Mahdey-IT-Support-Specialist.docx. وقبل الإرسال تحقق: اسم الشركة الصحيح في كل مكان، واسم الملف الصحيح، والمرفقات الصحيحة، وتواريخ LinkedIn مطابقة للسيرة.">اسم الملف: الاسم-المسمى — مثال: Amr-Mahdey-IT-Support-Specialist.docx. وقبل الإرسال تحقق: اسم الشركة الصحيح في كل مكان، واسم الملف الصحيح، والمرفقات الصحيحة، وتواريخ LinkedIn مطابقة للسيرة.</p>
+  <p class="kbd-hint" data-en="File name: FirstName-LastName-Role — e.g. Amr-Mahdey-IT-Support-Specialist.doc. Before you send, check: right company name everywhere, right file name, correct attachments, LinkedIn dates match the CV." data-ar="اسم الملف: الاسم-المسمى — مثال: Amr-Mahdey-IT-Support-Specialist.doc. وقبل الإرسال تحقق: اسم الشركة الصحيح في كل مكان، واسم الملف الصحيح، والمرفقات الصحيحة، وتواريخ LinkedIn مطابقة للسيرة.">اسم الملف: الاسم-المسمى — مثال: Amr-Mahdey-IT-Support-Specialist.doc. وقبل الإرسال تحقق: اسم الشركة الصحيح في كل مكان، واسم الملف الصحيح، والمرفقات الصحيحة، وتواريخ LinkedIn مطابقة للسيرة.</p>
   <p class="note blue" data-en="Your data is saved automatically in this browser only (localStorage). Nothing is sent to any server. Use the JSON backup before clearing browser data." data-ar="بياناتك تُحفظ تلقائياً في هذا المتصفح فقط (localStorage). ولا شيء يُرسل لأي سيرفر. استخدم النسخة الاحتياطية JSON قبل مسح بيانات المتصفح.">بياناتك تُحفظ تلقائياً في هذا المتصفح فقط (localStorage). ولا شيء يُرسل لأي سيرفر. استخدم النسخة الاحتياطية JSON قبل مسح بيانات المتصفح.</p>
 </section>
 
@@ -388,11 +659,33 @@ footer.site .credit{color:#fff;font-weight:700}
 </section>
 
 </main>
-<footer class="site"><div class="wrap">
-  <p class="credit">Developed by Amr Mahdey</p>
-  <p data-en="Free, offline, no server, no account. All figures on this page come from the research cited next to them — no invented numbers." data-ar="مجاني، أوفلاين، من غير سيرفر، ومن غير حساب. كل الأرقام في هذه الصفحة من البحث المذكور بجانبها — ولا أرقام مخترعة.">مجاني، أوفلاين، من غير سيرفر، ومن غير حساب. كل الأرقام في هذه الصفحة من البحث المذكور بجانبها — ولا أرقام مخترعة.</p>
-  <p><a href="https://amrmahdey3-dotcom.github.io/apps/">amrmahdey3-dotcom.github.io/apps/</a></p>
-</div></footer>
+
+<!-- Statistics (Amr Stats — anonymous visit counter). -->
+<section class="amr-stats-section" aria-label="الإحصائيات">
+  <div class="wrap">
+    <div data-amr-stats="cvsite"></div>
+  </div>
+</section>
+
+<footer class="amui-xfoot">
+  <div class="amui-xfoot-inner">
+    <div class="amui-xfoot-links">
+      <a href="https://amrmahdey3-dotcom.github.io/apps/">بوابة التطبيقات</a>
+      <a href="https://amrmahdey3-dotcom.github.io/ccna-learn/">تعلم CCNA</a>
+      <a href="https://amrmahdey3-dotcom.github.io/cv-builder-site/">باني السيرة الذاتية</a>
+      <a href="https://amrmahdey3-dotcom.github.io/job-search/">البحث عن شغل</a>
+      <a href="https://amrmahdey3-dotcom.github.io/hr-personnel/">شؤون الموظفين</a>
+      <a href="https://amrmahdey3-dotcom.github.io/free-tools/">أدوات مجانية</a>
+      <a href="https://amrmahdey3-dotcom.github.io/personal-portfolio/">الملف الشخصي</a>
+      <a href="https://amrmahdey3-dotcom.github.io/apps-store/">متجر التطبيقات</a>
+      <a href="https://amrmahdey3-dotcom.github.io/English-Learn/">تعلم الإنجليزية</a>
+      <a href="https://www.linkedin.com/in/amr-osama-mahdey-029868418">LinkedIn</a>
+      <a href="https://github.com/amrmahdey3-dotcom">GitHub</a>
+    </div>
+    <p class="amui-xfoot-credit"><b>Developed by Amr Mahdey</b></p>
+  </div>
+  <div class="wrap" style="padding:0 16px 20px"><p style="margin:0;font-size:.9rem">مجاني، أوفلاين، من غير سيرفر، ومن غير حساب. كل الأرقام في هذه الصفحة من البحث المذكور بجانبها — ولا أرقام مخترعة.</p></div>
+</footer>
 <script>
 "use strict";
 /* CV Builder site — Amr Mahdey. HTML/CSS/JS only, localStorage, no server. */
@@ -410,37 +703,31 @@ try{if(localStorage.getItem("cvb-theme")==="dark")applyTheme(true);}catch(e){}
 
 const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const LS_KEY="cvb-site-v1";
+const LS_KEY="cvb-site-v1"; /* legacy site key — kept, never deleted */
+const WIZ_KEY="cvbuilder-wizard-v1"; /* app key (CVB_WIZ_KEY) */
+const LI_KEY="cvbuilder-linkedin-v1"; /* app key (CVB_LI_KEY) */
+const FRESH_KEY="cvbuilder-freshgrad-v1"; /* app key (CVB_FRESH_KEY) */
+const DOCLANG_KEY="cvbuilder-doclang-v1"; /* app key (CVB_DOCLANG_KEY) */
+/* PIN lock (cvbuilder-pin-v1) deliberately NOT added: it must not block the demo flow. */
+/* One-time migration: copy the legacy draft to the app key if the app key is absent. Old key is KEPT. */
+try{
+  if(!localStorage.getItem(WIZ_KEY)&&localStorage.getItem(LS_KEY)){
+    localStorage.setItem(WIZ_KEY,localStorage.getItem(LS_KEY));
+  }
+}catch(e){}
 
 /* ---------- data (verified sources in the plan / mistakes report) ---------- */
-const TITLES=[
-"IT Support Specialist","Help Desk Technician","Desktop Support Technician","Technical Support Specialist",
-"IT Technician","Service Desk Analyst","NOC Technician","Network Technician","Junior Systems Administrator",
-"Junior Network Engineer","Application Support Analyst","Computer Support Specialist","IT Operations Coordinator",
-"Cloud Support Associate","BPO Technical Support Agent","Customer Support Specialist (IT)","Field Support Technician",
-"Junior Cybersecurity Analyst","Junior Data Analyst","QA Tester / Junior QA Analyst",
-"Administrative Assistant","Data Entry Clerk","Customer Service Representative","Sales Associate",
-"Marketing Assistant","Human Resources Assistant","Junior Accountant","Office Assistant","Receptionist",
-"Logistics Coordinator Assistant","Procurement Assistant","Banking Customer Service Representative","Call Center Agent"];
-const SKILLS=["Windows 11","Windows Server","Active Directory","Microsoft 365","Networking (TCP/IP)","Subnetting","DNS / DHCP","CCNA","Troubleshooting","Help Desk Ticketing","Printers & Hardware","Microsoft Excel","PowerShell","Linux (basic)","Customer Support","Communication","Time Management","Problem Solving","Active Directory","VPN","CCTV","Backup & Restore"];
-const TEMPLATES=[
- {id:"ats",en:"ATS (default)",ar:"ATS (الافتراضي)",d:"Single column, safest for parsers"},
- {id:"classic",en:"Classic",ar:"كلاسيكي",d:"Serif headings, timeless"},
- {id:"modern",en:"Modern",ar:"عصري",d:"Navy top bar, gold accents"},
- {id:"minimal",en:"Minimal",ar:"بسيط",d:"Clean, lots of white space"},
- {id:"gulf",en:"Gulf",ar:"خليجي",d:"Nationality, visa & availability shown"},
- {id:"elegant",en:"Elegant",ar:"أنيق",d:"Serif, italic headings"}];
-const MISTAKES=[
- {t:"Typos / grammar errors",ar:"أخطاء إملائية ونحوية",fig:"77% of hiring managers call typos/bad grammar a deal-breaker; 59% reject for typos alone (Zippia, via JobSprout 2026).",fix:"Read the CV aloud once slowly; have someone else read it; check every company name and job title separately; run spell-check in every language.",before:"Recieved a managment award for costumer service.",after:"Received a management award for customer service."},
- {t:"Generic, untailored CV",ar:"سيرة عامة غير مخصصة",fig:"72% of recruiters reject CVs not customised to the role; 54% of candidates send the same CV everywhere (CareerBuilder; Jobscan 2025). A tailored CV is 6× more likely to land an interview.",fix:"Keep one master CV; for each application change the headline to match the job title, reorder experience so the most relevant comes first, and mirror the advert's wording where it honestly describes your skills.",before:"IT Support Specialist — same CV sent to every job.",after:"IT Support Specialist | Windows & Networking | CCNA — tailored to this ad."},
- {t:"Missing keywords (ATS mismatch)",ar:"كلمات مفتاحية ناقصة",fig:"Candidates include only 51% of relevant keywords; 66% of ATS cannot understand synonyms (Zippia; Jobscan 2025). Ideal match: 60–80%.",fix:"Copy the exact terms from the advert (\"Microsoft Excel\", not just \"spreadsheets\"; exact tech names like Active Directory). Spread keywords across summary, experience and skills.",before:"Good with spreadsheets and computers.",after:"Microsoft Excel, Windows 11, Active Directory."},
- {t:"Duties instead of achievements",ar:"واجبات بدلاً من إنجازات",fig:"43% of employers cite failure to show impact; quantified achievements are 40% more likely to shortlist (OfficeNeedle; TalentWorks 2023).",fix:"Action verb + what you did + result/scope with a number. \"Resolved 50+ inquiries daily with a 95% satisfaction score\" beats \"Handled customer calls.\"",before:"Responsible for reporting and handling customer complaints.",after:"Resolved 50+ customer inquiries daily with a 95% satisfaction score."},
- {t:"ATS-unfriendly format",ar:"تنسيق يعطّل أنظمة التتبع",fig:"34% of rejected CVs had a critical format failure; multi-column layout alone hit 41.8% (ResumeAdapter Q1 2026, n=10,000).",fix:"Single column, standard font (Arial/Calibri), standard headings, contact details in the body — never in header/footer. Plain .docx is the safest format (4% parse failure).",before:"Two-column Canva design with icons, skill bars and a photo.",after:"Single-column .docx, standard headings, plain text skills."},
- {t:"Lying / exaggerating",ar:"الكذب أو المبالغة",fig:"70% of workers admit lying on CVs; 41% of caught liars had their offer rescinded (ResumeLab 2023; Resume Builder).",fix:"Claim only what you can prove in an interview or a test. For a skill you are learning, say \"currently learning\" — never \"certified\" without a real certificate.",before:"Certified Linux Administrator (no certificate).",after:"Linux — currently learning (basic CLI)."},
- {t:"Unprofessional email address",ar:"بريد إلكتروني غير مهني",fig:"76% of recruiters instantly ignore applications with unprofessional emails (Interview Guys; Zippia).",fix:"A plain professional email (firstname.lastname@…). Phone with country code (+20 for Egypt). Add your LinkedIn URL.",before:"cool_guy_99@example.com",after:"firstname.lastname@example.com"},
- {t:"Wrong length / wrong format",ar:"الطول أو الصيغة الخاطئة",fig:"57% of employers would likely reject a CV longer than two pages (OfficeNeedle). Fresh graduates: 1 page is the norm.",fix:"Fresh graduates: 1 page. Experienced (10+ years): 2 pages. Submit as .docx (safest) or text-based PDF.",before:"A 5-page CV for a first job.",after:"One page: summary, skills, education, one project, experience."},
- {t:"Unexplained gaps / vague dates",ar:"فجوات غير مفسرة / تواريخ غامضة",fig:"Vague dates cost 3–5 seconds of a 7-second scan (ResuAI). Deleting dates is worse than a gap.",fix:"Keep real dates in one format throughout (March 2022 – June 2024), reverse-chronological. Explain gaps briefly and honestly (study, military service, freelance).",before:"2022–2023 (no months, no explanation).",after:"March 2022 – June 2024; gap explained: military service."},
- {t:"Clichés and generic objectives",ar:"كليشيهات وأهداف عامة",fig:"Over 50% of recruiters reject a CV full of clichés; 94% consider objective statements outdated (Zippia; TopResume 2023).",fix:"Replace the objective with a 3–4 line professional summary (what you are, strongest skills, one proof). List only skills you can demonstrate.",before:"Hard-working team player seeking a challenging position in a reputable company.",after:"IT Support Specialist with hands-on experience in Windows, Active Directory and network troubleshooting, supporting 40+ users a day."}];
+let TITLES=["IT Support Specialist", "Help Desk Technician", "Desktop Support Technician", "Technical Support Specialist", "IT Technician", "Service Desk Analyst", "NOC Technician", "Network Technician", "Junior Systems Administrator", "Junior Network Engineer", "Application Support Analyst", "Computer Support Specialist", "IT Operations Coordinator", "Cloud Support Associate", "BPO Technical Support Agent", "Customer Support Specialist (IT)", "Field Support Technician", "Junior Cybersecurity Analyst", "Junior Data Analyst", "QA Tester / Junior QA Analyst", "Administrative Assistant", "Data Entry Clerk", "Customer Service Representative", "Sales Associate", "Marketing Assistant", "Human Resources Assistant", "Junior Accountant", "Office Assistant", "Receptionist", "Logistics Coordinator Assistant", "Procurement Assistant", "Banking Customer Service Representative", "Call Center Agent", "Network Administrator", "System Administrator"];
+let SKILLS=["Windows 10", "Windows 11", "Active Directory", "Microsoft 365", "Office 365", "TCP/IP", "DNS", "DHCP", "VPN", "Remote Desktop", "Ticketing System", "ServiceNow", "Zendesk", "Jira", "Hardware Troubleshooting", "Software Installation", "Network Troubleshooting", "Printer Support", "Customer Service", "Problem Solving", "CCNA", "VLAN", "OSPF", "Subnetting", "IPv6", "Routing", "Switching", "Firewall", "Cisco IOS", "Wireshark", "Network Monitoring", "Communication Skills", "Time Management", "Teamwork", "Microsoft Excel", "Data Entry", "English (B2)", "Documentation", "Adaptability"];
+let TEMPLATES=[{"id": "ats", "en": "ATS Plain", "ar": "بسيط (ATS)", "descEn": "The safest layout for online applications", "descAr": "أأمن تنسيق للتقديم أونلاين"},{"id": "classic", "en": "Classic", "ar": "كلاسيكي", "descEn": "Navy headings, single column", "descAr": "عناوين كحلية، عمود واحد"},{"id": "modern", "en": "Modern", "ar": "عصري", "descEn": "Teal headings, single column", "descAr": "عناوين تركوازية، عمود واحد"},{"id": "minimal", "en": "Minimal", "ar": "بسيط", "descEn": "Plain black, maximum ATS safety", "descAr": "أسود بسيط، أقصى أمان لـ ATS"},{"id": "gulf", "en": "Gulf (2 pages)", "ar": "الخليج (صفحتان)", "descEn": "Nationality, visa status &amp; availability up front", "descAr": "الجنسية وحالة التأشيرة والتوفر في الأعلى"},{"id": "elegant", "en": "Elegant", "ar": "أنيق", "descEn": "Serif headings, single column", "descAr": "عناوين Serif، عمود واحد"}];
+let MISTAKES=[{"n": 1, "t": "Typos and grammar errors", "tAr": "أخطاء إملائية ونحوية", "fig": "77% of hiring managers say typos or bad grammar are a deal-breaker; 59% reject for typos alone (Zippia, via JobSprout 2026).", "figAr": "77% من مديري التوظيف يقولون إن الأخطاء الإملائية أو النحوية سبب للرفض؛ و59% يرفضون بسبب الأخطاء وحدها (Zippia، عبر JobSprout 2026).", "fix": "Read the CV aloud once slowly; have someone else read it; check every proper noun (company names, job titles) separately.", "fixAr": "اقرأ السيرة بصوت عالٍ مرة ببطء؛ واطلب من شخص آخر قراءتها؛ وتحقق من كل اسم علم (أسماء الشركات والمسميات) على حدة.", "before": "Received customer complaints and solved network issues.", "after": "Received customer complaints and solved network issues."}, {"n": 2, "t": "Generic, untailored CV", "tAr": "سيرة عامة غير مخصصة", "fig": "72% of recruiters reject CVs not customised to the role; 54% of candidates send the same CV everywhere (CareerBuilder; Jobscan 2025).", "figAr": "72% من مسؤولي التوظيف يرفضون سيرة غير مخصصة للدور؛ و54% من المرشحين يرسلون السيرة نفسها لكل مكان (CareerBuilder؛ Jobscan 2025).", "fix": "Keep one master CV; for each application, copy it and change the headline to match the job title, reorder experience so the most relevant comes first, and mirror the advert's wording where it honestly describes your skills.", "fixAr": "احتفظ بسيرة رئيسية واحدة؛ ولكل طلب انسخها وغيّر العنوان ليطابق مسمى الوظيفة، وأعد ترتيب الخبرة بحيث تأتي الأكثر صلة أولًا، وطابق صياغة الإعلان حيث تصف مهاراتك بصدق.", "before": "IT Support Specialist (same CV sent to every job)", "after": "IT Support Specialist | Windows & Networking | CCNA — tailored to this ad"}, {"n": 3, "t": "Missing keywords (ATS mismatch)", "tAr": "كلمات مفتاحية ناقصة", "fig": "Candidates include only 51% of relevant keywords; 66% of ATS cannot understand synonyms (Zippia; Jobscan 2025). Ideal match: 60–80%.", "figAr": "المرشحون يضيفون 51% فقط من الكلمات ذات الصلة؛ و66% من أنظمة التتبع لا تفهم المرادفات (Zippia؛ Jobscan 2025). والمطابقة المثالية: 60–80%.", "fix": "Copy the exact terms from the advert (e.g. \"Microsoft Excel\", not just \"spreadsheets\"; exact tech names like Active Directory). Spread keywords across summary, experience and skills.", "fixAr": "انسخ المصطلحات بالضبط من الإعلان (مثال: «Microsoft Excel» وليس «spreadsheets» فقط؛ وأسماء تقنيات دقيقة مثل Active Directory). ووزّع الكلمات على النبذة والخبرة والمهارات.", "before": "Good with spreadsheets and computers", "after": "Microsoft Excel, Windows 11, Active Directory"}, {"n": 4, "t": "Duties instead of achievements", "tAr": "واجبات بدل إنجازات", "fig": "43% of employers cite failure to show impact; CVs with quantified achievements are 40% more likely to make the shortlist (OfficeNeedle; TalentWorks 2023).", "figAr": "43% من أصحاب العمل يذكرون عدم إظهار الأثر كسبب رفض؛ والسير ذات الإنجازات المُقاسة أكثر احتمالًا للقائمة المختصرة بـ 40% (OfficeNeedle؛ TalentWorks 2023).", "fix": "Action verb + what you did + result/scope with a number. If figures are confidential, describe scope and the before/after change.", "fixAr": "فعل إنجاز + ماذا فعلت + نتيجة/نطاق برقم. وإن كانت الأرقام سرية، فصف النطاق والتغيير قبل/بعد.", "before": "Handled customer calls.", "after": "Resolved 50+ customer inquiries daily with a 95% satisfaction score."}, {"n": 5, "t": "ATS-unfriendly format", "tAr": "تنسيق لا يناسب أنظمة التتبع", "fig": "34% of rejected CVs had a critical format failure (ResumeAdapter Q1 2026, n=10,000 — vendor study, own scoring). Plain .docx parse failure: 4%.", "figAr": "34% من السير المرفوضة فيها فشل تنسيق حرج (ResumeAdapter الربع الأول 2026، 10,000 — دراسة بائع بتقييمه الخاص). ونسبة فشل قراءة .docx العادي: 4%.", "fix": "Single column, standard font (Arial/Calibri/Times New Roman), standard headings, contact details in the body — never in header/footer. Plain .docx is safest; text-based PDF is fine; never a scanned/image PDF.", "fixAr": "عمود واحد، وخط قياسي (Arial/Calibri/Times New Roman)، وعناوين قياسية، وبيانات اتصال في نص السيرة — وليس في الترويسة أو التذييل. و.docx العادي هو الأأمن؛ وPDF النصي مقبول؛ ولا ترسل أبدًا PDF ممسوحًا أو مصورًا.", "before": "Two-column Canva design with skill bars and icons", "after": "Single-column .docx, standard headings, contact details in the body"}, {"n": 6, "t": "Lying or exaggerating", "tAr": "الكذب أو المبالغة", "fig": "70% of workers admit lying on CVs; 41% of caught liars had their offer rescinded (ResumeLab 2023; Resume Builder).", "figAr": "70% من العاملين يعترفون بالكذب في السير؛ و41% ممن كُشف كذبهم سُحب عرضهم (ResumeLab 2023؛ Resume Builder).", "fix": "Claim only what you can prove in an interview or a test. For a skill you are learning, say \"currently learning\". Honest wording for training: \"completed practical training\" — never \"certified\" unless it is a real certificate.", "fixAr": "ادّعِ فقط ما تستطيع إثباته في مقابلة أو اختبار. ولمهارة تتعلمها قل «أتعلمها حاليًا». والصياغة الصادقة للتدريب: «أكملت تدريبًا عمليًا» — ولا تقل «معتمد» أبدًا إلا بشهادة حقيقية.", "before": "Certified Network Engineer — Linux expert", "after": "Completed practical training in networking; CCNA in progress; Linux CLI: currently learning"}, {"n": 7, "t": "Unprofessional email", "tAr": "بريد إلكتروني غير احترافي", "fig": "76% of recruiters instantly ignore applications with unprofessional email addresses (Interview Guys compilation).", "figAr": "76% من مسؤولي التوظيف يتجاهلون فورًا الطلبات ببريد إلكتروني غير احترافي (تجميع Interview Guys).", "fix": "A plain professional email (firstname.lastname@…). Phone with country code (+20 for Egypt). LinkedIn URL.", "fixAr": "بريد احترافي بسيط (firstname.lastname@…). وهاتف برمز الدولة (+20 لمصر). ورابط LinkedIn.", "before": "coolking12345@example.com", "after": "amr.mahdey@example.com"}, {"n": 8, "t": "Wrong length / wrong format", "tAr": "طول أو صيغة خاطئة", "fig": "57% of employers would likely reject a CV longer than two pages (OfficeNeedle). Gulf: file under 1 MB, Word or PDF only.", "figAr": "57% من أصحاب العمل قد يرفضون سيرة أطول من صفحتين (OfficeNeedle). وفي الخليج: الملف أقل من 1 ميجابايت، Word أو PDF فقط.", "fix": "Fresh graduates: 1 page. Experienced (10+ years): 2 pages. Cut old/irrelevant jobs and hobbies that do not help.", "fixAr": "حديثو التخرج: صفحة واحدة. وأصحاب الخبرة (10+ سنوات): صفحتان. واحذف الوظائف القديمة غير ذات الصلة والهوايات التي لا تفيد.", "before": "5-page CV for a fresh graduate", "after": "1-page CV: newest experience first, projects with links"}, {"n": 9, "t": "Unexplained gaps / vague dates", "tAr": "فجوات بلا تفسير أو تواريخ غامضة", "fig": "Only 18% of employers want gaps explained — but deleting dates is worse; vague dates cost 3–5 seconds of a 7-second scan (OfficeNeedle; ResuAI).", "figAr": "18% فقط من أصحاب العمل يريدون تفسير الفجوات — لكن حذف التواريخ أسوأ؛ والتواريخ الغامضة تكلف 3–5 ثوانٍ من فحص 7 ثوانٍ (OfficeNeedle؛ ResuAI).", "fix": "Keep real dates in one format throughout (e.g. March 2022 – June 2024), reverse-chronological, most recent first. Explain gaps briefly and honestly. Never delete dates.", "fixAr": "احتفظ بتواريخ حقيقية بصيغة واحدة طوال السيرة (مثال: مارس 2022 – يونيو 2024)، وبترتيب زمني عكسي، الأحدث أولًا. وفسّر الفجوات باختصار وصدق. ولا تحذف التواريخ أبدًا.", "before": "2022–2023 (job, no months, no explanation)", "after": "March 2022 – June 2024 — IT Support, Al-Ahram (gap: military service, completed)"}, {"n": 10, "t": "Wrong company name / bad file name / missing LinkedIn", "tAr": "اسم شركة خاطئ / اسم ملف سيئ / بلا LinkedIn", "fig": "Clear file names received 40% more views and were 2.3× more likely to progress (TalentWall 2023 — secondary report, no published methodology; treat as weak evidence).", "figAr": "أسماء الملفات الواضحة حصلت على مشاهدات أكثر بـ 40% وكانت أكثر احتمالًا للتقدم بـ 2.3 ضعف (TalentWall 2023 — تقرير ثانوي بلا منهجية منشورة؛ دليل ضعيف).", "fix": "Search the document for every proper noun and the target company before each send. Name the file FirstName-LastName-Role.pdf. Keep LinkedIn updated and consistent with the CV.", "fixAr": "ابحث في المستند عن كل اسم علم وعن الشركة المستهدفة قبل كل إرسال. وسمِّ الملف FirstName-LastName-Role.pdf. وحافظ على تحديث LinkedIn واتساقه مع السيرة.", "before": "resume_final_v3 (2).pdf — addressed to the wrong company", "after": "Amr-Mahdey-IT-Support-Specialist.pdf"}, {"n": 11, "t": "Clichés and generic objectives", "tAr": "كليشيهات وأهداف عامة", "fig": "Over 50% of recruiters will reject a CV full of clichés; 94% consider objective statements outdated (Zippia; TopResume 2023).", "figAr": "أكثر من 50% من مسؤولي التوظيف يرفضون سيرة مليئة بالكليشيهات؛ و94% يرون عبارات الهدف قديمة (Zippia؛ TopResume 2023).", "fix": "Replace the objective with a 3–4 line professional summary (what you are, your strongest skills, one proof). List only skills you can demonstrate.", "fixAr": "استبدل الهدف بنبذة مهنية من 3–4 سطور (من أنت، وأقوى مهاراتك، ودليل واحد). واذكر فقط المهارات التي تستطيع إثباتها.", "before": "Hard-working team player seeking a challenging position in a reputable company.", "after": "IT Support Specialist with hands-on experience in Windows, Active Directory and network troubleshooting, supporting 40+ users a day."}, {"n": 12, "t": "Photo on the CV", "tAr": "صورة في السيرة", "fig": "US context: 88% of CVs rejected for including a photo (SHRM 2023, via DEV.to). Regional exception: photos are common in Egypt/Gulf CVs — but Egypt tech guidance says never include one.", "figAr": "في السياق الأمريكي: 88% من السير تُرفض لإرفاق صورة (SHRM 2023، عبر DEV.to). واستثناء إقليمي: الصور شائعة في سير مصر والخليج — لكن إرشاد التقنية في مصر يقول لا صورة أبدًا.", "fix": "Photo OFF by default for online/ATS submissions; photo ON only as an explicit user choice for employers who ask for it.", "fixAr": "الصورة مغلقة افتراضيًا للتقديم أونلاين/عبر أنظمة التتبع؛ وتُفعّل فقط باختيار صريح منك لأصحاب العمل الذين يطلبونها.", "before": "Selfie photo at the top of an online-application CV", "after": "No photo — photo added only when the employer asks for one"}, {"n": 13, "t": "Machine-generated CV without personalisation", "tAr": "سيرة مولّدة آليًا دون تخصيص", "fig": "62% of employers say machine-generated CVs without customisation are more likely to be rejected; 53% of hiring managers flag it as the biggest CV red flag in 2026 (Clever.cv, 2026).", "figAr": "62% من أصحاب العمل يقولون إن السير المولّدة آليًا دون تخصيص أكثر احتمالًا للرفض؛ و53% من مديري التوظيف يرونها أكبر علامة حمراء في 2026 (Clever.cv، 2026).", "fix": "Use templates for structure and wording help — then rewrite every bullet with your own real numbers, projects and wording.", "fixAr": "استخدم القوالب للمساعدة في البنية والصياغة — ثم أعد كتابة كل نقطة بأرقامك ومشاريعك وصياغتك الحقيقية.", "before": "Generic machine-written bullets, identical to thousands of others", "after": "Same structure, rewritten with my own projects, tools and results"}, {"n": 14, "t": "Applying without reading the job description", "tAr": "التقديم دون قراءة وصف الوظيفة", "fig": "70% of hirers say fewer than half their applicants even meet the role's criteria (LinkedIn data, via FoundRole).", "figAr": "70% من أصحاب العمل يقولون إن أقل من نصف المتقدمين يستوفون معايير الدور أصلًا (بيانات LinkedIn، عبر FoundRole).", "fix": "Read the JD fully; check every \"required\" item before applying; do not apply if you miss a hard requirement (e.g. a licence or a location you cannot move to).", "fixAr": "اقرأ وصف الوظيفة كاملًا؛ وتحقق من كل بند «مطلوب» قبل التقديم؛ ولا تقدم إن كنت تفتقد شرطًا صلبًا (مثل رخصة أو موقع لا تستطيع الانتقال إليه).", "before": "Applied to 50 jobs in one hour without reading any ad", "after": "Read the ad, checked every required item, tailored the CV, then applied"}, {"n": 15, "t": "Wrong job title / wrong headline", "tAr": "مسمى وظيفي خاطئ", "fig": "A resume title matching the job title exactly makes a candidate 10.6× more likely to be interviewed (Jobscan 2025, via CoverSentry).", "figAr": "مطابقة عنوان السيرة لمسمى الوظيفة تمامًا تجعل المرشح أكثر احتمالًا للمقابلة بـ 10.6 أضعاف (Jobscan 2025، عبر CoverSentry).", "fix": "Headline = the exact job title you are applying for + 2–3 key skills (e.g. \"IT Support Specialist | Windows & Networking | CCNA\").", "fixAr": "العنوان = مسمى الوظيفة بالضبط + 2–3 مهارات أساسية (مثال: «IT Support Specialist | Windows & Networking | CCNA»).", "before": "Sales Professional (for a Business Development Manager role)", "after": "IT Support Specialist | Windows & Networking | CCNA"}, {"n": 16, "t": "Incomplete profiles / no follow-up / sloppy submission", "tAr": "ملفات ناقصة / بلا متابعة / إرسال مهمل", "fig": "67% of employers research candidates on social media before deciding; 54% have rejected applicants based solely on what they found (CareerBuilder, via CareerEnlightenment 2026).", "figAr": "67% من أصحاب العمل يبحثون عن المرشحين في وسائل التواصل قبل القرار؛ و54% رفضوا متقدمين بناءً على ما وجدوه فقط (CareerBuilder، عبر CareerEnlightenment 2026).", "fix": "Keep LinkedIn complete and consistent with the CV; follow up once after applying; re-check company name, file name and attachments before every send.", "fixAr": "حافظ على اكتمال LinkedIn واتساقه مع السيرة؛ وتابع مرة واحدة بعد التقديم؛ وأعد فحص اسم الشركة واسم الملف والمرفقات قبل كل إرسال.", "before": "Outdated LinkedIn, no follow-up, wrong file attached", "after": "LinkedIn matches the CV; one polite follow-up; file name checked before sending"}];
+let KEYWORDS=[]; /* app CVB_KEYWORDS (47) — loaded from data/cv-titles-keywords-v1.json */
+const LI_ITEMS=[
+ {id:"li-title",en:"Same job title on LinkedIn and the CV",ar:"نفس المسمى الوظيفي في LinkedIn والسيرة"},
+ {id:"li-dates",en:"Same employment dates on LinkedIn and the CV",ar:"نفس تواريخ التوظيف في LinkedIn والسيرة"},
+ {id:"li-companies",en:"Same company names on LinkedIn and the CV",ar:"نفس أسماء الشركات في LinkedIn والسيرة"},
+ {id:"li-skills",en:"Same top skills on LinkedIn and the CV",ar:"نفس أهم المهارات في LinkedIn والسيرة"},
+ {id:"li-photo",en:"Professional photo on LinkedIn (CV itself stays photo-free for ATS)",ar:"صورة احترافية في LinkedIn (والسيرة نفسها بلا صورة لتناسب ATS)"}];
 const TYPO_MAP={recieved:"received",seperate:"separate",occured:"occurred",managment:"management",experiance:"experience",costumer:"customer",adress:"address",tecnical:"technical",suport:"support",writting:"writing",enviroment:"environment",accomodate:"accommodate"};
 const VERBS=["Resolved","Reduced","Supported","Installed","Trained","Automated","Improved","Configured","Delivered","Maintained"];
 
@@ -452,8 +739,10 @@ let state={tpl:"ats",docLang:"en",fresh:false,photo:false,
   exp:[{title:"",company:"",dates:"",bullets:""}],
   proj:[{title:"",desc:""}]};
 let uiLang="ar";
-function load(){try{const s=localStorage.getItem(LS_KEY);if(s){const p=JSON.parse(s);state=Object.assign(state,p);}}catch(e){}}
-function save(){try{localStorage.setItem(LS_KEY,JSON.stringify(state));}catch(e){}}
+function load(){try{const s=localStorage.getItem(WIZ_KEY)||localStorage.getItem(LS_KEY);if(s){const p=JSON.parse(s);state=Object.assign(state,p);}}catch(e){}
+  try{const f=localStorage.getItem(FRESH_KEY);if(f==="1"||f==="0")state.fresh=f==="1";}catch(e){}
+  try{const d=localStorage.getItem(DOCLANG_KEY);if(d==="en"||d==="ar")state.docLang=d;}catch(e){}}
+function save(){try{localStorage.setItem(WIZ_KEY,JSON.stringify(state));}catch(e){}}
 load();
 
 /* ---------- i18n (UI) ---------- */
@@ -464,7 +753,8 @@ function applyLang(){
   document.documentElement.lang=uiLang; document.documentElement.dir=uiLang==="ar"?"rtl":"ltr";
   document.querySelectorAll("[data-en]").forEach(el=>{el.textContent=uiLang==="ar"?el.dataset.ar:el.dataset.en;});
   $("langBtn").textContent=UI[uiLang].langBtn;
-  renderTemplates(); renderMistakes();
+  renderTemplates(); renderMistakes(); renderLinkedIn();
+  if(SALARY_JSON)renderSalary(SALARY_JSON);
 }
 $("langBtn").addEventListener("click",()=>{uiLang=uiLang==="ar"?"en":"ar";applyLang();render();});
 
@@ -483,9 +773,9 @@ document.querySelectorAll("[data-next]").forEach(b=>b.addEventListener("click",(
 const FIELDS=[["fName","name"],["fCity","city"],["fPhone","phone"],["fEmail","email"],["fLinked","linkedin"],["fNationality","nationality"],["fMilitary","military"],["fAvail","avail"],["fTitle","title"],["fSummary","summary"],["fDegree","degree"],["fSchool","school"],["fEduDates","eduDates"],["fGrade","grade"],["fSkillsCustom","skillsCustom"],["fLangs","langs"],["fCerts","certs"]];
 FIELDS.forEach(([id,key])=>{const el=$(id);if(!el)return;el.value=state[key]||"";
   el.addEventListener("input",()=>{state[key]=el.value;save();render();});});
-$("freshMode").checked=!!state.fresh; $("freshMode").addEventListener("change",e=>{state.fresh=e.target.checked;save();render();});
+$("freshMode").checked=!!state.fresh; $("freshMode").addEventListener("change",e=>{state.fresh=e.target.checked;try{localStorage.setItem(FRESH_KEY,state.fresh?"1":"0");}catch(err){}save();render();});
 $("photoToggle").checked=!!state.photo; $("photoToggle").addEventListener("change",e=>{state.photo=e.target.checked;save();render();});
-$("docLang").value=state.docLang; $("docLang").addEventListener("change",e=>{state.docLang=e.target.value;save();render();});
+$("docLang").value=state.docLang; $("docLang").addEventListener("change",e=>{state.docLang=e.target.value;try{localStorage.setItem(DOCLANG_KEY,state.docLang);}catch(err){}save();render();});
 
 /* titles + skills */
 $("titleList").innerHTML=TITLES.map(t=>`<option value="${esc(t)}">`).join("");
@@ -528,17 +818,18 @@ renderRows();
 
 /* example fill (clearly marked — user must replace with real data) */
 $("fillExample1").addEventListener("click",()=>{
-  Object.assign(state,{name:"Amr Mahdey",city:"Menoufia, Egypt",phone:"+20 10 9916 3280",email:"amr.osama.mehdy@gmail.com",
-    linkedin:"linkedin.com/in/amr-osama-mahdey-029868418",nationality:"Egyptian",military:"Exempt",avail:"Immediate joiner",
-    title:"IT Support Specialist",summary:"IT Support Specialist with hands-on experience in Windows, Active Directory and network troubleshooting, supporting 40+ users a day.",
-    degree:"Bachelor of Business Information Systems",school:"Egyptian Institute, Alexandria Academy for Management and Accounting",
+  Object.assign(state,{name:"Ahmed Mohamed",city:"Cairo, Egypt",phone:"+20 100 000 0000",email:"ahmed.mohamed@example.com",
+    linkedin:"linkedin.com/in/ahmed-mohamed",nationality:"Egyptian",military:"Exempt",avail:"Immediate joiner",
+    title:"IT Support Specialist",summary:"IT Support Specialist with hands-on experience in Windows, Active Directory and network troubleshooting, supporting [number] users a day.",
+    degree:"Bachelor of Business Information Systems",school:"Example University",
     eduDates:"September 2021 – June 2025",grade:"Good",langs:"Arabic (Native), English (Intermediate)"});
   FIELDS.forEach(([id,key])=>{const el=$(id);if(el)el.value=state[key]||"";});
   save();render();
   alert(uiLang==="ar"?"هذه بيانات مثال فقط — بدّل كل كلمة ببياناتك الحقيقية قبل التصدير.":"This is example data only — replace every word with your own real information before exporting.");
 });
 $("clearAll").addEventListener("click",()=>{if(!confirm(uiLang==="ar"?"مسح كل البيانات؟":"Clear all data?"))return;
-  localStorage.removeItem(LS_KEY);location.reload();});
+  try{localStorage.removeItem(WIZ_KEY);localStorage.removeItem(LS_KEY);}catch(e){}
+  location.reload();});
 
 /* summary alternatives (rule-based, no invented numbers) */
 $("altSummary").addEventListener("click",()=>{
@@ -621,7 +912,7 @@ function review(){
    [state.summary.length>40&&!cliché,"Summary present, no clichés","نبذة موجودة بلا كليشيهات","Summary without clichés","نبذة بلا كليشيهات"],
    [state.skills.length+(state.skillsCustom?1:0)>=5,"At least 5 demonstrable skills","5 مهارات قابلة للإثبات على الأقل","At least 5 skills","5 مهارات على الأقل"],
    [quantified,"At least one quantified achievement","إنجاز مرقّم واحد على الأقل","Quantified achievement","إنجاز مرقّم"],
-   [wordCount()>=150&&wordCount()<=600,"Length 150–600 words","الطول 150–600 كلمة","Length 150–600 words","طول 150–600 كلمة"],
+   [wordCount()>=150&&wordCount()<=600,"Length 150–600 words (site guideline)","الطول 150–600 كلمة (دليل الموقع — تقدير داخلي، وليس قاعدة موثقة)","Length 150–600 words (site guideline)","طول 150–600 كلمة (دليل الموقع)"],
    [state.exp.every(e=>!e.title||e.dates)||state.exp.length===0,"Dates present on every role","تواريخ على كل وظيفة","Dates on every role","تواريخ على كل وظيفة"],
    [!state.photo,"No photo (best for online / ATS)","بلا صورة (الأفضل أونلاين)","Remove the photo","إزالة الصورة"],
    [typoHits.length===0,"No common typos found","لا أخطاء إملائية شائعة","Fix typos","تصحيح الأخطاء الإملائية"]];
@@ -646,17 +937,23 @@ function render(){
 
 /* ---------- templates ---------- */
 function renderTemplates(){
-  $("tplPicker").innerHTML=TEMPLATES.map(t=>`<button type="button" class="tpl${state.tpl===t.id?" on":""}" data-tpl="${t.id}"><b>${uiLang==="ar"?t.ar:t.en}</b><span>${esc(t.d)}</span></button>`).join("");
+  const order=["ats","classic","modern","minimal","gulf","elegant"];
+  const sorted=[...TEMPLATES].sort((a,b)=>order.indexOf(a.id)-order.indexOf(b.id));
+  $("tplPicker").innerHTML=sorted.map(t=>{const d=uiLang==="ar"?(t.dAr||t.d||t.descAr||""):(t.d||t.descEn||"");
+    const label=(uiLang==="ar"?t.ar:t.en)+(t.id==="ats"?(uiLang==="ar"?" (الافتراضي)":" (default)"):"");
+    return `<button type="button" class="tpl${state.tpl===t.id?" on":""}" data-tpl="${t.id}"><b>${esc(label)}</b><span>${esc(d)}</span></button>`;}).join("");
   document.querySelectorAll("[data-tpl]").forEach(b=>b.addEventListener("click",()=>{state.tpl=b.dataset.tpl;save();renderTemplates();render();}));
 }
 renderTemplates();
 
 /* ---------- mistakes ---------- */
 function renderMistakes(){
-  $("mistakeList").innerHTML=MISTAKES.map((m,i)=>`<details class="mistake"><summary>${i+1}. ${esc(uiLang==="ar"?m.ar:m.t)}</summary>
-   <p class="fig">${esc(m.fig)}</p><p class="fix"><b>${uiLang==="ar"?"الإصلاح:":"Fix:"}</b> ${esc(m.fix)}</p>
+  $("mistakeList").innerHTML=MISTAKES.map((m,i)=>{const t=uiLang==="ar"?(m.tAr||m.ar||m.t):m.t;
+   const fig=uiLang==="ar"?(m.figAr||m.fig):m.fig; const fix=uiLang==="ar"?(m.fixAr||m.fix):m.fix;
+   return `<details class="mistake"><summary>${m.n||i+1}. ${esc(t)}</summary>
+   <p class="fig">${esc(fig)}</p><p class="fix"><b>${uiLang==="ar"?"الإصلاح:":"Fix:"}</b> ${esc(fix)}</p>
    <div class="before-after"><div class="ba-bad"><b>✕ ${uiLang==="ar"?"قبل":"Before"}</b><br>${esc(m.before)}</div>
-   <div class="ba-good"><b>✓ ${uiLang==="ar"?"بعد":"After"}</b><br>${esc(m.after)}</div></div></details>`).join("");
+   <div class="ba-good"><b>✓ ${uiLang==="ar"?"بعد":"After"}</b><br>${esc(m.after)}</div></div></details>`;}).join("");
 }
 renderMistakes();
 
@@ -673,7 +970,9 @@ $("runAts").addEventListener("click",()=>{
   const hits=kws.filter(k=>cv.includes(k)), miss=kws.filter(k=>!cv.includes(k));
   const pct=kws.length?Math.round(hits.length/kws.length*100):0;
   const verdict=pct>=60?(uiLang==="ar"?"مطابقة جيدة — الهدف 60–80%":"Good match — target 60–80%"):(uiLang==="ar"?"مطابقة ضعيفة — انسخ المصطلحات بالظبط من الإعلان":"Weak match — copy the ad's exact terms");
+  const appHits=KEYWORDS.filter(k=>cv.includes(k.toLowerCase()));
   $("atsOut").innerHTML=`<div class="scorebar"><div class="score-num ${pct>=60?"good":"low"}">${pct}%</div><div><b>${esc(verdict)}</b><br><span class="kbd-hint">${hits.length}/${kws.length} ${uiLang==="ar"?"كلمة مطابقة":"keywords matched"}</span></div></div>
+   ${KEYWORDS.length?`<p><b>${uiLang==="ar"?"كلمات مفتاحية أساسية (من التطبيق) في سيرتك:":"Core keywords (from the app) in your CV:"}</b> ${appHits.map(h=>`<span class="hit-chip">${esc(h)}</span>`).join("")||"—"} <span class="kbd-hint">${appHits.length}/${KEYWORDS.length}</span></p>`:""}
    <p><b>${uiLang==="ar"?"موجودة:":"Found:"}</b> ${hits.map(h=>`<span class="hit-chip">${esc(h)}</span>`).join("")||"—"}</p>
    <p><b>${uiLang==="ar"?"ناقصة — أضفها فقط إن كنت تملكها فعلاً:":"Missing — add only if you genuinely have it:"}</b><br>${miss.map(h=>`<span class="miss-chip">${esc(h)}</span>`).join("")||"—"}</p>`;
 });
@@ -720,7 +1019,9 @@ $("genCover").addEventListener("click",()=>{
   const c=$("clCompany").value||"[Company]", p=$("clProof").value||"[your strongest proof]", w=$("clWhy").value||"[something specific about this company]";
   const letter=`Dear Hiring Manager at ${c},\n\nI am applying for the ${t} role. ${p}. I am writing because ${w}.\n\nMy experience in ${t} taught me to solve problems at first contact and document every fix so the team reuses it. I would welcome the chance to bring that to ${c}.\n\nThank you for your time.\n${n}\n${state.phone||""} | ${state.email||""}`;
   $("coverOut").value=letter;
-  $("coverOut").dataset.words=letter.split(/\s+/).length;
+  const wc=letter.split(/\s+/).filter(Boolean).length;
+  $("coverOut").dataset.words=wc;
+  const cc=$("clCount"); if(cc)cc.textContent=(uiLang==="ar"?`عدد الكلمات: ${wc} / 250 (حد الموقع)`:`Words: ${wc} / 250 (site limit)`)+(wc>250?(uiLang==="ar"?" — فوق حد الموقع، قصّر الخطاب.":" — over the site limit, shorten it."):"");
 });
 
 /* ---------- export ---------- */
@@ -728,7 +1029,7 @@ function fileName(ext){const n=(state.name||"CV").trim().replace(/\s+/g,"-");con
 function download(blob,name){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);}
 $("expDoc").addEventListener("click",()=>{
   const html=`<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>CV</title></head><body>${cvText().html}</body></html>`;
-  download(new Blob(["\ufeff",html],{type:"application/vnd.openxmlformats-officedocument.wordprocessingml.document"}),fileName("docx"));});
+  download(new Blob(["\ufeff",html],{type:"application/msword"}),fileName("doc"));});
 $("expPrint").addEventListener("click",()=>window.print());
 $("expTxt").addEventListener("click",()=>download(new Blob([cvText().text],{type:"text/plain;charset=utf-8"}),fileName("txt")));
 $("expCoverTxt").addEventListener("click",()=>{if(!$("coverOut").value)$("genCover").click();download(new Blob([$("coverOut").value],{type:"text/plain;charset=utf-8"}),"Cover-Letter.txt");});
@@ -737,7 +1038,513 @@ $("loadJsonBtn").addEventListener("click",()=>$("loadJson").click());
 $("loadJson").addEventListener("change",e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();
   r.onload=()=>{try{const p=JSON.parse(r.result);state=Object.assign(state,p);save();location.reload();}catch(err){alert("Invalid backup file.");}};r.readAsText(f);});
 
-applyLang(); render();
+/* ---------- LinkedIn consistency checklist (app CVB_LI_KEY) ---------- */
+function liTicks(){try{return JSON.parse(localStorage.getItem(LI_KEY)||"{}");}catch(e){return {};}}
+function renderLinkedIn(){
+  const box=$("liList"); if(!box)return;
+  const ticks=liTicks();
+  box.innerHTML=LI_ITEMS.map(it=>`<label style="display:flex;gap:8px;align-items:flex-start;font-weight:400;margin-top:8px"><input type="checkbox" data-li="${it.id}"${ticks[it.id]?" checked":""} style="width:24px;height:24px;min-height:24px;margin-top:0"> <span>${esc(uiLang==="ar"?it.ar:it.en)}</span></label>`).join("");
+  box.querySelectorAll("[data-li]").forEach(cb=>cb.addEventListener("change",()=>{
+    const t=liTicks(); t[cb.dataset.li]=cb.checked;
+    try{localStorage.setItem(LI_KEY,JSON.stringify(t));}catch(e){}
+    liVerdict();}));
+  liVerdict();
+}
+function liVerdict(){
+  const v=$("liVerdict"); if(!v)return;
+  const ticks=liTicks();
+  const missing=LI_ITEMS.filter(it=>!ticks[it.id]);
+  v.textContent=missing.length===0
+    ?(uiLang==="ar"?"متسق ✓ — LinkedIn يطابق سيرتك في النقاط الخمس.":"Consistent ✓ — LinkedIn matches your CV on all five points.")
+    :(uiLang==="ar"?"أصلح هذه: ":"Fix these: ")+missing.map(it=>uiLang==="ar"?it.ar:it.en).join("؛ ");
+}
+$("liCopyTitle").addEventListener("click",()=>{
+  const t=state.title||"";
+  if(navigator.clipboard&&t)navigator.clipboard.writeText(t);
+  $("liVerdict").textContent=t?(uiLang==="ar"?"تم نسخ المسمى — الصقه كعنوان LinkedIn.":"Title copied — paste it as your LinkedIn headline."):(uiLang==="ar"?"اكتب المسمى في الخطوة ٢ أولاً.":"Write your job title in step 2 first.");
+});
+$("liCopySkills").addEventListener("click",()=>{
+  const all=[...state.skills,...(state.skillsCustom?state.skillsCustom.split(",").map(x=>x.trim()).filter(Boolean):[])];
+  if(navigator.clipboard&&all.length)navigator.clipboard.writeText(all.join(", "));
+  $("liVerdict").textContent=all.length?(uiLang==="ar"?"تم نسخ قائمة المهارات.":"Skills list copied."):(uiLang==="ar"?"أضف مهارات في الخطوة ٤ أولاً.":"Add skills in step 4 first.");
+});
+
+/* ---------- salary ladder render (data/salary-ladder-v1.json) ---------- */
+let SALARY_JSON=null;
+function renderSalary(j){
+  SALARY_JSON=j; const w=$("salaryTableWrap"); if(!w||!j)return;
+  const eg=j.egyptLadder, bpo=j.egyptBpo;
+  const egRows=[[ "البداية — بعض الشركات","5,000"],["البداية — شركات أخرى","7,000"],
+    ["الحد الأدنى القانوني للقطاع الخاص — من 1 يناير 2027","8,500"],
+    ["مع الخبرة، تدريجياً","15,000"],["أحياناً، بعد سنة أو سنتين","20,000"],
+    ["مسار منفصل: BPO بإنجليزية B2/C1 — صافي شامل الحوافز","19,000 – 19,500"]]
+    .map(r=>`<tr><td>${r[0]}</td><td><span dir="ltr">${r[1]}</span></td></tr>`).join("");
+  const gulfRows=j.gulf.map(g=>{
+    const conf=g.confidence?` (${uiLang==="ar"?"ثقة منخفضة — استرشادي فقط":"LOW confidence — indicative only"})`:"";
+    return `<tr><td>${esc(g.region)} — ${esc(g.role)}</td><td><span dir="ltr">${esc(g.currency.split(" ")[0])} ${g.range.min.toLocaleString("en-US")} – ${g.range.max.toLocaleString("en-US")}</span>${esc(conf)}<br><span class="kbd-hint">${esc(g.note)}</span></td></tr>`;}).join("");
+  w.innerHTML=`<table><tr><th>${uiLang==="ar"?"المرحلة":"Stage"}</th><th>${uiLang==="ar"?"الراتب الشهري (جنيه)":"Monthly pay (EGP)"}</th></tr>${egRows}</table>
+  <p class="kbd-hint">${uiLang==="ar"?"الحد الأدنى القانوني 8,500 جنيه من 1 يناير 2027 (كان 7,000 حتى 31 ديسمبر 2026). نقطتا البداية 5,000 و7,000 من إعلانات نوفمبر 2026 قبل سريان الحد الجديد — وليستا نقطتي بداية قانونيتين بعد 1 يناير 2027.":"Legal minimum EGP 8,500 from 1 Jan 2027 (was 7,000 until 31 Dec 2026). The 5,000 / 7,000 starting points come from Nov 2026 ads before the new minimum — not legal starting points after 1 Jan 2027."}</p>
+  <h3>${uiLang==="ar"?"دليل الخليج (من أرقام الـ Hub الموثقة)":"Gulf guide (from the Hub’s verified figures)"}</h3>
+  <table><tr><th>${uiLang==="ar"?"الدولة":"Country"}</th><th>${uiLang==="ar"?"الراتب الشهري":"Monthly pay"}</th></tr>${gulfRows}</table>
+  <p class="kbd-hint">${uiLang==="ar"?`مسار منفصل: BPO بإنجليزية B2/C1 — ${bpo.range.min.toLocaleString("en-US")}–${bpo.range.max.toLocaleString("en-US")} جنيه صافي شامل الحوافز (أساسي ~13,500 + حوافز ~5,500، مواصلات متوفرة). حساب فرنسي حتى 31,975 جنيه صافي — علاوة لغة، وليس راتب دعم فني عادي. الشهادات لا تضيف علاوة أجر موثقة (علاوة 0). الأجر بالساعة ${eg.hourlyWageNet.amount} جنيه صافي من 1 يناير 2027؛ والعلاوة السنوية 3% على الأقل من الأجر التأميني (حد أدنى 350 جنيه) من السنة المالية 2027. راجع الإعلان وتكلفة المعيشة دائماً قبل القبول.`:`Separate track: BPO English B2/C1 — EGP ${bpo.range.min.toLocaleString("en-US")}–${bpo.range.max.toLocaleString("en-US")} net incl. KPIs (base ~13,500 + KPIs ~5,500, transport provided). French account up to EGP 31,975 net — a language premium, not a normal IT salary. Certificates add no verified pay premium (0). Hourly wage EGP ${eg.hourlyWageNet.amount} net from 1 Jan 2027; annual increment at least 3% of insurable wage (min EGP 350) from fiscal year 2027. Always check the ad and cost of living before accepting.`}</p>`;
+}
+
+/* ---------- shared data loader (fetch JSON, fallback = built-in data) ---------- */
+async function loadSharedData(){
+  try{
+    const [tpl,mst,tk,sal]=await Promise.all([
+      fetch("data/cv-templates-v1.json").then(r=>{if(!r.ok)throw new Error("templates");return r.json();}),
+      fetch("data/cv-mistakes-v1.json").then(r=>{if(!r.ok)throw new Error("mistakes");return r.json();}),
+      fetch("data/cv-titles-keywords-v1.json").then(r=>{if(!r.ok)throw new Error("titles");return r.json();}),
+      fetch("data/salary-ladder-v1.json").then(r=>{if(!r.ok)throw new Error("salary");return r.json();})]);
+    TEMPLATES=tpl.templates.map(t=>({id:t.id,en:t.en,ar:t.ar,descEn:t.descEn,descAr:t.descAr}));
+    MISTAKES=mst.mistakes;
+    TITLES=tk.titles.all.slice();
+    KEYWORDS=tk.keywords.slice();
+    const lib=tk.skillsLibrary;
+    SKILLS=[...lib.it,...lib.networking,...lib.general].filter((v,i,a)=>a.indexOf(v)===i);
+    $("titleList").innerHTML=TITLES.map(t=>`<option value="${esc(t)}">`).join("");
+    renderTemplates(); renderMistakes(); renderSkills(); renderSalary(sal); render();
+  }catch(e){/* offline/file:// — built-in fallback data stays in place */}
+}
+loadSharedData();
+
+applyLang(); renderLinkedIn(); render();
+</script>
+<script>
+/* Firebase config — Amr Mahdey Apps (stats only; loaded on demand by the Amr Stats snippet). */
+var FB_CONFIG = {apiKey: '<redacted>', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: 'G-TYVZG08KG7'};
+</script>
+<script>
+/* ============ Amr Mahdey Stats — anonymous visit counter + dashboard ============
+   CANONICAL SNIPPET v2 — inline this whole block into every app and site file.
+   Worker replaces cvsite and ar only ('en' for apps, 'ar' for sites).
+   App IDs: nettools | hub | hr | cvbuilder | english | portal |
+            ccna | cvsite | jobsearch | hrpersonnel | freetools | portfolio |
+            appsstore | englishsite
+   LAYOUT (v2): matches the preview mockup "معاينة لوحة الإحصائيات"
+   (artifact m-yn-lwh-l-hsy-yt) — navy/gold, Arabic RTL: 4 cards
+   (total visits / today's visits / unique visitors / regions count),
+   bar chart (last 7 days), regions list with relative bars, regions-in-Egypt
+   block, per-app breakdown, age-brackets section in its natural empty state
+   with explanation. Mockup numbers were illustrative only; this dashboard
+   shows REAL data from the counter below — never invented numbers.
+   HONEST DEFINITIONS (do not change):
+   - Total / today's visits: cloud totals when readable, else local loads.
+   - Unique visitors: UNIQUE DEVICES TODAY from the cloud day document
+     (the counter dedupes one device once per day per app). Local-only the
+     card shows "–" + the uniqueNeedCloud note — a local count cannot know
+     other devices. Never show local loads as "unique visitors".
+   - Regions count: number of distinct timezones seen (approximate regions).
+     Region is an APPROXIMATION from device timezone + language — labelled
+     as such, never an exact country.
+   - Regions-in-Egypt: only the Cairo-timezone count can be shown; a
+     governorate breakdown is NOT available from timezone data (note says so).
+   - Age: NEVER collected, NEVER invented. The age section shows the 5
+     brackets with empty bars + the explanation note until Firebase Analytics
+     reports brackets (only once traffic is high enough).
+   RULES (do not break):
+   - ZERO network at page load. No fetch, no script injection, no console
+     output of any kind at load. Counting is local-only at load.
+   - Cloud (Firestore) + Firebase Analytics load ONLY on first user
+     interaction (pointerdown / keydown / scroll, once per load) or when the
+     Stats panel / Account panel opens. On a blocked network that attempt
+     costs 1 console error (Chromium logs any failed fetch — round-32
+     precedent, same as the Account panel); in production (online visitors)
+     it costs nothing. Never attempt twice in one load.
+   - Anonymous only: no IP, no identifiers, no personal data.
+   - All failures silent (try/catch everywhere, no console.* calls).
+   - localStorage key: amr-stats-v1 (shared per origin across all apps/sites).
+   - Firestore (only when reachable AND the stats rules are applied in the
+     console): stats-v1/{appId} {totalVisits, regions, updatedAt} and
+     stats-v1/{appId}/days/{YYYY-MM-DD} {visits, regions}. Cloud counts one
+     device once per day per app (local dedupe flag). If the rules are not
+     applied yet, writes are denied silently and the dashboard stays local.
+   - Firebase Analytics: only if FB_CONFIG.measurementId is set (Amr enables
+     Analytics in the console and gives the ID). Otherwise the dashboard
+     shows the analyticsOff note. No measurementId => no analytics fetch.
+   ========================================================================== */
+(function () {
+  var APP_ID = 'cvsite';
+  var DEFAULT_LANG = 'ar';
+  var LS_KEY = 'amr-stats-v1';
+  var SDK = 'https://www.gstatic.com/firebasejs/10.12.2/';
+  var cloudAttempted = false, cloudReady = false, analyticsDone = false;
+  var memFallback = null;
+  var cloudCache = null, cloudWeekCache = null;
+
+  var STRINGS = {
+    ar: { statsTitle: 'الإحصائيات', totalVisits: 'إجمالي الزيارات', todayVisits: 'زيارات اليوم', uniqueVisitors: 'زوار مميزون', regionsCount: 'عدد المناطق', daysVisited: 'أيام الزيارة', region: 'المنطقة (تقريبية)', thisDevice: 'هذا الجهاز', allDevices: 'كل الأجهزة', last7Days: 'زيارات آخر 7 أيام', ageTitle: 'الفئات العمرية', egyptRegions: 'مناطق في مصر', cairoLabel: 'القاهرة (توقيت)', egyptNote: 'التفصيل حسب المحافظة غير متاح — توقيت الجهاز وحده لا يحدد المحافظة.', uniqueNeedCloud: 'تظهر مع بيانات السحابة.', cloudUnavailable: 'بيانات السحابة غير متاحة حالياً — تُعرض بيانات هذا الجهاز فقط.', analyticsOff: 'تحليلات Firebase غير مفعّلة بعد — فعّل Analytics من الكونسول وأضف measurementId.', ageNote: 'الفئات العمرية (18-24، 25-34...) تأتي من Firebase Analytics فقط عندما يكون عدد الزوار كبيراً بما يكفي، وستكون فارغة في البداية. لا نعرف سن أي زائر.', refresh: 'تحديث من السحابة', noVisitsYet: 'لا توجد زيارات مسجلة بعد على هذا الجهاز.', visits: 'زيارة', cloudNote: 'العدّاد السحابي يعدّ جهازاً واحداً مرة واحدة في اليوم لكل تطبيق.' },
+    en: { statsTitle: 'Statistics', totalVisits: 'Total visits', todayVisits: "Today's visits", uniqueVisitors: 'Unique visitors', regionsCount: 'Regions', daysVisited: 'Days visited', region: 'Region (approximate)', thisDevice: 'This device', allDevices: 'All devices', last7Days: 'Visits — last 7 days', ageTitle: 'Age brackets', egyptRegions: 'Regions in Egypt', cairoLabel: 'Cairo (timezone)', egyptNote: 'Breakdown by governorate is not available — device timezone alone does not identify the governorate.', uniqueNeedCloud: 'Shown with cloud data.', cloudUnavailable: 'Cloud data unavailable right now — showing this device only.', analyticsOff: 'Firebase Analytics is not enabled yet — enable Analytics in the console and add the measurementId.', ageNote: 'Age brackets (18-24, 25-34...) come from Firebase Analytics only once traffic is high enough, and will be empty at first. We never know any visitor\'s age.', refresh: 'Refresh from cloud', noVisitsYet: 'No visits recorded on this device yet.', visits: 'visits', cloudNote: 'The cloud counter counts one device once per day per app.' },
+    fr: { statsTitle: 'Statistiques', totalVisits: 'Visites totales', todayVisits: 'Visites du jour', uniqueVisitors: 'Visiteurs uniques', regionsCount: 'Régions', daysVisited: 'Jours visités', region: 'Région (approximative)', thisDevice: 'Cet appareil', allDevices: 'Tous les appareils', last7Days: 'Visites — 7 derniers jours', ageTitle: 'Tranches d\'âge', egyptRegions: 'Régions en Égypte', cairoLabel: 'Le Caire (fuseau horaire)', egyptNote: 'Le détail par gouvernorat n\'est pas disponible — le fuseau horaire seul ne l\'identifie pas.', uniqueNeedCloud: 'Affiché avec les données cloud.', cloudUnavailable: 'Données cloud indisponibles — cet appareil uniquement.', analyticsOff: 'Firebase Analytics n\'est pas encore activé — activez Analytics dans la console et ajoutez le measurementId.', ageNote: 'Les tranches d\'âge (18-24, 25-34...) proviennent de Firebase Analytics uniquement lorsque le trafic est suffisant, et seront vides au début. Nous ne connaissons l\'âge d\'aucun visiteur.', refresh: 'Actualiser depuis le cloud', noVisitsYet: 'Aucune visite enregistrée sur cet appareil.', visits: 'visites', cloudNote: 'Le compteur cloud compte un appareil une fois par jour par application.' },
+    it: { statsTitle: 'Statistiche', totalVisits: 'Visite totali', todayVisits: 'Visite di oggi', uniqueVisitors: 'Visitatori unici', regionsCount: 'Regioni', daysVisited: 'Giorni visitati', region: 'Regione (approssimativa)', thisDevice: 'Questo dispositivo', allDevices: 'Tutti i dispositivi', last7Days: 'Visite — ultimi 7 giorni', ageTitle: 'Fasce d\'età', egyptRegions: 'Regioni in Egitto', cairoLabel: 'Il Cairo (fuso orario)', egyptNote: 'Il dettaglio per governatorato non è disponibile — il fuso orario da solo non lo identifica.', uniqueNeedCloud: 'Mostrato con i dati cloud.', cloudUnavailable: 'Dati cloud non disponibili — solo questo dispositivo.', analyticsOff: 'Firebase Analytics non è ancora attivo — attivalo dalla console e aggiungi il measurementId.', ageNote: 'Le fasce d\'età (18-24, 25-34...) provengono da Firebase Analytics solo quando il traffico è sufficiente, e all\'inizio saranno vuote. Non conosciamo l\'età di nessun visitatore.', refresh: 'Aggiorna dal cloud', noVisitsYet: 'Nessuna visita registrata su questo dispositivo.', visits: 'visite', cloudNote: 'Il contatore cloud conta un dispositivo una volta al giorno per app.' },
+    es: { statsTitle: 'Estadísticas', totalVisits: 'Visitas totales', todayVisits: 'Visitas de hoy', uniqueVisitors: 'Visitantes únicos', regionsCount: 'Regiones', daysVisited: 'Días visitados', region: 'Región (aproximada)', thisDevice: 'Este dispositivo', allDevices: 'Todos los dispositivos', last7Days: 'Visitas — últimos 7 días', ageTitle: 'Grupos de edad', egyptRegions: 'Regiones en Egipto', cairoLabel: 'El Cairo (zona horaria)', egyptNote: 'El desglose por gobernación no está disponible — la zona horaria por sí sola no la identifica.', uniqueNeedCloud: 'Se muestra con los datos en la nube.', cloudUnavailable: 'Datos en la nube no disponibles — solo este dispositivo.', analyticsOff: 'Firebase Analytics aún no está activado — actívalo en la consola y añade el measurementId.', ageNote: 'Los grupos de edad (18-24, 25-34...) provienen de Firebase Analytics solo cuando el tráfico es suficiente, y estarán vacíos al principio. Nunca conocemos la edad de ningún visitante.', refresh: 'Actualizar desde la nube', noVisitsYet: 'Aún no hay visitas registradas en este dispositivo.', visits: 'visitas', cloudNote: 'El contador en la nube cuenta un dispositivo una vez al día por aplicación.' },
+    de: { statsTitle: 'Statistiken', totalVisits: 'Besuche gesamt', todayVisits: 'Besuche heute', uniqueVisitors: 'Einzelbesucher', regionsCount: 'Regionen', daysVisited: 'Besuchte Tage', region: 'Region (ungefähr)', thisDevice: 'Dieses Gerät', allDevices: 'Alle Geräte', last7Days: 'Besuche — letzte 7 Tage', ageTitle: 'Altersgruppen', egyptRegions: 'Regionen in Ägypten', cairoLabel: 'Kairo (Zeitzone)', egyptNote: 'Aufschlüsselung nach Gouvernorat nicht verfügbar — die Zeitzone allein identifiziert es nicht.', uniqueNeedCloud: 'Wird mit Cloud-Daten angezeigt.', cloudUnavailable: 'Cloud-Daten derzeit nicht verfügbar — nur dieses Gerät.', analyticsOff: 'Firebase Analytics ist noch nicht aktiviert — aktiviere Analytics in der Konsole und füge die measurementId hinzu.', ageNote: 'Altersgruppen (18-24, 25-34...) stammen nur aus Firebase Analytics, sobald der Traffic hoch genug ist, und sind anfangs leer. Wir kennen das Alter keines Besuchers.', refresh: 'Aus der Cloud aktualisieren', noVisitsYet: 'Noch keine Besuche auf diesem Gerät.', visits: 'Besuche', cloudNote: 'Der Cloud-Zähler zählt ein Gerät einmal pro Tag pro App.' },
+    tr: { statsTitle: 'İstatistikler', totalVisits: 'Toplam ziyaret', todayVisits: 'Bugünkü ziyaretler', uniqueVisitors: 'Benzersiz ziyaretçi', regionsCount: 'Bölgeler', daysVisited: 'Ziyaret edilen günler', region: 'Bölge (yaklaşık)', thisDevice: 'Bu cihaz', allDevices: 'Tüm cihazlar', last7Days: 'Ziyaretler — son 7 gün', ageTitle: 'Yaş aralıkları', egyptRegions: 'Mısır\'daki bölgeler', cairoLabel: 'Kahire (saat dilimi)', egyptNote: 'İllere göre ayrım mevcut değil — cihaz saat dilimi tek başına ili belirlemez.', uniqueNeedCloud: 'Bulut verileriyle gösterilir.', cloudUnavailable: 'Bulut verileri şu anda yok — yalnızca bu cihaz.', analyticsOff: 'Firebase Analytics henüz etkin değil — konsoldan Analytics\'i etkinleştirip measurementId ekleyin.', ageNote: 'Yaş aralıkları (18-24, 25-34...) yalnızca trafik yeterli olduğunda Firebase Analytics\'ten gelir ve başlangıçta boş olur. Hiçbir ziyaretçinin yaşını bilmiyoruz.', refresh: 'Buluttan yenile', noVisitsYet: 'Bu cihazda henüz ziyaret kaydedilmedi.', visits: 'ziyaret', cloudNote: 'Bulut sayacı, uygulama başına günde bir kez bir cihaz sayar.' }
+  };
+  var AGE_BRACKETS = ['18-24', '25-34', '35-44', '45-54', '55+'];
+  var APP_NAMES = { nettools: 'NetTools', hub: 'Job Hunt Hub', hr: 'HR', cvbuilder: 'CV Builder', english: 'English', portal: 'Portal', ccna: 'CCNA', cvsite: 'CV Builder site', jobsearch: 'Job Search', hrpersonnel: 'HR Personnel', freetools: 'Free Tools', portfolio: 'Portfolio', appsstore: 'Apps Store', englishsite: 'English Learn' };
+  var APP_IDS = ['nettools', 'hub', 'hr', 'cvbuilder', 'english', 'portal', 'ccna', 'cvsite', 'jobsearch', 'hrpersonnel', 'freetools', 'portfolio', 'appsstore', 'englishsite'];
+
+  function lang() {
+    try {
+      var l = localStorage.getItem('amr-lang-v1') || document.documentElement.lang || DEFAULT_LANG || 'ar';
+      l = String(l).toLowerCase().slice(0, 2);
+      return STRINGS[l] ? l : (DEFAULT_LANG === 'ar' ? 'ar' : 'en');
+    } catch (e) { return DEFAULT_LANG === 'ar' ? 'ar' : 'en'; }
+  }
+  function t(k) { var l = lang(); return (STRINGS[l] && STRINGS[l][k]) || STRINGS.en[k] || STRINGS.ar[k] || k; }
+  function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function todayStr() { try { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); } catch (e) { return 'unknown'; } }
+  function lastNDays(n) {
+    var out = [];
+    try {
+      var d = new Date();
+      for (var i = n - 1; i >= 0; i--) {
+        var x = new Date(d.getFullYear(), d.getMonth(), d.getDate() - i);
+        out.push(x.getFullYear() + '-' + ('0' + (x.getMonth() + 1)).slice(-2) + '-' + ('0' + x.getDate()).slice(-2));
+      }
+    } catch (e) {}
+    return out;
+  }
+  function regionInfo() {
+    var tz = 'unknown', lg = 'unknown';
+    try { tz = (Intl.DateTimeFormat().resolvedOptions().timeZone) || 'unknown'; } catch (e) {}
+    try { lg = navigator.language || 'unknown'; } catch (e) {}
+    return { tz: tz, lang: lg, key: String(tz).replace(/[^A-Za-z0-9]/g, '_') };
+  }
+
+  function loadStore() {
+    try { var raw = localStorage.getItem(LS_KEY); if (raw) { var o = JSON.parse(raw); if (o && typeof o === 'object') return o; } } catch (e) {}
+    if (memFallback) return memFallback;
+    memFallback = { apps: {}, cloud: {} };
+    return memFallback;
+  }
+  function saveStore(o) {
+    try { localStorage.setItem(LS_KEY, JSON.stringify(o)); } catch (e) { memFallback = o; }
+  }
+  function appStore(o) {
+    if (!o.apps) o.apps = {};
+    if (!o.apps[APP_ID]) o.apps[APP_ID] = { total: 0, days: {}, regions: {} };
+    var a = o.apps[APP_ID];
+    if (typeof a.total !== 'number') a.total = 0;
+    if (!a.days) a.days = {};
+    if (!a.regions) a.regions = {};
+    return a;
+  }
+
+  /* Local counting — runs at load, no network. */
+  function recordLoad() {
+    try {
+      var o = loadStore(), a = appStore(o), r = regionInfo(), d = todayStr();
+      a.total += 1;
+      a.days[d] = (a.days[d] || 0) + 1;
+      a.regions[r.tz] = (a.regions[r.tz] || 0) + 1;
+      saveStore(o);
+    } catch (e) {}
+  }
+
+  function localStats() {
+    try {
+      var o = loadStore(), a = appStore(o), d = todayStr();
+      var days = Object.keys(a.days || {}).length;
+      var regions = [];
+      for (var k in a.regions) regions.push([k, a.regions[k]]);
+      regions.sort(function (x, y) { return y[1] - x[1]; });
+      return { total: a.total || 0, today: (a.days[d] || 0), days: days, regions: regions, daysMap: a.days || {} };
+    } catch (e) { return { total: 0, today: 0, days: 0, regions: [], daysMap: {} }; }
+  }
+
+  /* ---------- Cloud (on demand only) ---------- */
+  function fbConfig() {
+    try {
+      if (typeof FB_CONFIG !== 'undefined' && FB_CONFIG && FB_CONFIG.projectId) return FB_CONFIG;
+    } catch (e) {}
+    return { apiKey: '<redacted>', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: 'G-TYVZG08KG7' };
+  }
+  function measurementId() { try { var c = fbConfig(); return c.measurementId || ''; } catch (e) { return ''; } }
+
+  function loadScript(src, next) {
+    try {
+      var s = document.createElement('script');
+      s.src = src;
+      s.onload = function () { next(true); };
+      s.onerror = function () { next(false); };
+      document.head.appendChild(s);
+    } catch (e) { next(false); }
+  }
+  function ensureFirebase(done) {
+    try {
+      if (typeof firebase !== 'undefined' && firebase && firebase.apps && firebase.apps.length) { done(true); return; }
+      if (typeof fbLoadCloud === 'function') { try { fbLoadCloud(function (ok) { done(!!ok); }); return; } catch (e) {} }
+      /* Own minimal loader (files without fbLoadCloud): probe first so a
+         blocked network fails silently without creating <script> tags. */
+      var sig = (typeof AbortSignal !== 'undefined' && AbortSignal.timeout) ? AbortSignal.timeout(5000) : undefined;
+      var cfg = fbConfig();
+      fetch(SDK + 'firebase-app-compat.js', { method: 'GET', mode: 'no-cors', signal: sig }).then(function () {
+        loadScript(SDK + 'firebase-app-compat.js', function (ok1) {
+          if (!ok1) { done(false); return; }
+          loadScript(SDK + 'firebase-auth-compat.js', function (ok2) {
+            if (!ok2) { done(false); return; }
+            loadScript(SDK + 'firebase-firestore-compat.js', function (ok3) {
+              if (!ok3) { done(false); return; }
+              try {
+                if (!firebase.apps.length) firebase.initializeApp(cfg);
+                if (typeof fbInit === 'function') { try { fbInit(); } catch (e) {} }
+                done(true);
+              } catch (e) { done(false); }
+            });
+          });
+        });
+      }).catch(function () { done(false); });
+    } catch (e) { done(false); }
+  }
+  function ensureAnalytics() {
+    if (analyticsDone) return;
+    analyticsDone = true;
+    try {
+      if (!measurementId()) return;
+      if (typeof firebase === 'undefined' || !firebase || !firebase.apps || !firebase.apps.length) return;
+      if (typeof firebase.analytics === 'function') {
+        try { firebase.analytics(); firebase.analytics().logEvent('page_view', { app: APP_ID }); } catch (e) {}
+        return;
+      }
+      loadScript(SDK + 'firebase-analytics-compat.js', function (ok) {
+        try { if (ok && typeof firebase.analytics === 'function') { firebase.analytics(); firebase.analytics().logEvent('page_view', { app: APP_ID }); } } catch (e) {}
+      });
+    } catch (e) {}
+  }
+
+  function syncCloudVisit() {
+    try {
+      if (typeof firebase === 'undefined' || !firebase || !firebase.apps || !firebase.apps.length) return;
+      var o = loadStore();
+      if (!o.cloud) o.cloud = {};
+      var d = todayStr();
+      if (o.cloud[APP_ID] === d) return; /* already counted this device today */
+      var db = firebase.firestore();
+      var inc = firebase.firestore.FieldValue.increment(1);
+      var ts = firebase.firestore.FieldValue.serverTimestamp();
+      var r = regionInfo();
+      var rollup = { totalVisits: inc, updatedAt: ts };
+      rollup['regions.' + r.key] = inc;
+      var day = { visits: inc };
+      day['regions.' + r.key] = inc;
+      var b = db.batch();
+      b.set(db.collection('stats-v1').doc(APP_ID), rollup, { merge: true });
+      b.set(db.collection('stats-v1').doc(APP_ID).collection('days').doc(d), day, { merge: true });
+      b.commit().then(function () {
+        try { o.cloud[APP_ID] = d; saveStore(o); } catch (e) {}
+        try { renderAll(); } catch (e) {}
+      }).catch(function () { /* rules not applied / offline: stay local-only, silent */ });
+    } catch (e) {}
+  }
+
+  function readCloud(cb) {
+    try {
+      if (typeof firebase === 'undefined' || !firebase || !firebase.apps || !firebase.apps.length) { cb(null); return; }
+      var db = firebase.firestore();
+      var d = todayStr();
+      db.collection('stats-v1').doc(APP_ID).get().then(function (snap) {
+        var roll = snap && snap.exists ? snap.data() : null;
+        db.collection('stats-v1').doc(APP_ID).collection('days').doc(d).get().then(function (dsnap) {
+          var day = dsnap && dsnap.exists ? dsnap.data() : null;
+          cb({ total: roll && typeof roll.totalVisits === 'number' ? roll.totalVisits : 0, today: day && typeof day.visits === 'number' ? day.visits : 0, regions: roll && roll.regions ? roll.regions : {}, hasData: !!(roll || day) });
+        }).catch(function () { cb(roll ? { total: roll.totalVisits || 0, today: 0, regions: roll.regions || {}, hasData: true } : null); });
+      }).catch(function () { cb(null); });
+    } catch (e) { cb(null); }
+  }
+  function readCloudWeek(cb) {
+    try {
+      if (typeof firebase === 'undefined' || !firebase || !firebase.apps || !firebase.apps.length) { cb(null); return; }
+      var db = firebase.firestore();
+      var days = lastNDays(7);
+      var col = db.collection('stats-v1').doc(APP_ID).collection('days');
+      var jobs = days.map(function (dd) { return col.doc(dd).get(); });
+      Promise.all(jobs).then(function (snaps) {
+        var vals = [], any = false;
+        for (var i = 0; i < snaps.length; i++) {
+          var v = 0;
+          try { if (snaps[i] && snaps[i].exists && typeof snaps[i].data().visits === 'number') { v = snaps[i].data().visits; any = true; } } catch (e) {}
+          vals.push(v);
+        }
+        cb(any ? { days: days, values: vals } : null);
+      }).catch(function () { cb(null); });
+    } catch (e) { cb(null); }
+  }
+
+  function cloudNow() {
+    if (cloudAttempted) { try { renderAll(); } catch (e) {} return; }
+    cloudAttempted = true;
+    try {
+      ensureFirebase(function (ok) {
+        try {
+          if (ok) {
+            cloudReady = true; ensureAnalytics(); syncCloudVisit();
+            readCloud(function (c) { try { cloudCache = c; renderAll(); } catch (e) {} });
+            readCloudWeek(function (w) { try { cloudWeekCache = w; renderAll(); } catch (e) {} });
+          } else { try { renderAll(); } catch (e) {} }
+        } catch (e) {}
+      });
+    } catch (e) {}
+  }
+
+  /* ---------- Dashboard rendering (mockup layout) ---------- */
+  function statCard(label, val, sub) {
+    return '<div class="amr-stats-card"><div class="amr-stats-num">' + esc(val) + '</div><div class="amr-stats-lbl">' + esc(label) + '</div>' + (sub ? '<div class="amr-stats-sub">' + esc(sub) + '</div>' : '') + '</div>';
+  }
+  function barRows(items, maxVal) {
+    /* items: [[label, value]] — relative bars, value labels. */
+    if (!items || !items.length) return '<p class="amr-stats-empty">' + esc(t('noVisitsYet')) + '</p>';
+    var max = maxVal || 0;
+    for (var i = 0; i < items.length; i++) if (items[i][1] > max) max = items[i][1];
+    if (max <= 0) max = 1;
+    var h = '<ul class="amr-stats-bars">';
+    for (var j = 0; j < items.length; j++) {
+      var w = Math.round((items[j][1] / max) * 100);
+      h += '<li><span class="amr-stats-bar-lbl">' + esc(items[j][0]) + '</span><span class="amr-stats-bar-track"><span class="amr-stats-bar-fill" style="width:' + w + '%"></span></span><b>' + items[j][1] + '</b></li>';
+    }
+    return h + '</ul>';
+  }
+  function chartHtml(L) {
+    var days = lastNDays(7);
+    var vals = [], srcLocal = true;
+    if (cloudWeekCache && cloudWeekCache.values) { vals = cloudWeekCache.values; srcLocal = false; }
+    else { for (var i = 0; i < days.length; i++) vals.push((L.daysMap[days[i]] || 0)); }
+    var max = 0;
+    for (var j = 0; j < vals.length; j++) if (vals[j] > max) max = vals[j];
+    if (max <= 0) max = 1;
+    var h = '<h4>' + esc(t('last7Days')) + ' <span class="amr-stats-sub">(' + esc(srcLocal ? t('thisDevice') : t('allDevices')) + ')</span></h4><div class="amr-stats-chart">';
+    for (var k = 0; k < days.length; k++) {
+      var pct = Math.round((vals[k] / max) * 100);
+      h += '<div class="amr-stats-chart-col"><span class="amr-stats-chart-val">' + vals[k] + '</span><span class="amr-stats-chart-bar" style="height:' + Math.max(pct, 2) + '%"></span><span class="amr-stats-chart-lbl">' + esc(days[k].slice(5)) + '</span></div>';
+    }
+    return h + '</div>';
+  }
+  function ageHtml() {
+    var h = '<h4>' + esc(t('ageTitle')) + '</h4><ul class="amr-stats-agebars">';
+    for (var i = 0; i < AGE_BRACKETS.length; i++) {
+      h += '<li><span class="amr-stats-bar-lbl">' + esc(AGE_BRACKETS[i]) + '</span><span class="amr-stats-bar-track"><span class="amr-stats-bar-fill" style="width:0%"></span></span><b>–</b></li>';
+    }
+    return h + '</ul><p class="amr-stats-age">' + esc(t('ageNote')) + '</p>';
+  }
+  function egyptHtml(regions) {
+    var cairo = 0;
+    for (var i = 0; i < regions.length; i++) if (regions[i][0] === 'Africa/Cairo') cairo = regions[i][1];
+    if (!cairo) return '';
+    return '<h4>' + esc(t('egyptRegions')) + '</h4><ul class="amr-stats-bars"><li><span class="amr-stats-bar-lbl">' + esc(t('cairoLabel')) + '</span><span class="amr-stats-bar-track"><span class="amr-stats-bar-fill" style="width:100%"></span></span><b>' + cairo + '</b></li></ul><p class="amr-stats-note">' + esc(t('egyptNote')) + '</p>';
+  }
+  function perAppHtml(store) {
+    var h = '<ul class="amr-stats-bars">';
+    for (var i = 0; i < APP_IDS.length; i++) {
+      var a = store.apps && store.apps[APP_IDS[i]];
+      h += '<li><span class="amr-stats-bar-lbl">' + esc(APP_NAMES[APP_IDS[i]] || APP_IDS[i]) + '</span><b>' + (a ? (a.total || 0) : 0) + ' ' + esc(t('visits')) + '</b></li>';
+    }
+    return h + '</ul>';
+  }
+  function cloudRegionsObj(obj) {
+    var out = [];
+    try { for (var k in obj) out.push([k.replace(/_/g, '/'), obj[k]]); } catch (e) {}
+    out.sort(function (x, y) { return y[1] - x[1]; });
+    return out.slice(0, 5);
+  }
+  function renderInto(el) {
+    try {
+      if (!el) return;
+      var L = localStats();
+      var store = loadStore();
+      var mid = measurementId();
+      var c = cloudCache;
+      var total = (c && c.hasData) ? c.total : L.total;
+      var today = (c && c.hasData) ? c.today : L.today;
+      var unique = (c && c.hasData) ? c.today : '–';
+      var regions = (c && c.hasData && c.regions) ? cloudRegionsObj(c.regions) : L.regions.slice(0, 5);
+      var regionCount = (c && c.hasData && c.regions) ? Object.keys(c.regions).length : L.regions.length;
+      var src = (c && c.hasData) ? t('allDevices') : t('thisDevice');
+
+      var h = '<div class="amr-stats" dir="auto">';
+      h += '<h3 class="amr-stats-title">' + esc(t('statsTitle')) + '</h3>';
+      h += '<p class="amr-stats-daysline">' + esc(t('daysVisited')) + ': <b>' + L.days + '</b> · ' + esc(src) + '</p>';
+      h += '<div class="amr-stats-cards">';
+      h += statCard(t('totalVisits'), total, src);
+      h += statCard(t('todayVisits'), today, src);
+      h += statCard(t('uniqueVisitors'), unique, (c && c.hasData) ? '' : t('uniqueNeedCloud'));
+      h += statCard(t('regionsCount'), regionCount, '');
+      h += '</div>';
+      h += chartHtml(L);
+      h += '<h4>' + esc(t('region')) + '</h4>' + barRows(regions);
+      h += egyptHtml(regions);
+      h += '<h4>' + esc(APP_NAMES[APP_ID] || APP_ID) + ' — ' + esc(t('statsTitle')) + '</h4>' + perAppHtml(store);
+      h += ageHtml();
+      h += '<div class="amr-stats-cloud" data-amr-stats-cloud>';
+      if (!cloudReady) h += '<p class="amr-stats-note">' + esc(t('cloudUnavailable')) + '</p>';
+      else h += '<p class="amr-stats-note">' + esc(t('cloudNote')) + '</p>';
+      h += '<button type="button" class="amr-stats-refresh" data-amr-stats-refresh>' + esc(t('refresh')) + '</button></div>';
+      if (!mid) h += '<p class="amr-stats-note">' + esc(t('analyticsOff')) + '</p>';
+      h += '</div>';
+      el.innerHTML = h;
+      var btn = el.querySelector('[data-amr-stats-refresh]');
+      if (btn) btn.addEventListener('click', function () { try { cloudNow(); } catch (e) {} });
+    } catch (e) {}
+  }
+  function renderAggregate(el) {
+    try {
+      var store = loadStore();
+      var mid = measurementId();
+      var tot = 0, tod = 0, d = todayStr();
+      for (var k in (store.apps || {})) { tot += (store.apps[k].total || 0); tod += ((store.apps[k].days && store.apps[k].days[d]) || 0); }
+      var h = '<div class="amr-stats" dir="auto"><h3 class="amr-stats-title">' + esc(t('statsTitle')) + '</h3>';
+      h += '<div class="amr-stats-cards">'
+        + statCard(t('totalVisits'), tot, t('thisDevice'))
+        + statCard(t('todayVisits'), tod, t('thisDevice'))
+        + statCard(t('uniqueVisitors'), '–', t('uniqueNeedCloud'))
+        + statCard(t('regionsCount'), countRegions(store), '')
+        + '</div>';
+      h += '<h4>' + esc(t('statsTitle')) + '</h4>' + perAppHtml(store);
+      h += ageHtml();
+      h += '<div class="amr-stats-cloud" data-amr-stats-cloud><p class="amr-stats-note">' + esc(t('cloudUnavailable')) + '</p>'
+        + '<button type="button" class="amr-stats-refresh" data-amr-stats-refresh>' + esc(t('refresh')) + '</button></div>';
+      if (!mid) h += '<p class="amr-stats-note">' + esc(t('analyticsOff')) + '</p>';
+      h += '</div>';
+      el.innerHTML = h;
+      var btn = el.querySelector('[data-amr-stats-refresh]');
+      if (btn) btn.addEventListener('click', function () { try { cloudNow(); } catch (e) {} });
+    } catch (e) {}
+    function countRegions(s) { var seen = {}; try { for (var k in (s.apps || {})) { var r = s.apps[k].regions || {}; for (var z in r) seen[z] = 1; } } catch (e) {} var n = 0; for (var q in seen) n++; return n; }
+  }
+  function renderAll() {
+    try {
+      var els = document.querySelectorAll('[data-amr-stats]');
+      for (var i = 0; i < els.length; i++) renderInto(els[i]);
+      var aggs = document.querySelectorAll('[data-amr-stats-all]');
+      for (var j = 0; j < aggs.length; j++) renderAggregate(aggs[j]);
+    } catch (e) {}
+  }
+
+  /* Init: record the visit locally, render any stats containers, arm the
+     one-time first-interaction cloud trigger. No network here. */
+  try { recordLoad(); } catch (e) {}
+  try {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', function () { try { renderAll(); } catch (e) {} });
+    } else { renderAll(); }
+  } catch (e) {}
+  try {
+    var armed = false;
+    var arm = function () {
+      if (armed) return; armed = true;
+      try { cloudNow(); } catch (e) {}
+    };
+    if (typeof window.addEventListener === 'function') {
+      window.addEventListener('pointerdown', arm, { once: true, passive: true });
+      window.addEventListener('keydown', arm, { once: true });
+      window.addEventListener('scroll', arm, { once: true, passive: true });
+    }
+    window.amrStatsCloudNow = function () { try { cloudNow(); } catch (e) {} };
+    window.amrStatsRender = function () { try { renderAll(); } catch (e) {} };
+    window.amrStatsAppId = APP_ID;
+  } catch (e) {}
+})();
 </script>
 </body>
 </html>
