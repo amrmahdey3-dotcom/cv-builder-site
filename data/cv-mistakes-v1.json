@@ -86,7 +86,7 @@
       "fix": "A plain professional email (firstname.lastname@…). Phone with country code (+20 for Egypt). LinkedIn URL.",
       "fixAr": "بريد احترافي بسيط (firstname.lastname@…). وهاتف برمز الدولة (+20 لمصر). ورابط LinkedIn.",
       "before": "coolking12345@example.com",
-      "after": "sam.example@example.com"
+      "after": "amr@example.com"
     },
     {
       "n": 8,
@@ -235,7 +235,7 @@
       },
       {
         "n": 7,
-        "site": "before example \"cool_guy_99@example.com\" vs app \"coolking12345@example.com\"; after \"firstname.lastname@example.com\" vs app \"sam.example@example.com\". Cosmetic."
+        "site": "before example \"cool_guy_99@example.com\" vs app \"coolking12345@example.com\"; after \"firstname.lastname@example.com\" vs app \"amr@example.com\". Cosmetic."
       }
     ],
     "note": "Site has 10 mistakes; app has 16. The 6 missing in the site are listed above. App wins on conflicts."
