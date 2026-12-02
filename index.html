@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>try{var _t=localStorage.getItem("cvb-theme");if(_t==="dark"||(_t!=="light"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
 <script>try{var _l=localStorage.getItem("amr-lang-v1")||"en";if(["ar","en","fr","it","es","de","tr"].indexOf(_l)<0)_l="en";document.documentElement.lang=_l;document.documentElement.dir=_l==="ar"?"rtl":"ltr";}catch(e){}</script>
 <title>CV Builder — Amr Mahdey</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A1B33'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23FFD666' font-family='sans-serif' font-weight='bold'%3E%D9%85%3C/text%3E%3C/svg%3E">
@@ -18,14 +19,14 @@
 <style>
 :root{
   --navy-950:#0A1B33; --navy-900:#10233F; --navy-800:#16365C; --navy-700:#1F4E8C; --navy-600:#2E6DB4;
-  --gold:#FFD666; --gold-500:#E9B949; --gold-text:#92600A; --gold-soft:#FEF3C7;
-  --bg:#EEF2F7; --surface:#FFFFFF; --surface-2:#F5F8FB; --ink:#17222E; --muted:#5B6B7C;
-  --line:#DBE2EA; --line-strong:#C3CEDB; --good:#067647; --good-bg:#DCFAE6;
+  --gold:#FFD666; --gold-500:#E9B949; --gold-text:#7A5206; --gold-soft:#FEF3C7;
+  --bg:#EEF2F7; --surface:#FFFFFF; --surface-2:#F5F8FB; --ink:#17222E; --muted:#4F6276;
+  --line:#93AECB; --line-strong:#6E8AAD; --good:#067647; --good-bg:#DCFAE6;
   --warn:#B54708; --warn-bg:#FFFAEB; --bad:#B42318; --bad-bg:#FEF3F2; --accent:#0EA5E9;
 }
 html[data-theme="dark"]{
-  --bg:#0B1424; --surface:#152238; --surface-2:#1B2C47; --ink:#E6EDF5; --muted:#93A3B8;
-  --line:#27394F; --line-strong:#3A4F6A; --gold-text:#FFD666; --gold-soft:#2A2410;
+  --bg:#0B1424; --surface:#1E3355; --surface-2:#273F66; --ink:#E6EDF5; --muted:#A8BCD4;
+  --line:#718DB3; --line-strong:#8FA9C9; --gold-text:#FFD666; --gold-soft:#2A2410;
   --good:#34D399; --good-bg:#0E3B2C; --warn:#FBBF24; --warn-bg:#3A2E0A; --bad:#F87171; --bad-bg:#3B1414;
   --accent:#38BDF8;
 }
@@ -186,7 +187,7 @@ footer.site .credit{color:#fff;font-weight:700}
 .amui-xnav-row a.amui-xlink{color:var(--gold,#FFD666);text-decoration:none;padding:6px 9px;border-radius:8px;font-size:.88rem;flex:none}
 .amui-xnav-row a.amui-xlink:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
 .amui-xnav-row a.amui-xlink[aria-current="page"]{background:rgba(255,214,102,.18);color:#fff;font-weight:700}
-.amui-xnav-sep{color:rgba(255,255,255,.35);flex:none;padding:0 2px}
+.amui-xnav-sep{color:rgba(255,255,255,.6);flex:none;padding:0 2px}
 .amui-xfoot{background:linear-gradient(135deg,var(--navy-900,#10233F),var(--navy-950,#0A1B33));color:#CFE0F2;margin-top:32px}
 .amui-xfoot-inner{max-width:1080px;margin:0 auto;padding:20px 16px 24px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
 .amui-xfoot-links{display:flex;flex-wrap:wrap;gap:6px 16px}
@@ -347,7 +348,7 @@ a.btn{display:inline-block}
 <style>@media(pointer:coarse){button,.btn{min-height:44px!important;min-width:44px!important}a.btn{display:inline-flex;align-items:center;justify-content:center}}</style>
 <style>
 :root{--brand-2:#2E6DB4;--accent-soft:#E3EFFB;--shadow-lg:0 12px 32px rgba(10,27,51,.22)}
-html[data-theme="dark"]{--brand-2:#5B8CC0;--accent-soft:#1D3557;--shadow-lg:0 12px 32px rgba(0,0,0,.5)}
+html[data-theme="dark"]{--brand:#7FB3F7;--brand-2:#8FC1FF;--accent-soft:#1D3557;--shadow-lg:0 12px 32px rgba(0,0,0,.5)}
 html[data-theme="dark"] .amr-dd-check{color:var(--gold)}
 .amr-dd-btn{padding:11px 12px}
 
@@ -392,6 +393,55 @@ body.dark .amr-dd-check{color:var(--gold)}
 @keyframes amrDdIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
 @keyframes amrDdInUp{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 }
+
+/* Contrast, selected-state and touch-target rules (audit-final).
+   Selected controls use a gold ring plus a check badge in both themes. */
+.card,.app-card,section.block,.stat{box-shadow:0 1px 4px rgba(16,35,63,.10)}
+html[data-theme="dark"] .card,html[data-theme="dark"] .app-card,html[data-theme="dark"] section.block{box-shadow:0 2px 10px rgba(0,0,0,.45)}
+.stat{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.32)}
+:focus-visible{outline:3px solid #B97F06;outline-offset:2px}
+html[data-theme="dark"] :focus-visible{outline-color:#FFD666}
+.filter-btn.active,.btn.active,.chip.on{background:#FDF3D7;color:#17222E;border-color:#B97E10;box-shadow:inset 0 0 0 2px #B97E10}
+.filter-btn.active::after,.btn.active::after,.chip.on::after{content:"\2713";display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#FFD666;color:#17222E;font-size:12px;font-weight:800;line-height:1;box-shadow:inset 0 0 0 1px #B97E10;flex:none;margin-inline-start:6px;vertical-align:middle}
+html[data-theme="dark"] .filter-btn.active,html[data-theme="dark"] .btn.active,html[data-theme="dark"] .chip.on{background:#2E3D5C;color:#EEF4FB;border-color:#FFD666;box-shadow:inset 0 0 0 2px #FFD666}
+.wiz-step.on{box-shadow:inset 0 0 0 2px var(--gold)}
+.amui-xlink[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--gold)}
+::placeholder{color:#5B6B7C;opacity:1}
+html[data-theme="dark"] ::placeholder{color:#A8BCD4;opacity:1}
+html[data-theme="dark"] a.btn{color:#10233F}
+html[data-theme="dark"] a.btn.ghost{color:#fff}
+html[data-theme="dark"] a.btn.active{color:#EEF4FB}
+#cvPreview{color:#17222E;--muted:#5B6B7C;--line:#DBE2EA;--line-strong:#C3CEDB;overflow-wrap:break-word}
+#cvPreview a{color:#1F4E8C}
+#cvPreview .cv-contact{overflow-wrap:anywhere}
+html[data-theme="dark"] input:focus,html[data-theme="dark"] select:focus,html[data-theme="dark"] textarea:focus{outline-color:#FFD666}
+.amr-dd-btn,.amr-dd-pop,.amr-dd-search{border-color:var(--line-strong)}
+/* Touch targets: footer links, selects and inline links reach a comfortable tap area. */
+.amui-xfoot-links a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:6px 8px}
+select{min-height:44px}
+.more-links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 2px}
+p a,li a,.note a,td a{padding-block:8px}
+input[type="checkbox"]{width:24px;height:24px;flex:none}
+label:has(input[type="checkbox"]){min-height:44px}
+/* Compact sticky header on phones: brand row plus one scrollable nav row. */
+@media(max-width:640px){header.site{padding:8px 0}header.site .wrap{gap:8px}.brand{font-size:1rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.langbtn{padding:8px 10px}nav.main{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline-start:0}nav.main::-webkit-scrollbar{display:none}nav.main a{flex:none}section.block{scroll-margin-top:124px}}
+</style>
+<style>
+/* Variant B (decision preview): dark-mode content sections use deep navy
+   surfaces — sections #1a2c47, raised cards/fields #24385a (lightness step
+   above 5%), borders at 2:1 or stronger against their surface, text at
+   4.5:1 or stronger. The CV preview pane stays white paper with dark ink.
+   Light mode is untouched. */
+html[data-theme="dark"]{--surface:#1a2c47;--surface-2:#24385a}
+html[data-theme="dark"] input[type=text],html[data-theme="dark"] input[type=email],html[data-theme="dark"] input[type=tel],html[data-theme="dark"] input[type=url],html[data-theme="dark"] select,html[data-theme="dark"] textarea,html[data-theme="dark"] .amr-dd-btn,html[data-theme="dark"] .amr-dd-search{background:#24385a}
+html[data-theme="dark"] .tpl{background:#24385a;border-color:#6E8FBE}
+html[data-theme="dark"] .tpl:hover{background:#2A4066;border-color:#7FA0CC}
+html[data-theme="dark"] .btn.secondary{background:#24385a}
+html[data-theme="dark"] th{background:#24385a}
+html[data-theme="dark"] .before-after div{border:1px solid var(--line)}
+html[data-theme="dark"] .hit-chip{border-color:#34D399}
+html[data-theme="dark"] .miss-chip{border-color:#F87171}
+#cvPreview{--gold-soft:#FEF3C7;--gold-text:#7A5206}
 </style>
 </head>
 <body>
@@ -420,7 +470,7 @@ body.dark .amr-dd-check{color:var(--gold)}
     <a href="#verbs" data-en="Action verbs" data-ar="أفعال العمل">أفعال العمل</a>
     <a href="#linkedin" data-en="LinkedIn" data-ar="LinkedIn">LinkedIn</a>
     <a href="#export" data-en="Export" data-ar="تصدير">تصدير</a>
-    <a href="https://amrmahdey3-dotcom.github.io/apps/" target="_blank" rel="noopener">Amr Mahdey Apps ↗</a>
+    <a href="https://amrmahdey3-dotcom.github.io/apps/" target="_blank" rel="noopener" data-en="Amr Mahdey Apps ↗" data-ar="تطبيقات عمرو مهدي ↗">تطبيقات عمرو مهدي ↗</a>
   </nav>
   <button class="langbtn" id="themeBtn" type="button"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span>Dark mode</span></button>
   <div class="lang-wrap"><button class="langbtn" id="langBtn" type="button" aria-label="Language" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg><span id="langLabel">English</span></button><div id="langMenu" class="lang-menu" role="menu" aria-label="Language" hidden><button type="button" role="menuitemradio" aria-checked="false" data-lang="ar">العربية<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="en">English<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="fr">Français<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="it">Italiano<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="es">Español<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="de">Deutsch<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="tr">Türkçe<span class="lang-check" aria-hidden="true">✓</span></button></div></div>
@@ -478,11 +528,11 @@ body.dark .amr-dd-check{color:var(--gold)}
 
   <!-- Step 2 -->
   <div class="wiz-panel" data-panel="1">
-    <label data-en="Job title — tap the exact title from the job ad" data-ar="المسمى الوظيفي — اختر المسمى نفسه من الإعلان">المسمى الوظيفي — اختر المسمى نفسه من الإعلان</label>
+    <label for="fTitle" data-en="Job title — tap the exact title from the job ad" data-ar="المسمى الوظيفي — اختر المسمى نفسه من الإعلان">المسمى الوظيفي — اختر المسمى نفسه من الإعلان</label>
     <input id="fTitle" type="text" list="titleList" placeholder="IT Support Specialist">
     <datalist id="titleList"></datalist>
     <p class="kbd-hint" data-en="A title matching the job title makes a candidate 10.6× more likely to be interviewed (Jobscan, February 2025). Never invent a fancier title." data-ar="مطابقة المسمى لمسمى الوظيفة تجعل المرشح أكثر احتمالاً للمقابلة بـ 10.6 أضعاف (Jobscan، فبراير 2025). لا تخترع مسمى أفخم أبداً.">مطابقة المسمى لمسمى الوظيفة تجعل المرشح أكثر احتمالاً للمقابلة بـ 10.6 أضعاف (Jobscan، فبراير 2025). لا تخترع مسمى أفخم أبداً.</p>
-    <label data-en="Professional summary (3–4 lines: what you are, strongest skills, one proof)" data-ar="النبذة المهنية (3–4 سطور: من أنت، وأقوى مهاراتك، ودليل واحد)">النبذة المهنية (3–4 سطور: من أنت، وأقوى مهاراتك، ودليل واحد)</label>
+    <label for="fSummary" data-en="Professional summary (3–4 lines: what you are, strongest skills, one proof)" data-ar="النبذة المهنية (3–4 سطور: من أنت، وأقوى مهاراتك، ودليل واحد)">النبذة المهنية (3–4 سطور: من أنت، وأقوى مهاراتك، ودليل واحد)</label>
     <textarea id="fSummary" rows="3" placeholder=""></textarea>
     <div class="toolbar">
       <button class="btn small secondary" type="button" id="altSummary" data-en="Show 3 summary alternatives" data-ar="اعرض 3 بدائل للنبذة">اعرض 3 بدائل للنبذة</button>
@@ -490,7 +540,7 @@ body.dark .amr-dd-check{color:var(--gold)}
     </div>
     <div id="altBox"></div>
     <p class="note" style="margin-top:12px"><b data-en="Fresh graduate?" data-ar="حديث تخرج؟">حديث تخرج؟</b> <span data-en="Turn on Fresh-graduate mode below: it puts Education and Projects before Work Experience, and treats your graduation project like a job." data-ar="فعّل وضع حديث التخرج بالأسفل: يضع التعليم والمشاريع قبل الخبرة العملية، ويعامل مشروع التخرج كوظيفة.">فعّل وضع حديث التخرج بالأسفل: يضع التعليم والمشاريع قبل الخبرة العملية، ويعامل مشروع التخرج كوظيفة.</span>
-    <label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="freshMode" style="width:auto"> <span data-en="Fresh-graduate mode — Education & Projects first" data-ar="وضع حديث التخرج — التعليم والمشاريع أولاً">وضع حديث التخرج — التعليم والمشاريع أولاً</span></label></p>
+    <label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="freshMode"> <span data-en="Fresh-graduate mode — Education & Projects first" data-ar="وضع حديث التخرج — التعليم والمشاريع أولاً">وضع حديث التخرج — التعليم والمشاريع أولاً</span></label></p>
   </div>
 
   <!-- Step 3 -->
@@ -513,8 +563,8 @@ body.dark .amr-dd-check{color:var(--gold)}
 
   <!-- Step 4 -->
   <div class="wiz-panel" data-panel="3">
-    <label data-en="Skills — tap to add. List only skills you can demonstrate." data-ar="المهارات — اضغط للإضافة. اذكر فقط المهارات التي تستطيع إثباتها.">المهارات — اضغط للإضافة. اذكر فقط المهارات التي تستطيع إثباتها.</label>
-    <div class="chips" id="skillChips"></div>
+    <label id="skillChipsLabel" data-en="Skills — tap to add. List only skills you can demonstrate." data-ar="المهارات — اضغط للإضافة. اذكر فقط المهارات التي تستطيع إثباتها.">المهارات — اضغط للإضافة. اذكر فقط المهارات التي تستطيع إثباتها.</label>
+    <div class="chips" id="skillChips" role="group" aria-labelledby="skillChipsLabel"></div>
     <label for="fSkillsCustom" data-en="Your own skills (comma-separated)" data-ar="مهاراتك الخاصة (مفصولة بفاصلة)">مهاراتك الخاصة (مفصولة بفاصلة)</label>
     <input id="fSkillsCustom" type="text" placeholder="Windows 11, Active Directory, …">
     <label for="fLangs" data-en="Languages" data-ar="اللغات">اللغات</label>
@@ -549,7 +599,7 @@ body.dark .amr-dd-check{color:var(--gold)}
       <p class="kbd-hint" data-en="All 6 templates are single-column and ATS-safe. No multi-column layouts, no skill bars, no icons in the CV — parsers cannot read them." data-ar="القوالب الستة كلها عمود واحد وآمنة على ATS. لا أعمدة متعددة، ولا أشرطة مهارات، ولا أيقونات داخل السيرة — أنظمة التتبع لا تستطيع قراءتها.">القوالب الستة كلها عمود واحد وآمنة على ATS. لا أعمدة متعددة، ولا أشرطة مهارات، ولا أيقونات داخل السيرة — أنظمة التتبع لا تستطيع قراءتها.</p>
       <label for="docLang" data-en="CV document language" data-ar="لغة وثيقة السيرة">لغة وثيقة السيرة</label>
       <select id="docLang"><option value="en">English (default)</option><option value="ar">العربية</option></select>
-      <label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="photoToggle" style="width:auto"> <span data-en="Include a photo (OFF by default — only if the employer asks for one)" data-ar="إضافة صورة (متوقفة افتراضياً — فقط إن طلبها صاحب العمل)">إضافة صورة (متوقفة افتراضياً — فقط إن طلبها صاحب العمل)</span></label>
+      <label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="photoToggle"> <span data-en="Include a photo (OFF by default — only if the employer asks for one)" data-ar="إضافة صورة (متوقفة افتراضياً — فقط إن طلبها صاحب العمل)">إضافة صورة (متوقفة افتراضياً — فقط إن طلبها صاحب العمل)</span></label>
       <div class="scorebar" style="margin-top:16px">
         <div class="score-num" id="scoreNum">—</div>
         <div><b id="scoreVerdict" data-en="Readiness score (0–100)" data-ar="درجة الجاهزية (0–100)">درجة الجاهزية (0–100)</b><br>
@@ -743,10 +793,10 @@ body.dark .amr-dd-check{color:var(--gold)}
 
 <section class="block">
   <h2 data-en="More from Amr Mahdey" data-ar="المزيد من عمرو مهدي">المزيد من عمرو مهدي</h2>
-  <p><a href="https://amrmahdey3-dotcom.github.io/apps/" target="_blank" rel="noopener">Amr Mahdey Apps — all apps ↗</a><br>
-  <a href="https://amrmahdey3-dotcom.github.io/apps/nettools.html" target="_blank" rel="noopener">NetTools — networking & CCNA (CV Builder inside) ↗</a><br>
-  <a href="https://amrmahdey3-dotcom.github.io/apps/job-hunt-hub.html" target="_blank" rel="noopener">Job Hunt Hub — job search, interviews, salary ladder ↗</a><br>
-  <a href="https://amrmahdey3-dotcom.github.io/apps/hr-application.html" target="_blank" rel="noopener">HR app — personnel, payroll, labour law 14/2025 ↗</a></p>
+  <p class="more-links"><a href="https://amrmahdey3-dotcom.github.io/apps/" target="_blank" rel="noopener" data-en="Amr Mahdey Apps — all apps ↗" data-ar="تطبيقات عمرو مهدي — كل التطبيقات ↗">تطبيقات عمرو مهدي — كل التطبيقات ↗</a><br>
+  <a href="https://amrmahdey3-dotcom.github.io/apps/nettools.html" target="_blank" rel="noopener" data-en="NetTools — networking &amp; CCNA (CV Builder inside) ↗" data-ar="NetTools — شبكات وCCNA (وفيه باني السيرة) ↗">NetTools — شبكات وCCNA (وفيه باني السيرة) ↗</a><br>
+  <a href="https://amrmahdey3-dotcom.github.io/apps/job-hunt-hub.html" target="_blank" rel="noopener" data-en="Job Hunt Hub — job search, interviews, salary ladder ↗" data-ar="Job Hunt Hub — بحث عن شغل ومقابلات وسلّم رواتب ↗">Job Hunt Hub — بحث عن شغل ومقابلات وسلّم رواتب ↗</a><br>
+  <a href="https://amrmahdey3-dotcom.github.io/apps/hr-application.html" target="_blank" rel="noopener" data-en="HR app — personnel, payroll, labour law 14/2025 ↗" data-ar="تطبيق HR — شؤون موظفين ومرتبات وقانون العمل 14/2025 ↗">تطبيق HR — شؤون موظفين ومرتبات وقانون العمل 14/2025 ↗</a></p>
 </section>
 
 </main>
@@ -795,15 +845,15 @@ function T(en,ar){return L(en,ar);}
 /* ---------- theme (dark mode, persists) ---------- */
 const root=document.documentElement;
 var AMUI_MOON='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';var AMUI_SUN='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
-function applyTheme(dark){
+function applyTheme(dark,persist){
   root.setAttribute("data-theme",dark?"dark":"light");
   const b=document.getElementById("themeBtn"); if(b)b.innerHTML=(dark?AMUI_SUN:AMUI_MOON)+"<span>"+(dark?T("Light mode","وضع فاتح"):T("Dark mode","وضع داكن"))+"</span>";
-  try{localStorage.setItem("cvb-theme",dark?"dark":"light");}catch(e){}
+  try{if(persist!==false)localStorage.setItem("cvb-theme",dark?"dark":"light");}catch(e){}
 }
 document.getElementById("themeBtn").addEventListener("click",()=>{
   applyTheme(root.getAttribute("data-theme")!=="dark");
 });
-try{if(localStorage.getItem("cvb-theme")==="dark")applyTheme(true);}catch(e){}
+try{if(root.getAttribute("data-theme")==="dark")applyTheme(true,false);}catch(e){}
 
 const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -880,7 +930,7 @@ function applyLang(lang){
   var _ll=$("langLabel"); if(_ll)_ll.textContent=LANG_NAMES[uiLang]||uiLang;
   updateLangMenu();
   try{localStorage.setItem("amr-lang-v1",uiLang);}catch(e){}
-  applyTheme(root.getAttribute("data-theme")==="dark");
+  applyTheme(root.getAttribute("data-theme")==="dark",false);
   renderTemplates(); renderMistakes(); renderLinkedIn(); renderRows();
   if(SALARY_JSON)renderSalary(SALARY_JSON);
   render();
@@ -983,16 +1033,16 @@ function updateDurations(){
 }
 function rowHTML(kind,i,r){
   if(kind==="exp")return `<div class="rowcard"><h4>${T("Experience","خبرة")} ${i+1}</h4>
-    <div class="grid2"><div><label>${T("Job title","المسمى")}</label><input type="text" class="exp-t" data-i="${i}" value="${esc(r.title)}"></div>
-    <div><label>${T("Company","الشركة")}</label><input type="text" class="exp-c" data-i="${i}" value="${esc(r.company)}"></div>
-    <div><label>${T("Dates","التواريخ")}</label><input type="text" class="exp-d" data-i="${i}" value="${esc(r.dates)}" placeholder="March 2015 – June 2025"></div></div>
+    <div class="grid2"><div><label for="exp-t-${i}">${T("Job title","المسمى")}</label><input type="text" class="exp-t" id="exp-t-${i}" data-i="${i}" value="${esc(r.title)}"></div>
+    <div><label for="exp-c-${i}">${T("Company","الشركة")}</label><input type="text" class="exp-c" id="exp-c-${i}" data-i="${i}" value="${esc(r.company)}"></div>
+    <div><label for="exp-d-${i}">${T("Dates","التواريخ")}</label><input type="text" class="exp-d" id="exp-d-${i}" data-i="${i}" value="${esc(r.dates)}" placeholder="March 2015 – June 2025"></div></div>
     <p class="exp-dur" data-i="${i}" style="margin:6px 0 0;font-size:.92rem;color:var(--muted)" aria-live="polite"></p>
-    <label>${T("Achievement bullets (one per line)","نقاط الإنجاز (نقطة في كل سطر)")}</label>
-    <textarea class="exp-b" data-i="${i}" rows="2">${esc(r.bullets)}</textarea></div>`;
+    <label for="exp-b-${i}">${T("Achievement bullets (one per line)","نقاط الإنجاز (نقطة في كل سطر)")}</label>
+    <textarea class="exp-b" id="exp-b-${i}" data-i="${i}" rows="2">${esc(r.bullets)}</textarea></div>`;
   return `<div class="rowcard"><h4>${T("Project","مشروع")} ${i+1}</h4>
-    <label>${T("Project name","اسم المشروع")}</label><input type="text" class="pr-t" data-i="${i}" value="${esc(r.title)}">
-    <label>${T("What did you do? (tools, your role, the result)","ماذا فعلت؟ (الأدوات، دورك، النتيجة)")}</label>
-    <textarea class="pr-d" data-i="${i}" rows="2">${esc(r.desc)}</textarea></div>`;
+    <label for="pr-t-${i}">${T("Project name","اسم المشروع")}</label><input type="text" class="pr-t" id="pr-t-${i}" data-i="${i}" value="${esc(r.title)}">
+    <label for="pr-d-${i}">${T("What did you do? (tools, your role, the result)","ماذا فعلت؟ (الأدوات، دورك، النتيجة)")}</label>
+    <textarea class="pr-d" id="pr-d-${i}" data-i="${i}" rows="2">${esc(r.desc)}</textarea></div>`;
 }
 function renderRows(){
   $("expList").innerHTML=state.exp.map((r,i)=>rowHTML("exp",i,r)).join("");
@@ -1042,6 +1092,35 @@ $("altSummary").addEventListener("click",()=>{
 });
 
 /* ---------- preview ---------- */
+/* Document date localization (mirrors the CV app): free-text date ranges are
+   rendered in the CV document language — month names and "Present" follow
+   docLang, while the stored text stays untouched. EN/AR month names are
+   explicit (the app's lists); other document languages use
+   Intl.DateTimeFormat with the app's locale map. Year-only ranges and
+   numeric dates are language-neutral and pass through unchanged. */
+const DOC_LOCALE={en:"en-US",ar:"ar-EG",it:"it-IT",fr:"fr-FR",es:"es-ES",de:"de-DE",tr:"tr-TR"};
+const DOC_PRESENT={en:"Present",ar:"حتى الآن",it:"in corso",fr:"en cours",es:"actualidad",de:"bis heute",tr:"hâlen"};
+const MONTH_NAMES_EN=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const MONTH_NAMES_AR=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
+const MONTH_INDEX={};
+MONTH_NAMES_EN.forEach((n,i)=>{MONTH_INDEX[n.toLowerCase()]=i+1;MONTH_INDEX[n.slice(0,3).toLowerCase()]=i+1;});
+MONTH_INDEX.sept=9;
+MONTH_NAMES_AR.forEach((n,i)=>{MONTH_INDEX[n]=i+1;});
+function docMonthName(m,lang){
+  if(lang==="ar")return MONTH_NAMES_AR[m-1];
+  if(lang==="en"||!DOC_LOCALE[lang])return MONTH_NAMES_EN[m-1];
+  try{const p=new Intl.DateTimeFormat(DOC_LOCALE[lang],{month:"long"}).formatToParts(new Date(2024,m-1,1)).find(x=>x.type==="month");return p?p.value:MONTH_NAMES_EN[m-1];}
+  catch(e){return MONTH_NAMES_EN[m-1];}
+}
+function localizeDates(s,lang){
+  if(!s)return s;
+  lang=DOC_LOCALE[lang]?lang:"en";
+  let out=String(s);
+  out=out.replace(/([\p{L}]+)\s+(\d{4})/gu,(m,w,y)=>{const n=MONTH_INDEX[w.toLowerCase()]||MONTH_INDEX[w];return n?docMonthName(n,lang)+" "+y:m;});
+  out=out.replace(/([\p{L}]+)/gu,(m,w)=>{const n=MONTH_INDEX[w.toLowerCase()]||MONTH_INDEX[w];return n?docMonthName(n,lang):m;});
+  out=out.replace(/حتى الآن|in corso|en cours|actualidad|bis heute|hâlen|\bpresent\b|\bcurrent\b|\bnow\b/gi,DOC_PRESENT[lang]);
+  return out;
+}
 const H={en:{summary:"Professional Summary",exp:"Work Experience",edu:"Education",skills:"Skills",proj:"Projects",langs:"Languages",certs:"Certifications"},
          ar:{summary:"نبذة مهنية",exp:"الخبرة العملية",edu:"التعليم",skills:"المهارات",proj:"المشاريع",langs:"اللغات",certs:"الشهادات"}};
 function isEmptyCV(){
@@ -1054,6 +1133,17 @@ function isEmptyCV(){
 /* Example preview shown until the user enters their own data — generic placeholder person, clearly marked مثال. Never exported, never counted. */
 function examplePreviewHTML(){
   const badge=T("Example preview — replace this data with your own real information","مثال توضيحي — استبدل هذه البيانات ببياناتك الحقيقية");
+  if(state.docLang==="ar"){
+    return `<div class="cv-example-badge">${esc(badge)}</div>
+    <h1>اسم مثال — Example Name</h1>
+    <div class="cv-title">أخصائي دعم فني</div>
+    <div class="cv-contact">amr@example.com | +20 100 000 0000 | القاهرة، مصر</div>
+    <h2>نبذة مهنية</h2><p>أخصائي دعم فني بخبرة عملية في Windows واستكشاف أعطال الشبكات، أدعم المستخدمين وأحل المشكلات التقنية اليومية.</p>
+    <h2>الخبرة العملية</h2><div class="cv-job"><b>فني دعم تقني</b> — شركة مثال <span>(يناير 2024 – حتى الآن)</span><ul><li>حللت مشكلات المستخدمين اليومية ووثّقت الحلول للفريق.</li></ul></div>
+    <h2>التعليم</h2><p><b>بكالوريوس نظم معلومات الأعمال</b> — جامعة مثال (2021 – 2025)</p>
+    <h2>المهارات</h2><p>Windows 11 • Active Directory • شبكات (TCP/IP) • استكشاف الأعطال</p>
+    <h2>اللغات</h2><p>العربية (اللغة الأم)، الإنجليزية (متوسط)</p>`;
+  }
   return `<div class="cv-example-badge">${esc(badge)}</div>
     <h1>Example Name — اسم مثال</h1>
     <div class="cv-title">IT Support Specialist</div>
@@ -1068,9 +1158,9 @@ function cvText(){
   const L=H[state.docLang]; const allSkills=[...state.skills,...(state.skillsCustom?state.skillsCustom.split(",").map(s=>s.trim()).filter(Boolean):[])];
   const expHtml=state.exp.filter(e=>e.title||e.company).map(e=>{
     const bullets=e.bullets?e.bullets.split("\n").filter(Boolean).map(b=>`<li>${esc(b)}</li>`).join(""):"";
-    return `<div class="cv-job"><b>${esc(e.title)}</b>${e.company?` — ${esc(e.company)}`:""}${e.dates?` <span>(${esc(e.dates)})</span>`:""}${bullets?`<ul>${bullets}</ul>`:""}</div>`;}).join("");
+    return `<div class="cv-job"><b>${esc(e.title)}</b>${e.company?` — ${esc(e.company)}`:""}${e.dates?` <span>(${esc(localizeDates(e.dates,state.docLang))})</span>`:""}${bullets?`<ul>${bullets}</ul>`:""}</div>`;}).join("");
   const projHtml=state.proj.filter(p=>p.title).map(p=>`<div class="cv-job"><b>${esc(p.title)}</b>${p.desc?` — ${esc(p.desc)}`:""}</div>`).join("");
-  const eduHtml=(state.degree||state.school)?`<p><b>${esc(state.degree)}</b>${state.school?` — ${esc(state.school)}`:""}${state.eduDates?` (${esc(state.eduDates)})`:""}${state.grade?` — ${esc(state.grade)}`:""}</p>`:"";
+  const eduHtml=(state.degree||state.school)?`<p><b>${esc(state.degree)}</b>${state.school?` — ${esc(state.school)}`:""}${state.eduDates?` (${esc(localizeDates(state.eduDates,state.docLang))})`:""}${state.grade?` — ${esc(state.grade)}`:""}</p>`:"";
   const contact=[state.phone,state.email,state.city,state.linkedin].filter(Boolean).join(" | ");
   const gulfExtra=(state.tpl==="gulf")?[state.nationality,state.military?("Military: "+state.military):"",state.avail?("Availability: "+state.avail):""].filter(Boolean).join(" | "):"";
   const sectionsFresh=state.fresh;
@@ -1087,9 +1177,9 @@ function cvText(){
     ${state.langs?`<h2>${L.langs}</h2><p>${esc(state.langs)}</p>`:""}
     ${state.certs?`<h2>${L.certs}</h2><p>${esc(state.certs)}</p>`:""}`,
    text:[state.name,state.title,contact,state.summary,
-     state.exp.map(e=>[e.title,e.company,e.dates,e.bullets].join(" ")).join(" "),
+     state.exp.map(e=>[e.title,e.company,localizeDates(e.dates,state.docLang),e.bullets].join(" ")).join(" "),
      state.proj.map(p=>[p.title,p.desc].join(" ")).join(" "),
-     state.degree,state.school,allSkills.join(" "),state.langs,state.certs].join("\n")};
+     state.degree,state.school,localizeDates(state.eduDates,state.docLang),allSkills.join(" "),state.langs,state.certs].join("\n")};
 }
 function wordCount(){return cvText().text.split(/\s+/).filter(Boolean).length;}
 
@@ -1247,7 +1337,7 @@ function liTicks(){try{return JSON.parse(localStorage.getItem(LI_KEY)||"{}");}ca
 function renderLinkedIn(){
   const box=$("liList"); if(!box)return;
   const ticks=liTicks();
-  box.innerHTML=LI_ITEMS.map(it=>`<label style="display:flex;gap:8px;align-items:flex-start;font-weight:400;margin-top:8px"><input type="checkbox" data-li="${it.id}"${ticks[it.id]?" checked":""} style="width:24px;height:24px;min-height:24px;margin-top:0"> <span>${esc(T(it.en,it.ar))}</span></label>`).join("");
+  box.innerHTML=LI_ITEMS.map(it=>`<label style="display:flex;gap:8px;align-items:center;font-weight:400;margin-top:8px;min-height:44px"><input type="checkbox" data-li="${it.id}"${ticks[it.id]?" checked":""} style="width:24px;height:24px;min-height:24px;margin-top:0"> <span>${esc(T(it.en,it.ar))}</span></label>`).join("");
   box.querySelectorAll("[data-li]").forEach(cb=>cb.addEventListener("change",()=>{
     const t=liTicks(); t[cb.dataset.li]=cb.checked;
     try{localStorage.setItem(LI_KEY,JSON.stringify(t));}catch(e){}
