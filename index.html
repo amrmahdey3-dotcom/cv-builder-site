@@ -481,6 +481,32 @@ html[data-theme="dark"] .miss-chip{border-color:#F87171}
 .amr-theme-switch:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 @media (prefers-reduced-motion: reduce){.amr-ts-knob,.amr-ts-track{transition:none}}
 </style>
+<style>
+/* Light-mode top block: the shared cross-links bar, the site header and the hero.
+   Added 2026-12-04 so the top of the page follows the theme instead of staying
+   hard-coded navy while everything under it turns light. Dark mode untouched. */
+html[data-theme="light"] nav.amui-xnav{background:#FFFFFF;color:#17222E;border-bottom:1px solid var(--line,#93AECB)}
+html[data-theme="light"] nav.amui-xnav .amui-xnav-brand{color:var(--navy-900,#10233F)}
+html[data-theme="light"] nav.amui-xnav .amui-xnav-brand span{color:#7A5B00}
+html[data-theme="light"] nav.amui-xnav .amui-xnav-sep{color:#4F6276}
+html[data-theme="light"] nav.amui-xnav .amui-xlink{color:#0B4F8A}
+html[data-theme="light"] nav.amui-xnav .amui-xlink:hover{background:rgba(16,35,63,.08);color:#10233F}
+html[data-theme="light"] nav.amui-xnav .amui-xlink[aria-current="page"]{background:rgba(255,214,102,.45);color:#10233F;box-shadow:inset 0 -2px 0 #B8860B}
+html[data-theme="light"] header.site{background:linear-gradient(135deg,#FFFFFF,#E7EFFA);color:#17222E;border-bottom:1px solid var(--line,#93AECB)}
+html[data-theme="light"] header.site .brand{color:#10233F}
+html[data-theme="light"] header.site .brand span{color:#7A5B00}
+html[data-theme="light"] header.site nav.main a{color:#1E4E7C}
+html[data-theme="light"] header.site nav.main a:hover{background:rgba(16,35,63,.08);color:#10233F}
+html[data-theme="light"] header.site .amr-theme-switch{color:#10233F}
+html[data-theme="light"] .hero{background:var(--surface-2,#F5F8FB);color:#17222E;border-bottom:1px solid var(--line,#93AECB)}
+html[data-theme="light"] .hero h1 span{color:#7A5B00}
+html[data-theme="light"] .hero p.lead{color:#4F6276}
+html[data-theme="light"] .hero .stat{background:#FFFFFF;border-color:var(--line,#93AECB)}
+html[data-theme="light"] .hero .stat b{color:#7A5B00}
+html[data-theme="light"] .hero .stat span{color:#4F6276}
+html[data-theme="light"] .hero a.btn.ghost{background:transparent;color:#10233F;border-color:#10233F}
+html[data-theme="light"] .hero a.btn.ghost:hover{background:rgba(16,35,63,.06)}
+</style>
 </head>
 <body>
 <nav class="amui-xnav" data-aria-en="Amr Mahdey’s sites" data-aria-ar="مواقع عمرو مهدي" aria-label="Amr Mahdey’s sites">
