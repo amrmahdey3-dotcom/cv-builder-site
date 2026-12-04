@@ -115,21 +115,14 @@ textarea{min-height:84px;resize:vertical}
 .rowcard{border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0;background:var(--surface-2)}
 .rowcard h4{margin:0 0 6px}
 /* preview */
-.builder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
-@media(max-width:860px){.builder{grid-template-columns:minmax(0,1fr)}}
+.builder{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+@media(max-width:860px){.builder{grid-template-columns:1fr}}
 .preview-box{position:sticky;top:90px}
 @media(max-width:860px){.preview-box{position:static}}
 #cvPreview{background:#fff;border:1px solid var(--line-strong);border-radius:6px;padding:26px 28px;min-height:420px;font-size:14px;line-height:1.55;box-shadow:0 2px 12px rgba(16,35,63,.08);overflow-wrap:anywhere}
 #cvPreview h1{font-size:22px;margin:0;color:var(--navy-900);line-height:1.3}
 #cvPreview .cv-title{font-size:14px;font-weight:700;color:var(--navy-700);margin:2px 0 8px}
 #cvPreview .cv-contact{font-size:12px;color:#444;border-bottom:2px solid var(--navy-700);padding-bottom:8px;margin-bottom:10px}
-#cvPreview .cv-contact{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:14px;row-gap:2px}
-#cvPreview .cv-contact>span{unicode-bidi:isolate}
-/* CV header: name, title and contact line centred together in both directions (requested 2026-12-04). */
-#cvPreview h1,#cvPreview .cv-title{text-align:center}
-#cvPreview .cv-contact{justify-content:center}
-#cvPreview[dir="ltr"] .cv-contact{column-gap:0}
-#cvPreview[dir="ltr"] .cv-contact>span:not(:last-child)::after{content:"|";margin:0 8px;color:#8a97a6}
 #cvPreview h2{font-size:14px;text-transform:uppercase;letter-spacing:.5px;color:var(--navy-900);border-bottom:1px solid var(--line);padding-bottom:3px;margin:16px 0 6px}
 #cvPreview p,#cvPreview li{font-size:13.5px;margin:4px 0}
 #cvPreview ul{margin:4px 0;padding-inline-start:20px}
@@ -142,10 +135,10 @@ textarea{min-height:84px;resize:vertical}
 #cvPreview.tpl-minimal{padding:30px 34px}#cvPreview.tpl-minimal h2{border-bottom:0;font-size:12px;color:var(--muted)}
 #cvPreview.tpl-gulf h1{font-size:24px}#cvPreview.tpl-gulf .cv-contact{border-bottom-width:3px}
 #cvPreview.tpl-elegant{font-family:Georgia,serif}#cvPreview.tpl-elegant h2{font-style:italic;text-transform:none;letter-spacing:0}
-.tpl-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-@media(max-width:640px){.tpl-picker{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tpl-picker{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:640px){.tpl-picker{grid-template-columns:repeat(2,1fr)}}
 /* Template picker cards — raised surfaces so cards read clearly on the section card (v2 color polish). */
-.tpl{position:relative;min-width:0;overflow-wrap:anywhere;border:2px solid #93A9C4;border-radius:12px;padding:12px;min-height:44px;cursor:pointer;background:#EEF3FA;text-align:start;box-shadow:0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.05);transition:background-color .15s,border-color .15s}
+.tpl{position:relative;border:2px solid #93A9C4;border-radius:12px;padding:12px;min-height:44px;cursor:pointer;background:#EEF3FA;text-align:start;box-shadow:0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.05);transition:background-color .15s,border-color .15s}
 .tpl:hover{background:#E6EEF8;border-color:#7D97B8}
 .tpl.on{border-color:#B97E10;background:#FDF3D7;box-shadow:0 0 0 1px #B97E10,0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.05)}
 .tpl.on::after{content:"✓";position:absolute;inset-block-start:8px;inset-inline-end:8px;width:22px;height:22px;border-radius:50%;background:#FFD666;color:#17202E;box-shadow:inset 0 0 0 1px #B97E10;display:grid;place-items:center;font-size:13px;font-weight:800;line-height:1}
@@ -166,12 +159,12 @@ textarea{min-height:84px;resize:vertical}
 .mistake summary{cursor:pointer;font-weight:800;color:var(--navy-900);min-height:44px;display:flex;align-items:center}
 .mistake .fig{font-size:.9rem;color:var(--bad);font-weight:700}
 .mistake .fix{font-size:.95rem}
-.before-after{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:8px}
-@media(max-width:640px){.before-after{grid-template-columns:minmax(0,1fr)}}
-.before-after div{border-radius:10px;padding:10px;font-size:.92rem;overflow-wrap:anywhere}
+.before-after{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+@media(max-width:640px){.before-after{grid-template-columns:1fr}}
+.before-after div{border-radius:10px;padding:10px;font-size:.92rem}
 .ba-bad{background:var(--bad-bg)}.ba-good{background:var(--good-bg)}
 /* salary */
-table{display:block;overflow-x:auto;max-width:100%;width:100%;border-collapse:collapse;font-size:.95rem}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
 th,td{border:1px solid var(--line);padding:9px 10px;text-align:start}
 th{background:var(--navy-900);color:#fff}
 tr:nth-child(even) td{background:var(--surface-2)}
@@ -297,23 +290,13 @@ footer.site .credit{color:#fff;font-weight:700}
    a sticky bar would cover this site's own sticky header when scrolled. */
 .amui-xnav{position:static !important}
 @media print{
-  /* Clean white A4: no app background, no card, no frame or shadow. Screen look is untouched. */
-  @page{size:A4;margin:14mm 16mm}
-  html,body{background:#FFFFFF!important;color:#17222E!important}
-  html[data-theme="dark"],html[data-theme="dark"] body{background:#FFFFFF!important}
-  .amui-xnav,header.site,.hero,.amui-xfoot,.amr-stats-section,.amr-legal-nav,#legal-nav,#truth-note,.amr-legal-date{display:none!important}
-  main.wrap{display:block!important;max-width:none!important;width:auto!important;margin:0!important;padding:0!important}
+  .amui-xnav,header.site,.hero,.amui-xfoot,.amr-stats-section{display:none!important}
   main>section:not(#templates){display:none!important}
-  section.block,#templates{background:#FFFFFF!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:0!important}
+  #templates{border:0;margin:0;padding:0}
   #templates>h2{display:none!important}
-  #templates .builder{display:block!important;grid-template-columns:none!important;gap:0!important}
   #templates .builder>:not(.preview-box){display:none!important}
-  .preview-box{position:static!important;top:auto!important;margin:0!important;padding:0!important}
   #templates .preview-box>:not(#cvPreview){display:none!important}
-  #cvPreview{position:static!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:#FFFFFF!important;padding:0!important;margin:0!important;max-width:none!important;width:auto!important;min-height:0!important}
-  #cvPreview.tpl-modern{border-top:8px solid #1F4E8C!important}
-  #cvPreview .cv-contact{border-bottom:2px solid #1F4E8C}
-  #cvPreview a{color:#1F4E8C;text-decoration:none}
+  #cvPreview{position:static;border:0;box-shadow:none;padding:0}
 }
 
 /* Amr Stats — anonymous visit counter dashboard */
@@ -321,7 +304,7 @@ footer.site .credit{color:#fff;font-weight:700}
 .amr-stats{background:var(--surface,#FFFFFF);border:1px solid var(--line,#DBE2EA);border-radius:14px;padding:20px;box-shadow:0 2px 10px rgba(10,27,51,.06)}
 .amr-stats-title{font-size:1.25rem;margin-bottom:14px;color:var(--ink,#17222E)}
 .amr-stats-title::after{content:"";display:block;width:56px;height:3px;background:var(--gold,#FFD666);border-radius:2px;margin-top:6px}
-.amr-stats-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(130px,100%),1fr));gap:12px;margin-bottom:14px}
+.amr-stats-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-bottom:14px}
 .amr-stats-card{background:var(--surface-2,#F5F8FB);border:1px solid var(--line,#DBE2EA);border-radius:12px;padding:14px;text-align:center}
 .amr-stats-num{font-size:1.6rem;font-weight:800;color:var(--brand,#1F4E8C);line-height:1.2}
 .amr-stats-lbl{font-size:.88rem;color:var(--muted,#5B6B7C);margin-top:2px}
@@ -340,16 +323,16 @@ html[data-theme="dark"] .amr-stats{box-shadow:0 2px 12px rgba(0,0,0,.35)}
 html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
 /* Amr Stats v2 — mockup layout: chart, region bars, age bars */
 .amr-stats-chart{display:flex;align-items:flex-end;gap:8px;height:120px;padding:10px 4px 0;border-bottom:1px solid var(--line,#DBE2EA)}
-.amr-stats-chart-col{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;justify-content:flex-end}
-.amr-stats-chart-val{font-size:.8rem;font-weight:700;overflow-wrap:anywhere;text-align:center;color:var(--brand,#1F4E8C)}
+.amr-stats-chart-col{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;justify-content:flex-end}
+.amr-stats-chart-val{font-size:.8rem;font-weight:700;color:var(--brand,#1F4E8C)}
 .amr-stats-chart-bar{display:block;width:100%;max-width:34px;background:linear-gradient(180deg,var(--gold,#FFD666),var(--gold-500,#E9B949));border-radius:6px 6px 0 0}
-.amr-stats-chart-lbl{font-size:.72rem;overflow-wrap:anywhere;text-align:center;color:var(--muted,#5B6B7C)}
+.amr-stats-chart-lbl{font-size:.72rem;color:var(--muted,#5B6B7C)}
 .amr-stats-bars,.amr-stats-agebars{list-style:none;margin:0;padding:0}
 .amr-stats-bars li,.amr-stats-agebars li{display:flex;align-items:center;gap:10px;padding:7px 2px;border-bottom:1px dashed var(--line,#DBE2EA);font-size:.95rem}
 .amr-stats-bars li:last-child,.amr-stats-agebars li:last-child{border-bottom:0}
 .amr-stats-bars b,.amr-stats-agebars b{color:var(--brand,#1F4E8C);white-space:nowrap}
-.amr-stats-bar-lbl{flex:0 1 110px;min-width:0;overflow-wrap:anywhere;font-size:.9rem}
-.amr-stats-bar-track{flex:1;min-width:0;height:10px;background:var(--surface-2,#F5F8FB);border:1px solid var(--line,#DBE2EA);border-radius:6px;overflow:hidden}
+.amr-stats-bar-lbl{flex:0 0 110px;font-size:.9rem}
+.amr-stats-bar-track{flex:1;height:10px;background:var(--surface-2,#F5F8FB);border:1px solid var(--line,#DBE2EA);border-radius:6px;overflow:hidden}
 .amr-stats-bar-fill{display:block;height:100%;background:linear-gradient(90deg,var(--brand,#1F4E8C),var(--gold-500,#E9B949))}
 .amr-stats-daysline{font-size:.92rem;color:var(--muted,#5B6B7C);margin:0 0 10px}
 .amr-stats-sub{font-size:.82rem;color:var(--muted,#5B6B7C);font-weight:400}
@@ -359,8 +342,8 @@ a.btn{display:inline-block}
 .amui-xfoot-links a{display:inline-flex;align-items:center}
 #themeBtn{min-height:44px}
 @media(max-width:760px){.topbar{padding-inline:8px}}
-#langBtn{display:inline-flex;align-items:center;gap:6px}
-#langBtn svg{width:16px;height:16px;flex:none}
+#themeBtn,#langBtn{display:inline-flex;align-items:center;gap:6px}
+#themeBtn svg,#langBtn svg,#themeIcon svg{width:16px;height:16px;flex:none}
 </style>
 <style>@media(pointer:coarse){button,.btn{min-height:44px!important;min-width:44px!important}a.btn{display:inline-flex;align-items:center;justify-content:center}}</style>
 <style>
@@ -431,9 +414,6 @@ html[data-theme="dark"] a.btn.active{color:#EEF4FB}
 #cvPreview{color:#17222E;--muted:#5B6B7C;--line:#DBE2EA;--line-strong:#C3CEDB;overflow-wrap:break-word}
 #cvPreview a{color:#1F4E8C}
 #cvPreview .cv-contact{overflow-wrap:anywhere}
-.before-after .ba-en{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.5;unicode-bidi:isolate}
-.before-after .ba-en .ba-en-label{font-size:11px;color:var(--muted);font-weight:700}
-.before-after .ba-en bdi{unicode-bidi:isolate}
 html[data-theme="dark"] input:focus,html[data-theme="dark"] select:focus,html[data-theme="dark"] textarea:focus{outline-color:#FFD666}
 .amr-dd-btn,.amr-dd-pop,.amr-dd-search{border-color:var(--line-strong)}
 /* Touch targets: footer links, selects and inline links reach a comfortable tap area. */
@@ -462,24 +442,6 @@ html[data-theme="dark"] .before-after div{border:1px solid var(--line)}
 html[data-theme="dark"] .hit-chip{border-color:#34D399}
 html[data-theme="dark"] .miss-chip{border-color:#F87171}
 #cvPreview{--gold-soft:#FEF3C7;--gold-text:#7A5206}
-
-/* Amr legal nav + unified theme switch (rebase preview 2026-12-03) */
-.amr-legal-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 10px;padding:8px 16px;font-size:13px;line-height:1.6;color:inherit;text-align:center}
-.amr-legal-nav a{color:inherit;text-decoration:underline;text-underline-offset:3px}
-.amr-legal-nav a:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:2px}
-.amr-theme-switch{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:60px;height:44px;padding:6px 2px;background:transparent;border:0;border-radius:999px;cursor:pointer;color:inherit}
-.amr-ts-track{position:relative;display:block;box-sizing:border-box;width:56px;height:32px;border-radius:999px;border:1px solid var(--line,currentColor);background:var(--accent-soft,transparent);color:var(--muted,inherit);transition:background .2s ease}
-.amr-ts-ic{position:absolute;top:50%;width:14px;height:14px;transform:translateY(-50%);opacity:.75;pointer-events:none}
-.amr-ts-sun{inset-inline-start:7px}
-.amr-ts-moon{inset-inline-end:7px}
-.amr-ts-knob{position:absolute;top:2px;inset-inline-start:2px;box-sizing:border-box;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--ink,#17222e);color:var(--bg,#fff);box-shadow:0 1px 3px rgba(0,0,0,.25);transition:inset-inline-start .22s ease,background .22s ease;pointer-events:none}
-.amr-theme-switch[aria-checked="true"] .amr-ts-knob{inset-inline-start:calc(100% - 28px)}
-.amr-ts-knob svg{width:15px;height:15px}
-.amr-ts-k-moon{display:none}
-.amr-theme-switch[aria-checked="true"] .amr-ts-k-sun{display:none}
-.amr-theme-switch[aria-checked="true"] .amr-ts-k-moon{display:block}
-.amr-theme-switch:focus-visible{outline:2px solid currentColor;outline-offset:2px}
-@media (prefers-reduced-motion: reduce){.amr-ts-knob,.amr-ts-track{transition:none}}
 </style>
 </head>
 <body>
@@ -496,12 +458,7 @@ html[data-theme="dark"] .miss-chip{border-color:#F87171}
     <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/apps-store/" data-en="Apps Store" data-ar="متجر التطبيقات">متجر التطبيقات</a>
     <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/English-Learn/" data-en="Learn English" data-ar="تعلم الإنجليزية">تعلم الإنجليزية</a>
   </div>
-</nav><div class="amr-legal-nav" id="legal-nav"><a href="cv-builder-site-about.html">About</a><span aria-hidden="true">·</span><a href="cv-builder-site-privacy.html">Privacy</a><span aria-hidden="true">·</span><span class="amr-legal-date">Last updated: 4 December 2026</span></div>
-<script>/* Unified header: legal strip follows page language (2026-12-04). */
-(function(){var T={ar:['عن الموقع','الخصوصية','آخر تحديث: 4 ديسمبر 2026'],en:['About','Privacy','Last updated: 4 December 2026'],fr:['À propos','Confidentialité','Dernière mise à jour : 4 décembre 2026'],it:['Informazioni','Privacy','Ultimo aggiornamento: 4 dicembre 2026'],es:['Acerca de','Privacidad','Última actualización: 4 de diciembre de 2026'],de:['Über','Datenschutz','Zuletzt aktualisiert: 4. Dezember 2026'],tr:['Hakkında','Gizlilik','Son güncelleme: 4 Aralık 2026']};
-function f(){var t=T[(document.documentElement.lang||'en').slice(0,2)]||T.en,a=document.querySelectorAll('#legal-nav a'),d=document.querySelector('.amr-legal-date');if(a[0])a[0].textContent=t[0];if(a[1])a[1].textContent=t[1];if(d)d.textContent=t[2];}
-new MutationObserver(f).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});f();})();
-</script>
+</nav>
 <header class="site"><div class="wrap">
   <div class="brand" data-html data-en="CV Builder" data-ar="باني السيرة الذاتية &lt;span&gt;CV Builder&lt;/span&gt;">باني السيرة الذاتية <span>CV Builder</span></div>
   <nav class="main" data-aria-en="Navigation" data-aria-ar="التنقل" aria-label="Navigation">
@@ -515,7 +472,7 @@ new MutationObserver(f).observe(document.documentElement,{attributes:true,attrib
     <a href="#export" data-en="Export" data-ar="تصدير">تصدير</a>
     <a href="https://amrmahdey3-dotcom.github.io/apps/" target="_blank" rel="noopener" data-en="Amr Mahdey Apps ↗" data-ar="تطبيقات عمرو مهدي ↗">تطبيقات عمرو مهدي ↗</a>
   </nav>
-  <button type="button" id="themeBtn" class="amr-theme-switch" role="switch" aria-checked="false" aria-label="Switch to dark mode"><span class="amr-ts-track" aria-hidden="true"><svg class="amr-ts-ic amr-ts-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="amr-ts-ic amr-ts-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span class="amr-ts-knob"><svg class="amr-ts-k-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="amr-ts-k-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span></span></button>
+  <button class="langbtn" id="themeBtn" type="button"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span>Dark mode</span></button>
   <div class="lang-wrap"><button class="langbtn" id="langBtn" type="button" aria-label="Language" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg><span id="langLabel">English</span></button><div id="langMenu" class="lang-menu" role="menu" aria-label="Language" hidden><button type="button" role="menuitemradio" aria-checked="false" data-lang="ar">العربية<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="en">English<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="fr">Français<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="it">Italiano<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="es">Español<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="de">Deutsch<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="tr">Türkçe<span class="lang-check" aria-hidden="true">✓</span></button></div></div>
 </div></header>
 
@@ -641,7 +598,7 @@ new MutationObserver(f).observe(document.documentElement,{attributes:true,attrib
       <div class="tpl-picker" id="tplPicker"></div>
       <p class="kbd-hint" data-en="All 6 templates are single-column and ATS-safe. No multi-column layouts, no skill bars, no icons in the CV — parsers cannot read them." data-ar="القوالب الستة كلها عمود واحد وآمنة على ATS. لا أعمدة متعددة، ولا أشرطة مهارات، ولا أيقونات داخل السيرة — أنظمة التتبع لا تستطيع قراءتها.">القوالب الستة كلها عمود واحد وآمنة على ATS. لا أعمدة متعددة، ولا أشرطة مهارات، ولا أيقونات داخل السيرة — أنظمة التتبع لا تستطيع قراءتها.</p>
       <label for="docLang" data-en="CV document language" data-ar="لغة وثيقة السيرة">لغة وثيقة السيرة</label>
-      <select id="docLang"><option value="en" data-en="English" data-ar="الإنجليزية">English</option><option value="ar" data-en="العربية" data-ar="العربية">العربية</option></select>
+      <select id="docLang"><option value="en">English (default)</option><option value="ar">العربية</option></select>
       <label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="photoToggle"> <span data-en="Include a photo (OFF by default — only if the employer asks for one)" data-ar="إضافة صورة (متوقفة افتراضياً — فقط إن طلبها صاحب العمل)">إضافة صورة (متوقفة افتراضياً — فقط إن طلبها صاحب العمل)</span></label>
       <div class="scorebar" style="margin-top:16px">
         <div class="score-num" id="scoreNum">—</div>
@@ -683,7 +640,6 @@ new MutationObserver(f).observe(document.documentElement,{attributes:true,attrib
 <section class="block" id="verbs">
   <h2 data-en="Action-verb dictionary — start every bullet with a strong verb" data-ar="قاموس أفعال العمل — ابدأ كل نقطة بفعل قوي">قاموس أفعال العمل — ابدأ كل نقطة بفعل قوي</h2>
   <p data-en="Every bullet in your CV must start with an action verb in English — not “Responsible for” and not “I was in charge of”. Pick the strongest verb for what you actually did, then write what you did and the result with your own number. List from Harvard’s guide to a strong resume (Harvard FAS — Mignone Center for Career Success)." data-ar="كل نقطة في سيرتك يجب أن تبدأ بفعل عمل بالإنجليزية — لا بـ “Responsible for” ولا بـ “كنت مسؤولاً عن”. اختر الفعل الأقوى لما فعلته فعلاً، ثم اكتب ماذا فعلت والنتيجة برقمك أنت. القائمة من دليل جامعة هارفارد لإنشاء سيرة قوية (Harvard FAS — Mignone Center for Career Success).">كل نقطة في سيرتك يجب أن تبدأ بفعل عمل بالإنجليزية — لا بـ “Responsible for” ولا بـ “كنت مسؤولاً عن”. اختر الفعل الأقوى لما فعلته فعلاً، ثم اكتب ماذا فعلت والنتيجة برقمك أنت. القائمة من دليل جامعة هارفارد لإنشاء سيرة قوية (Harvard FAS — Mignone Center for Career Success).</p>
-  <p class="kbd-hint" data-en="The verbs stay in English because the CV itself is written in English. The Arabic under each example explains what the bullet says; the English line is the wording you paste into the CV." data-ar="الأفعال تبقى بالإنجليزية لأن السيرة نفسها تُكتب بالإنجليزية. والشرح العربي تحت كل مثال يوضّح معنى النقطة، أما السطر الإنجليزي فهو الصياغة التي تُلصق في السيرة.">الأفعال تبقى بالإنجليزية لأن السيرة نفسها تُكتب بالإنجليزية. والشرح العربي تحت كل مثال يوضّح معنى النقطة، أما السطر الإنجليزي فهو الصياغة التي تُلصق في السيرة.</p>
   <h3 data-en="Technical verbs (for IT support &amp; networks)" data-ar="أفعال تقنية (للدعم الفني والشبكات)">أفعال تقنية (للدعم الفني والشبكات)</h3>
   <p dir="ltr" style="text-align:left">Installed, Configured, Maintained, Repaired, Upgraded, Optimized, Solved, Standardized, Streamlined, Designed, Built, Programmed, Operated, Overhauled, Remodeled, Devised, Engineered, Calculated, Computed, Assembled.</p>
   <h3 data-en="Helping verbs (for dealing with users)" data-ar="أفعال مساعدة (للتعامل مع المستخدمين)">أفعال مساعدة (للتعامل مع المستخدمين)</h3>
@@ -693,10 +649,10 @@ new MutationObserver(f).observe(document.documentElement,{attributes:true,attrib
   <h3 data-en="Communication verbs" data-ar="أفعال تواصل (Communication)">أفعال تواصل (Communication)</h3>
   <p dir="ltr" style="text-align:left">Addressed, Authored, Collaborated, Corresponded, Delivered, Developed, Directed, Documented, Drafted, Edited, Formulated, Influenced, Interpreted, Lectured, Liaised, Mediated, Negotiated, Persuaded, Presented, Promoted, Reported, Suggested, Translated, Wrote.</p>
   <h3 data-en="IT support examples" data-ar="أمثلة من الدعم الفني">أمثلة من الدعم الفني</h3>
-  <div class="before-after"><div class="ba-bad" data-html data-en="&lt;b&gt;✕ Before&lt;/b&gt;&lt;br&gt;Responsible for handling customer complaints." data-ar="&lt;b&gt;✕ قبل&lt;/b&gt;&lt;br&gt;«مسؤول عن التعامل مع شكاوى العملاء.»&lt;div class=&quot;ba-en&quot;&gt;&lt;span class=&quot;ba-en-label&quot;&gt;بالإنجليزية:&lt;/span&gt; &lt;bdi dir=&quot;ltr&quot;&gt;Responsible for handling customer complaints.&lt;/bdi&gt;&lt;/div&gt;"><b>✕ قبل</b><br>«مسؤول عن التعامل مع شكاوى العملاء.»<div class="ba-en"><span class="ba-en-label">بالإنجليزية:</span> <bdi dir="ltr">Responsible for handling customer complaints.</bdi></div></div>
-  <div class="ba-good" data-html data-en="&lt;b&gt;✓ After&lt;/b&gt;&lt;br&gt;Resolved [number] customer inquiries daily, documenting every fix so the team reuses it." data-ar="&lt;b&gt;✓ بعد&lt;/b&gt;&lt;br&gt;«حللت [رقم] استفسار عميل يوميًا، ووثّقت كل إصلاح ليستخدمه الفريق.»&lt;div class=&quot;ba-en&quot;&gt;&lt;span class=&quot;ba-en-label&quot;&gt;بالإنجليزية:&lt;/span&gt; &lt;bdi dir=&quot;ltr&quot;&gt;Resolved [number] customer inquiries daily, documenting every fix so the team reuses it.&lt;/bdi&gt;&lt;/div&gt;"><b>✓ بعد</b><br>«حللت [رقم] استفسار عميل يوميًا، ووثّقت كل إصلاح ليستخدمه الفريق.»<div class="ba-en"><span class="ba-en-label">بالإنجليزية:</span> <bdi dir="ltr">Resolved [number] customer inquiries daily, documenting every fix so the team reuses it.</bdi></div></div>
-  <div class="before-after"><div class="ba-bad" data-html data-en="&lt;b&gt;✕ Before&lt;/b&gt;&lt;br&gt;Worked on computers and networks." data-ar="&lt;b&gt;✕ قبل&lt;/b&gt;&lt;br&gt;«عملت على أجهزة الكمبيوتر والشبكات.»&lt;div class=&quot;ba-en&quot;&gt;&lt;span class=&quot;ba-en-label&quot;&gt;بالإنجليزية:&lt;/span&gt; &lt;bdi dir=&quot;ltr&quot;&gt;Worked on computers and networks.&lt;/bdi&gt;&lt;/div&gt;"><b>✕ قبل</b><br>«عملت على أجهزة الكمبيوتر والشبكات.»<div class="ba-en"><span class="ba-en-label">بالإنجليزية:</span> <bdi dir="ltr">Worked on computers and networks.</bdi></div></div>
-  <div class="ba-good" data-html data-en="&lt;b&gt;✓ After&lt;/b&gt;&lt;br&gt;Installed and configured [number] Windows workstations and resolved connectivity issues for [number] users." data-ar="&lt;b&gt;✓ بعد&lt;/b&gt;&lt;br&gt;«ثبّتت وضبطت [رقم] جهاز Windows، وحللت مشاكل الاتصال لـ [رقم] مستخدم.»&lt;div class=&quot;ba-en&quot;&gt;&lt;span class=&quot;ba-en-label&quot;&gt;بالإنجليزية:&lt;/span&gt; &lt;bdi dir=&quot;ltr&quot;&gt;Installed and configured [number] Windows workstations and resolved connectivity issues for [number] users.&lt;/bdi&gt;&lt;/div&gt;"><b>✓ بعد</b><br>«ثبّتت وضبطت [رقم] جهاز Windows، وحللت مشاكل الاتصال لـ [رقم] مستخدم.»<div class="ba-en"><span class="ba-en-label">بالإنجليزية:</span> <bdi dir="ltr">Installed and configured [number] Windows workstations and resolved connectivity issues for [number] users.</bdi></div></div>
+  <div class="before-after"><div class="ba-bad" data-html data-en="&lt;b&gt;✕ Before&lt;/b&gt;&lt;br&gt;Responsible for handling customer complaints." data-ar="&lt;b&gt;✕ قبل&lt;/b&gt;&lt;br&gt;Responsible for handling customer complaints."><b>✕ قبل</b><br>Responsible for handling customer complaints.</div>
+  <div class="ba-good" data-html data-en="&lt;b&gt;✓ After&lt;/b&gt;&lt;br&gt;Resolved [number] customer inquiries daily, documenting every fix so the team reuses it." data-ar="&lt;b&gt;✓ بعد&lt;/b&gt;&lt;br&gt;Resolved [number] customer inquiries daily, documenting every fix so the team reuses it."><b>✓ بعد</b><br>Resolved [number] customer inquiries daily, documenting every fix so the team reuses it.</div></div>
+  <div class="before-after"><div class="ba-bad" data-html data-en="&lt;b&gt;✕ Before&lt;/b&gt;&lt;br&gt;Worked on computers and networks." data-ar="&lt;b&gt;✕ قبل&lt;/b&gt;&lt;br&gt;Worked on computers and networks."><b>✕ قبل</b><br>Worked on computers and networks.</div>
+  <div class="ba-good" data-html data-en="&lt;b&gt;✓ After&lt;/b&gt;&lt;br&gt;Installed and configured [number] Windows workstations and resolved connectivity issues for [number] users." data-ar="&lt;b&gt;✓ بعد&lt;/b&gt;&lt;br&gt;Installed and configured [number] Windows workstations and resolved connectivity issues for [number] users."><b>✓ بعد</b><br>Installed and configured [number] Windows workstations and resolved connectivity issues for [number] users.</div></div>
 </section>
 
 <!-- ============ STAR METHOD (Columbia) ============ -->
@@ -705,14 +661,14 @@ new MutationObserver(f).observe(document.documentElement,{attributes:true,attrib
   <p data-en="From Columbia University (Center for Career Education): a strong bullet answers 4 questions — Situation, Task, Action, Result. Start with the Action (an action verb), then add the Result if you can measure it. Not every bullet has to carry a number — the number goes where it is real." data-ar="من جامعة كولومبيا (Center for Career Education): كل نقطة قوية تجيب عن 4 أسئلة — الموقف، المهمة، الإجراء، النتيجة. ابدأ بالإجراء (فعل عمل)، ثم اذكر النتيجة إن استطعت قياسها. وليس كل نقطة يجب أن تحمل رقماً — الرقم يُضاف حيثما كان حقيقياً فقط.">من جامعة كولومبيا (Center for Career Education): كل نقطة قوية تجيب عن 4 أسئلة — الموقف، المهمة، الإجراء، النتيجة. ابدأ بالإجراء (فعل عمل)، ثم اذكر النتيجة إن استطعت قياسها. وليس كل نقطة يجب أن تحمل رقماً — الرقم يُضاف حيثما كان حقيقياً فقط.</p>
   <p data-html data-en="&lt;b&gt;Situation:&lt;/b&gt; What problem did you face? &lt;b&gt;Task:&lt;/b&gt; What were you asked to do? &lt;b&gt;Action:&lt;/b&gt; What exactly did you do, and with which tools? &lt;b&gt;Result:&lt;/b&gt; What changed because of you?" data-ar="&lt;b&gt;الموقف:&lt;/b&gt; ما المشكلة التي واجهتها؟ &lt;b&gt;المهمة:&lt;/b&gt; ما الذي طُلب منك؟ &lt;b&gt;الإجراء:&lt;/b&gt; ماذا فعلت أنت بالضبط وبأي أدوات؟ &lt;b&gt;النتيجة:&lt;/b&gt; ماذا تغيّر بسببك؟"><b>الموقف:</b> ما المشكلة التي واجهتها؟ <b>المهمة:</b> ما الذي طُلب منك؟ <b>الإجراء:</b> ماذا فعلت أنت بالضبط وبأي أدوات؟ <b>النتيجة:</b> ماذا تغيّر بسببك؟</p>
   <h3 data-en="Example — graduation project" data-ar="مثال — مشروع التخرج">مثال — مشروع التخرج</h3>
-  <div class="before-after"><div class="ba-bad" data-html data-en="&lt;b&gt;✕ Before&lt;/b&gt;&lt;br&gt;Graduation project about networks." data-ar="&lt;b&gt;✕ قبل&lt;/b&gt;&lt;br&gt;«مشروع تخرج عن الشبكات.»&lt;div class=&quot;ba-en&quot;&gt;&lt;span class=&quot;ba-en-label&quot;&gt;بالإنجليزية:&lt;/span&gt; &lt;bdi dir=&quot;ltr&quot;&gt;Graduation project about networks.&lt;/bdi&gt;&lt;/div&gt;"><b>✕ قبل</b><br>«مشروع تخرج عن الشبكات.»<div class="ba-en"><span class="ba-en-label">بالإنجليزية:</span> <bdi dir="ltr">Graduation project about networks.</bdi></div></div>
-  <div class="ba-good" data-html data-en="&lt;b&gt;✓ After (STAR)&lt;/b&gt;&lt;br&gt;Built a home network lab with [number] virtual machines in VirtualBox, configured DNS and DHCP, and documented [number] troubleshooting scenarios — used as my graduation project." data-ar="&lt;b&gt;✓ بعد (STAR)&lt;/b&gt;&lt;br&gt;«بنيت مختبر شبكات منزليًا بـ [رقم] جهاز افتراضي على VirtualBox، وضبطت DNS وDHCP، ووثّقت [رقم] سيناريو استكشاف أعطال — وكان هذا مشروع تخرجي.»&lt;div class=&quot;ba-en&quot;&gt;&lt;span class=&quot;ba-en-label&quot;&gt;بالإنجليزية:&lt;/span&gt; &lt;bdi dir=&quot;ltr&quot;&gt;Built a home network lab with [number] virtual machines in VirtualBox, configured DNS and DHCP, and documented [number] troubleshooting scenarios — used as my graduation project.&lt;/bdi&gt;&lt;/div&gt;"><b>✓ بعد (STAR)</b><br>«بنيت مختبر شبكات منزليًا بـ [رقم] جهاز افتراضي على VirtualBox، وضبطت DNS وDHCP، ووثّقت [رقم] سيناريو استكشاف أعطال — وكان هذا مشروع تخرجي.»<div class="ba-en"><span class="ba-en-label">بالإنجليزية:</span> <bdi dir="ltr">Built a home network lab with [number] virtual machines in VirtualBox, configured DNS and DHCP, and documented [number] troubleshooting scenarios — used as my graduation project.</bdi></div></div>
+  <div class="before-after"><div class="ba-bad" data-html data-en="&lt;b&gt;✕ Before&lt;/b&gt;&lt;br&gt;Graduation project about networks." data-ar="&lt;b&gt;✕ قبل&lt;/b&gt;&lt;br&gt;Graduation project about networks."><b>✕ قبل</b><br>Graduation project about networks.</div>
+  <div class="ba-good" data-html data-en="&lt;b&gt;✓ After (STAR)&lt;/b&gt;&lt;br&gt;Built a home network lab with [number] virtual machines in VirtualBox, configured DNS and DHCP, and documented [number] troubleshooting scenarios — used as my graduation project." data-ar="&lt;b&gt;✓ بعد (STAR)&lt;/b&gt;&lt;br&gt;Built a home network lab with [number] virtual machines in VirtualBox, configured DNS and DHCP, and documented [number] troubleshooting scenarios — used as my graduation project."><b>✓ بعد (STAR)</b><br>Built a home network lab with [number] virtual machines in VirtualBox, configured DNS and DHCP, and documented [number] troubleshooting scenarios — used as my graduation project.</div></div>
   <h3 data-en="Example — internship or freelance work" data-ar="مثال — تدريب أو عمل حر">مثال — تدريب أو عمل حر</h3>
-  <div class="before-after"><div class="ba-bad" data-html data-en="&lt;b&gt;✕ Before&lt;/b&gt;&lt;br&gt;Helped people fix computers." data-ar="&lt;b&gt;✕ قبل&lt;/b&gt;&lt;br&gt;«ساعدت أشخاصًا في إصلاح أجهزة الكمبيوتر.»&lt;div class=&quot;ba-en&quot;&gt;&lt;span class=&quot;ba-en-label&quot;&gt;بالإنجليزية:&lt;/span&gt; &lt;bdi dir=&quot;ltr&quot;&gt;Helped people fix computers.&lt;/bdi&gt;&lt;/div&gt;"><b>✕ قبل</b><br>«ساعدت أشخاصًا في إصلاح أجهزة الكمبيوتر.»<div class="ba-en"><span class="ba-en-label">بالإنجليزية:</span> <bdi dir="ltr">Helped people fix computers.</bdi></div></div>
-  <div class="ba-good" data-html data-en="&lt;b&gt;✓ After (STAR)&lt;/b&gt;&lt;br&gt;Diagnosed and repaired [number] customer PCs per week (hardware, Windows, printers), reducing repeat visits by [number]% through written fix notes for each case." data-ar="&lt;b&gt;✓ بعد (STAR)&lt;/b&gt;&lt;br&gt;«شخّصت وأصلحت [رقم] جهاز عميل أسبوعيًا (هاردوير، Windows، طابعات)، وخفّضت الزيارات المتكررة بنسبة [رقم]% بكتابة ملاحظة إصلاح لكل حالة.»&lt;div class=&quot;ba-en&quot;&gt;&lt;span class=&quot;ba-en-label&quot;&gt;بالإنجليزية:&lt;/span&gt; &lt;bdi dir=&quot;ltr&quot;&gt;Diagnosed and repaired [number] customer PCs per week (hardware, Windows, printers), reducing repeat visits by [number]% through written fix notes for each case.&lt;/bdi&gt;&lt;/div&gt;"><b>✓ بعد (STAR)</b><br>«شخّصت وأصلحت [رقم] جهاز عميل أسبوعيًا (هاردوير، Windows، طابعات)، وخفّضت الزيارات المتكررة بنسبة [رقم]% بكتابة ملاحظة إصلاح لكل حالة.»<div class="ba-en"><span class="ba-en-label">بالإنجليزية:</span> <bdi dir="ltr">Diagnosed and repaired [number] customer PCs per week (hardware, Windows, printers), reducing repeat visits by [number]% through written fix notes for each case.</bdi></div></div>
+  <div class="before-after"><div class="ba-bad" data-html data-en="&lt;b&gt;✕ Before&lt;/b&gt;&lt;br&gt;Helped people fix computers." data-ar="&lt;b&gt;✕ قبل&lt;/b&gt;&lt;br&gt;Helped people fix computers."><b>✕ قبل</b><br>Helped people fix computers.</div>
+  <div class="ba-good" data-html data-en="&lt;b&gt;✓ After (STAR)&lt;/b&gt;&lt;br&gt;Diagnosed and repaired [number] customer PCs per week (hardware, Windows, printers), reducing repeat visits by [number]% through written fix notes for each case." data-ar="&lt;b&gt;✓ بعد (STAR)&lt;/b&gt;&lt;br&gt;Diagnosed and repaired [number] customer PCs per week (hardware, Windows, printers), reducing repeat visits by [number]% through written fix notes for each case."><b>✓ بعد (STAR)</b><br>Diagnosed and repaired [number] customer PCs per week (hardware, Windows, printers), reducing repeat visits by [number]% through written fix notes for each case.</div></div>
   <h3 data-en="Example — with no work experience at all" data-ar="مثال — بلا خبرة عمل إطلاقاً">مثال — بلا خبرة عمل إطلاقاً</h3>
-  <div class="before-after"><div class="ba-bad" data-html data-en="&lt;b&gt;✕ Before&lt;/b&gt;&lt;br&gt;No experience." data-ar="&lt;b&gt;✕ قبل&lt;/b&gt;&lt;br&gt;«لا توجد خبرة.»&lt;div class=&quot;ba-en&quot;&gt;&lt;span class=&quot;ba-en-label&quot;&gt;بالإنجليزية:&lt;/span&gt; &lt;bdi dir=&quot;ltr&quot;&gt;No experience.&lt;/bdi&gt;&lt;/div&gt;"><b>✕ قبل</b><br>«لا توجد خبرة.»<div class="ba-en"><span class="ba-en-label">بالإنجليزية:</span> <bdi dir="ltr">No experience.</bdi></div></div>
-  <div class="ba-good" data-html data-en="&lt;b&gt;✓ After (STAR)&lt;/b&gt;&lt;br&gt;Set up a home lab (Windows + Linux virtual machines, Packet Tracer), practised [number] troubleshooting scenarios from real support guides, and documented each fix in a personal log." data-ar="&lt;b&gt;✓ بعد (STAR)&lt;/b&gt;&lt;br&gt;«جهّزت مختبرًا منزليًا (أجهزة افتراضية Windows وLinux وPacket Tracer)، وتدرّبت على [رقم] سيناريو استكشاف أعطال من أدلة دعم حقيقية، ووثّقت كل إصلاح في سجل شخصي.»&lt;div class=&quot;ba-en&quot;&gt;&lt;span class=&quot;ba-en-label&quot;&gt;بالإنجليزية:&lt;/span&gt; &lt;bdi dir=&quot;ltr&quot;&gt;Set up a home lab (Windows + Linux virtual machines, Packet Tracer), practised [number] troubleshooting scenarios from real support guides, and documented each fix in a personal log.&lt;/bdi&gt;&lt;/div&gt;"><b>✓ بعد (STAR)</b><br>«جهّزت مختبرًا منزليًا (أجهزة افتراضية Windows وLinux وPacket Tracer)، وتدرّبت على [رقم] سيناريو استكشاف أعطال من أدلة دعم حقيقية، ووثّقت كل إصلاح في سجل شخصي.»<div class="ba-en"><span class="ba-en-label">بالإنجليزية:</span> <bdi dir="ltr">Set up a home lab (Windows + Linux virtual machines, Packet Tracer), practised [number] troubleshooting scenarios from real support guides, and documented each fix in a personal log.</bdi></div></div>
+  <div class="before-after"><div class="ba-bad" data-html data-en="&lt;b&gt;✕ Before&lt;/b&gt;&lt;br&gt;No experience." data-ar="&lt;b&gt;✕ قبل&lt;/b&gt;&lt;br&gt;No experience."><b>✕ قبل</b><br>No experience.</div>
+  <div class="ba-good" data-html data-en="&lt;b&gt;✓ After (STAR)&lt;/b&gt;&lt;br&gt;Set up a home lab (Windows + Linux virtual machines, Packet Tracer), practised [number] troubleshooting scenarios from real support guides, and documented each fix in a personal log." data-ar="&lt;b&gt;✓ بعد (STAR)&lt;/b&gt;&lt;br&gt;Set up a home lab (Windows + Linux virtual machines, Packet Tracer), practised [number] troubleshooting scenarios from real support guides, and documented each fix in a personal log."><b>✓ بعد (STAR)</b><br>Set up a home lab (Windows + Linux virtual machines, Packet Tracer), practised [number] troubleshooting scenarios from real support guides, and documented each fix in a personal log.</div></div>
 </section>
 
 <!-- ============ MISTAKES ============ -->
@@ -888,30 +844,19 @@ function L(en,ar){if(uiLang==="ar")return ar==null?en:ar;var d=TR[uiLang];if(d&&
 function T(en,ar){return L(en,ar);}
 /* ---------- theme (dark mode, persists) ---------- */
 const root=document.documentElement;
-/* Amr unified theme switch (rebase 2026-12-03): the label names the target mode in the current UI language. */
-var AMR_THEME_SWITCH_LABELS={en:{toDark:'Switch to dark mode',toLight:'Switch to light mode'},ar:{toDark:'التبديل إلى الوضع الداكن',toLight:'التبديل إلى الوضع الفاتح'},fr:{toDark:'Passer au mode sombre',toLight:'Passer au mode clair'},it:{toDark:'Passa alla modalità scura',toLight:'Passa alla modalità chiara'},es:{toDark:'Cambiar al modo oscuro',toLight:'Cambiar al modo claro'},de:{toDark:'Zum Dunkelmodus wechseln',toLight:'Zum Hellmodus wechseln'},tr:{toDark:'Koyu moda geç',toLight:'Açık moda geç'}};
-function amrThemeSwitchLabel(dark){var m=AMR_THEME_SWITCH_LABELS[uiLang]||AMR_THEME_SWITCH_LABELS.en;return dark?m.toLight:m.toDark;}
+var AMUI_MOON='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';var AMUI_SUN='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
 function applyTheme(dark,persist){
   root.setAttribute("data-theme",dark?"dark":"light");
-  const b=document.getElementById("themeBtn"); if(b){b.setAttribute("aria-checked",dark?"true":"false");b.setAttribute("aria-label",amrThemeSwitchLabel(dark));}
+  const b=document.getElementById("themeBtn"); if(b)b.innerHTML=(dark?AMUI_SUN:AMUI_MOON)+"<span>"+(dark?T("Light mode","وضع فاتح"):T("Dark mode","وضع داكن"))+"</span>";
   try{if(persist!==false)localStorage.setItem("cvb-theme",dark?"dark":"light");}catch(e){}
 }
 document.getElementById("themeBtn").addEventListener("click",()=>{
   applyTheme(root.getAttribute("data-theme")!=="dark");
 });
-try{applyTheme(root.getAttribute("data-theme")==="dark",false);}catch(e){}
+try{if(root.getAttribute("data-theme")==="dark")applyTheme(true,false);}catch(e){}
 
 const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-/* Bidi: isolate Latin runs and number ranges so an Arabic line keeps its order
-   when a technical term or a range sits inside it. */
-function escB(s){
-  if(s==null||s==="")return "";
-  const parts=String(s).split(/([A-Za-z][A-Za-z0-9]*(?:[ .,\/&+#'’:_-][A-Za-z0-9]+)*)/);
-  let html=parts.map((seg,i)=>i%2?'<bdi dir="ltr">'+esc(seg)+'</bdi>':esc(seg)).join("");
-  return html.replace(/(\d{1,4}(?:\s*[–—-]\s*\d{1,4})+)/g,'<bdi dir="ltr">$1</bdi>');
-}
-const bdi=s=>'<bdi>'+esc(s)+'</bdi>';
 const LS_KEY="cvb-site-v1"; /* legacy site key — kept, never deleted */
 const SITE_KEY="cvbuilder-site-v1"; /* P0-3 (2026-11-30): the site's own CV key — the site saves/loads ONLY here. */
 const WIZ_KEY="cvbuilder-wizard-v1"; /* app key (CVB_WIZ_KEY) — the app owns it; the site never writes it (E46) */
@@ -941,10 +886,8 @@ const DOCLANG_KEY="cvbuilder-doclang-v1"; /* app key (CVB_DOCLANG_KEY) */
 /* ---------- data (verified sources in the plan / mistakes report) ---------- */
 let TITLES=["IT Support Specialist", "Help Desk Technician", "Desktop Support Technician", "Technical Support Specialist", "IT Technician", "Service Desk Analyst", "NOC Technician", "Network Technician", "Junior Systems Administrator", "Junior Network Engineer", "Application Support Analyst", "Computer Support Specialist", "IT Operations Coordinator", "Cloud Support Associate", "BPO Technical Support Agent", "Customer Support Specialist (IT)", "Field Support Technician", "Junior Cybersecurity Analyst", "Junior Data Analyst", "QA Tester / Junior QA Analyst", "Administrative Assistant", "Data Entry Clerk", "Customer Service Representative", "Sales Associate", "Marketing Assistant", "Human Resources Assistant", "Junior Accountant", "Office Assistant", "Receptionist", "Logistics Coordinator Assistant", "Procurement Assistant", "Banking Customer Service Representative", "Call Center Agent", "Network Administrator", "System Administrator"];
 let SKILLS=["Windows 10", "Windows 11", "Active Directory", "Microsoft 365", "Office 365", "TCP/IP", "DNS", "DHCP", "VPN", "Remote Desktop", "Ticketing System", "ServiceNow", "Zendesk", "Jira", "Hardware Troubleshooting", "Software Installation", "Network Troubleshooting", "Printer Support", "Customer Service", "Problem Solving", "CCNA", "VLAN", "OSPF", "Subnetting", "IPv6", "Routing", "Switching", "Firewall", "Cisco IOS", "Wireshark", "Network Monitoring", "Communication Skills", "Time Management", "Teamwork", "Microsoft Excel", "Data Entry", "English (B2)", "Documentation", "Adaptability"];
-const SKILL_AR={"Hardware Troubleshooting": "استكشاف أعطال الهاردوير", "Software Installation": "تثبيت البرامج", "Network Troubleshooting": "استكشاف أعطال الشبكة", "Printer Support": "دعم الطابعات", "Customer Service": "خدمة العملاء", "Problem Solving": "حل المشكلات", "Communication Skills": "مهارات التواصل", "Time Management": "إدارة الوقت", "Teamwork": "العمل الجماعي", "Data Entry": "إدخال البيانات", "Documentation": "التوثيق", "Adaptability": "المرونة والتكيّف", "Network Monitoring": "مراقبة الشبكة", "English (B2)": "الإنجليزية (B2)"};
-function skillLabel(s){return state.docLang==="ar"?(SKILL_AR[s]||s):s;}
 let TEMPLATES=[{"id": "ats", "en": "ATS Plain", "ar": "بسيط (ATS)", "descEn": "The safest layout for online applications", "descAr": "أأمن تنسيق للتقديم أونلاين"},{"id": "classic", "en": "Classic", "ar": "كلاسيكي", "descEn": "Navy headings, single column", "descAr": "عناوين كحلية، عمود واحد"},{"id": "modern", "en": "Modern", "ar": "عصري", "descEn": "Teal headings, single column", "descAr": "عناوين تركوازية، عمود واحد"},{"id": "minimal", "en": "Minimal", "ar": "بسيط", "descEn": "Plain black, maximum ATS safety", "descAr": "أسود بسيط، أقصى أمان لـ ATS"},{"id": "gulf", "en": "Gulf (2 pages)", "ar": "الخليج (صفحتان)", "descEn": "Nationality, visa status & availability up front", "descAr": "الجنسية وحالة التأشيرة والتوفر في الأعلى"},{"id": "elegant", "en": "Elegant", "ar": "أنيق", "descEn": "Serif headings, single column", "descAr": "عناوين Serif، عمود واحد"}];
-let MISTAKES=[{"n": 1, "t": "Typos and grammar errors", "tAr": "أخطاء إملائية ونحوية", "fig": "77% of hiring managers say typos or bad grammar are a deal-breaker; 59% reject for typos alone (Zippia, via JobSprout 2026).", "figAr": "77% من مديري التوظيف يقولون إن الأخطاء الإملائية أو النحوية سبب للرفض؛ و59% يرفضون بسبب الأخطاء وحدها (Zippia، عبر JobSprout 2026).", "fix": "Read the CV aloud once slowly; have someone else read it; check every proper noun (company names, job titles) separately.", "fixAr": "اقرأ السيرة بصوت عالٍ مرة ببطء؛ واطلب من شخص آخر قراءتها؛ وتحقق من كل اسم علم (أسماء الشركات والمسميات) على حدة.", "before": "Received customer complaints and solved network issues.", "after": "Resolved [number] customer complaints a week and logged every fix in the team knowledge base, cutting repeat faults by [number]%.", "beforeAr": "«استقبلت شكاوى العملاء وحللت مشاكل الشبكة.»", "afterAr": "«حللت [رقم] شكوى عميل أسبوعيًا وسجّلت كل إصلاح في قاعدة معرفة الفريق، فانخفض تكرار الأعطال بنسبة [رقم]%.»"}, {"n": 2, "t": "Generic, untailored CV", "tAr": "سيرة عامة غير مخصصة", "fig": "72% of recruiters reject CVs not customised to the role; 54% of candidates send the same CV everywhere (CareerBuilder; Jobscan 2025).", "figAr": "72% من مسؤولي التوظيف يرفضون سيرة غير مخصصة للدور؛ و54% من المرشحين يرسلون السيرة نفسها لكل مكان (CareerBuilder؛ Jobscan 2025).", "fix": "Keep one master CV; for each application, copy it and change the headline to match the job title, reorder experience so the most relevant comes first, and mirror the advert's wording where it honestly describes your skills.", "fixAr": "احتفظ بسيرة رئيسية واحدة؛ ولكل طلب انسخها وغيّر العنوان ليطابق مسمى الوظيفة، وأعد ترتيب الخبرة بحيث تأتي الأكثر صلة أولًا، وطابق صياغة الإعلان حيث تصف مهاراتك بصدق.", "before": "IT Support Specialist (same CV sent to every job)", "after": "IT Support Specialist | Windows & Networking | CCNA — tailored to this ad", "beforeAr": "«IT Support Specialist (نفس السيرة تُرسل لكل وظيفة)»", "afterAr": "«IT Support Specialist | Windows & Networking | CCNA — مخصّصة لهذا الإعلان»"}, {"n": 3, "t": "Missing keywords (ATS mismatch)", "tAr": "كلمات مفتاحية ناقصة", "fig": "Candidates include only 51% of relevant keywords; 66% of ATS cannot understand synonyms (Zippia; Jobscan 2025). Ideal match: 60–80%.", "figAr": "المرشحون يضيفون 51% فقط من الكلمات ذات الصلة؛ و66% من أنظمة التتبع لا تفهم المرادفات (Zippia؛ Jobscan 2025). والمطابقة المثالية: 60–80%.", "fix": "Copy the exact terms from the advert (e.g. \"Microsoft Excel\", not just \"spreadsheets\"; exact tech names like Active Directory). Spread keywords across summary, experience and skills.", "fixAr": "انسخ المصطلحات بالضبط من الإعلان (مثال: «Microsoft Excel» وليس «spreadsheets» فقط؛ وأسماء تقنيات دقيقة مثل Active Directory). ووزّع الكلمات على النبذة والخبرة والمهارات.", "before": "Good with spreadsheets and computers", "after": "Microsoft Excel, Windows 11, Active Directory", "beforeAr": "«جيد في جداول البيانات وأجهزة الكمبيوتر»", "afterAr": "«Microsoft Excel، Windows 11، Active Directory»"}, {"n": 4, "t": "Duties instead of achievements", "tAr": "واجبات بدل إنجازات", "fig": "43% of employers cite failure to show impact; CVs with quantified achievements are 40% more likely to make the shortlist (OfficeNeedle; TalentWorks 2023).", "figAr": "43% من أصحاب العمل يذكرون عدم إظهار الأثر كسبب رفض؛ والسير ذات الإنجازات المُقاسة أكثر احتمالًا للقائمة المختصرة بـ 40% (OfficeNeedle؛ TalentWorks 2023).", "fix": "Action verb + what you did + result/scope with a number. If figures are confidential, describe scope and the before/after change.", "fixAr": "فعل إنجاز + ماذا فعلت + نتيجة/نطاق برقم. وإن كانت الأرقام سرية، فصف النطاق والتغيير قبل/بعد.", "before": "Handled customer calls.", "after": "Resolved [number] customer inquiries daily with a [number]% satisfaction score.", "beforeAr": "«استقبلت مكالمات العملاء.»", "afterAr": "«حللت [رقم] استفسار عميل يوميًا بمعدل رضا [رقم]%.»"}, {"n": 5, "t": "ATS-unfriendly format", "tAr": "تنسيق لا يناسب أنظمة التتبع", "fig": "34% of rejected CVs had a critical format failure (ResumeAdapter Q1 2026, n=10,000 — vendor study, own scoring). Plain .docx parse failure: 4%.", "figAr": "34% من السير المرفوضة فيها فشل تنسيق حرج (ResumeAdapter الربع الأول 2026، 10,000 — دراسة بائع بتقييمه الخاص). ونسبة فشل قراءة .docx العادي: 4%.", "fix": "Single column, standard font (Arial/Calibri/Times New Roman), standard headings, contact details in the body — never in header/footer. Plain .docx is safest; text-based PDF is fine; never a scanned/image PDF.", "fixAr": "عمود واحد، وخط قياسي (Arial/Calibri/Times New Roman)، وعناوين قياسية، وبيانات اتصال في نص السيرة — وليس في الترويسة أو التذييل. و.docx العادي هو الأأمن؛ وPDF النصي مقبول؛ ولا ترسل أبدًا PDF ممسوحًا أو مصورًا.", "before": "Two-column Canva design with skill bars and icons", "after": "Single-column .docx, standard headings, contact details in the body", "beforeAr": "«تصميم Canva بعمودين مع أشرطة مهارات وأيقونات»", "afterAr": "«ملف .docx بعمود واحد، وعناوين قياسية، وبيانات التواصل داخل نص السيرة»"}, {"n": 6, "t": "Lying or exaggerating", "tAr": "الكذب أو المبالغة", "fig": "70% of workers admit lying on CVs; 41% of caught liars had their offer rescinded (ResumeLab 2023; Resume Builder).", "figAr": "70% من العاملين يعترفون بالكذب في السير؛ و41% ممن كُشف كذبهم سُحب عرضهم (ResumeLab 2023؛ Resume Builder).", "fix": "Claim only what you can prove in an interview or a test. For a skill you are learning, say \"currently learning\". Honest wording for training: \"completed practical training\" — never \"certified\" unless it is a real certificate.", "fixAr": "ادّعِ فقط ما تستطيع إثباته في مقابلة أو اختبار. ولمهارة تتعلمها قل «أتعلمها حاليًا». والصياغة الصادقة للتدريب: «أكملت تدريبًا عمليًا» — ولا تقل «معتمد» أبدًا إلا بشهادة حقيقية.", "before": "Certified Network Engineer — Linux expert", "after": "Completed practical training in networking; CCNA in progress; Linux CLI: currently learning", "beforeAr": "«مهندس شبكات معتمد — خبير Linux»", "afterAr": "«أكملت تدريبًا عمليًا في الشبكات؛ CCNA قيد الدراسة؛ Linux CLI: أتعلمها حاليًا»"}, {"n": 7, "t": "Unprofessional email", "tAr": "بريد إلكتروني غير احترافي", "fig": "76% of recruiters instantly ignore applications with unprofessional email addresses (Interview Guys compilation).", "figAr": "76% من مسؤولي التوظيف يتجاهلون فورًا الطلبات ببريد إلكتروني غير احترافي (تجميع Interview Guys).", "fix": "A plain professional email (firstname.lastname@…). Phone with country code (+20 for Egypt). LinkedIn URL.", "fixAr": "بريد احترافي بسيط (firstname.lastname@…). وهاتف برمز الدولة (+20 لمصر). ورابط LinkedIn.", "before": "coolking12345@example.com", "after": "ahmed.mohamed@example.com", "beforeAr": "«coolking12345@example.com»", "afterAr": "«ahmed.mohamed@example.com»"}, {"n": 8, "t": "Wrong length / wrong format", "tAr": "طول أو صيغة خاطئة", "fig": "57% of employers would likely reject a CV longer than two pages (OfficeNeedle). Gulf: file under 1 MB, Word or PDF only.", "figAr": "57% من أصحاب العمل قد يرفضون سيرة أطول من صفحتين (OfficeNeedle). وفي الخليج: الملف أقل من 1 ميجابايت، Word أو PDF فقط.", "fix": "Fresh graduates: 1 page. Experienced (10+ years): 2 pages. Cut old/irrelevant jobs and hobbies that do not help.", "fixAr": "حديثو التخرج: صفحة واحدة. وأصحاب الخبرة (10+ سنوات): صفحتان. واحذف الوظائف القديمة غير ذات الصلة والهوايات التي لا تفيد.", "before": "5-page CV for a fresh graduate", "after": "1-page CV: newest experience first, projects with links", "beforeAr": "«سيرة من 5 صفحات لحديث تخرج»", "afterAr": "«سيرة من صفحة واحدة: الأحدث خبرة أولًا، والمشاريع بروابط»"}, {"n": 9, "t": "Unexplained gaps / vague dates", "tAr": "فجوات بلا تفسير أو تواريخ غامضة", "fig": "Only 18% of employers want gaps explained — but deleting dates is worse; vague dates cost 3–5 seconds of a 7-second scan (OfficeNeedle; ResuAI).", "figAr": "18% فقط من أصحاب العمل يريدون تفسير الفجوات — لكن حذف التواريخ أسوأ؛ والتواريخ الغامضة تكلف 3–5 ثوانٍ من فحص 7 ثوانٍ (OfficeNeedle؛ ResuAI).", "fix": "Keep real dates in one format throughout (e.g. March 2022 – June 2024), reverse-chronological, most recent first. Explain gaps briefly and honestly. Never delete dates.", "fixAr": "احتفظ بتواريخ حقيقية بصيغة واحدة طوال السيرة (مثال: مارس 2022 – يونيو 2024)، وبترتيب زمني عكسي، الأحدث أولًا. وفسّر الفجوات باختصار وصدق. ولا تحذف التواريخ أبدًا.", "before": "2022–2023 (job, no months, no explanation)", "after": "March 2022 – June 2024 — IT Support, Example Company (gap: military service, completed)", "beforeAr": "«2022–2023 (وظيفة، بلا شهور ولا تفسير)»", "afterAr": "«مارس 2022 – يونيو 2024 — IT Support، شركة مثال (الفجوة: التجنيد، مكتمل)»"}, {"n": 10, "t": "Wrong company name / bad file name / missing LinkedIn", "tAr": "اسم شركة خاطئ / اسم ملف سيئ / بلا LinkedIn", "fig": "Clear file names received 40% more views and were 2.3× more likely to progress (TalentWall 2023 — secondary report, no published methodology; treat as weak evidence).", "figAr": "أسماء الملفات الواضحة حصلت على مشاهدات أكثر بـ 40% وكانت أكثر احتمالًا للتقدم بـ 2.3 ضعف (TalentWall 2023 — تقرير ثانوي بلا منهجية منشورة؛ دليل ضعيف).", "fix": "Search the document for every proper noun and the target company before each send. Name the file FirstName-LastName-Role.pdf. Keep LinkedIn updated and consistent with the CV.", "fixAr": "ابحث في المستند عن كل اسم علم وعن الشركة المستهدفة قبل كل إرسال. وسمِّ الملف FirstName-LastName-Role.pdf. وحافظ على تحديث LinkedIn واتساقه مع السيرة.", "before": "resume_final_v3 (2).pdf — addressed to the wrong company", "after": "Ahmed-Mohamed-IT-Support-Specialist.pdf", "beforeAr": "«resume_final_v3 (2).pdf — موجّهة إلى شركة خطأ»", "afterAr": "«Ahmed-Mohamed-IT-Support-Specialist.pdf»"}, {"n": 11, "t": "Clichés and generic objectives", "tAr": "كليشيهات وأهداف عامة", "fig": "Over 50% of recruiters will reject a CV full of clichés; 94% consider objective statements outdated (Zippia; TopResume 2023).", "figAr": "أكثر من 50% من مسؤولي التوظيف يرفضون سيرة مليئة بالكليشيهات؛ و94% يرون عبارات الهدف قديمة (Zippia؛ TopResume 2023).", "fix": "Replace the objective with a 3–4 line professional summary (what you are, your strongest skills, one proof). List only skills you can demonstrate.", "fixAr": "استبدل الهدف بنبذة مهنية من 3–4 سطور (من أنت، وأقوى مهاراتك، ودليل واحد). واذكر فقط المهارات التي تستطيع إثباتها.", "before": "Hard-working team player seeking a challenging position in a reputable company.", "after": "IT Support Specialist with hands-on experience in Windows, Active Directory and network troubleshooting, supporting [number] users a day.", "beforeAr": "«شخص مجتهد يعمل بروح الفريق يبحث عن وظيفة تحمل تحديات في شركة مرموقة.»", "afterAr": "«أخصائي دعم فني بخبرة عملية في Windows وActive Directory واستكشاف أعطال الشبكات، أدعم [رقم] مستخدمًا يوميًا.»"}, {"n": 12, "t": "Photo on the CV", "tAr": "صورة في السيرة", "fig": "US context: 88% of CVs rejected for including a photo (SHRM 2023, via DEV.to). Regional exception: photos are common in Egypt/Gulf CVs — but Egypt tech guidance says never include one.", "figAr": "في السياق الأمريكي: 88% من السير تُرفض لإرفاق صورة (SHRM 2023، عبر DEV.to). واستثناء إقليمي: الصور شائعة في سير مصر والخليج — لكن إرشاد التقنية في مصر يقول لا صورة أبدًا.", "fix": "Photo OFF by default for online/ATS submissions; photo ON only as an explicit user choice for employers who ask for it.", "fixAr": "الصورة مغلقة افتراضيًا للتقديم أونلاين/عبر أنظمة التتبع؛ وتُفعّل فقط باختيار صريح منك لأصحاب العمل الذين يطلبونها.", "before": "Selfie photo at the top of an online-application CV", "after": "No photo — photo added only when the employer asks for one", "beforeAr": "«صورة سيلفي أعلى السيرة المقدَّمة أونلاين»", "afterAr": "«بلا صورة — تُضاف فقط إذا طلبها صاحب العمل»"}, {"n": 13, "t": "Machine-generated CV without personalisation", "tAr": "سيرة مولّدة آليًا دون تخصيص", "fig": "62% of employers say machine-generated CVs without customisation are more likely to be rejected; 53% of hiring managers flag it as the biggest CV red flag in 2026 (Clever.cv, 2026).", "figAr": "62% من أصحاب العمل يقولون إن السير المولّدة آليًا دون تخصيص أكثر احتمالًا للرفض؛ و53% من مديري التوظيف يرونها أكبر علامة حمراء في 2026 (Clever.cv، 2026).", "fix": "Use templates for structure and wording help — then rewrite every bullet with your own real numbers, projects and wording.", "fixAr": "استخدم القوالب للمساعدة في البنية والصياغة — ثم أعد كتابة كل نقطة بأرقامك ومشاريعك وصياغتك الحقيقية.", "before": "Generic machine-written bullets, identical to thousands of others", "after": "Same structure, rewritten with my own projects, tools and results", "beforeAr": "«نقاط عامة مكتوبة آليًا ومطابقة لآلاف غيرها»", "afterAr": "«البنية نفسها، لكن مكتوبة بمشاريعي وأدواتي ونتائجي»"}, {"n": 14, "t": "Applying without reading the job description", "tAr": "التقديم دون قراءة وصف الوظيفة", "fig": "70% of hirers say fewer than half their applicants even meet the role's criteria (LinkedIn data, via FoundRole).", "figAr": "70% من أصحاب العمل يقولون إن أقل من نصف المتقدمين يستوفون معايير الدور أصلًا (بيانات LinkedIn، عبر FoundRole).", "fix": "Read the JD fully; check every \"required\" item before applying; do not apply if you miss a hard requirement (e.g. a licence or a location you cannot move to).", "fixAr": "اقرأ وصف الوظيفة كاملًا؛ وتحقق من كل بند «مطلوب» قبل التقديم؛ ولا تقدم إن كنت تفتقد شرطًا صلبًا (مثل رخصة أو موقع لا تستطيع الانتقال إليه).", "before": "Applied to 50 jobs in one hour without reading any ad", "after": "Read the ad, checked every required item, tailored the CV, then applied", "beforeAr": "«قدّمت على 50 وظيفة في ساعة دون قراءة أي إعلان»", "afterAr": "«قرأت الإعلان، وتحققت من كل بند مطلوب، وخصّصت السيرة، ثم قدّمت»"}, {"n": 15, "t": "Wrong job title / wrong headline", "tAr": "مسمى وظيفي خاطئ", "fig": "A resume title matching the job title makes a candidate 10.6× more likely to be interviewed (Jobscan, February 2025).", "figAr": "مطابقة عنوان السيرة لمسمى الوظيفة تجعل المرشح أكثر احتمالًا للمقابلة بـ 10.6 أضعاف (Jobscan، فبراير 2025).", "fix": "Headline = the exact job title you are applying for + 2–3 key skills (e.g. \"IT Support Specialist | Windows & Networking | CCNA\").", "fixAr": "العنوان = مسمى الوظيفة بالضبط + 2–3 مهارات أساسية (مثال: «IT Support Specialist | Windows & Networking | CCNA»).", "before": "Sales Professional (for a Business Development Manager role)", "after": "IT Support Specialist | Windows & Networking | CCNA", "beforeAr": "«Sales Professional (لوظيفة Business Development Manager)»", "afterAr": "«IT Support Specialist | Windows & Networking | CCNA»"}, {"n": 16, "t": "Incomplete profiles / no follow-up / sloppy submission", "tAr": "ملفات ناقصة / بلا متابعة / إرسال مهمل", "fig": "67% of employers research candidates on social media before deciding; 54% have rejected applicants based solely on what they found (CareerBuilder, via CareerEnlightenment 2026).", "figAr": "67% من أصحاب العمل يبحثون عن المرشحين في وسائل التواصل قبل القرار؛ و54% رفضوا متقدمين بناءً على ما وجدوه فقط (CareerBuilder، عبر CareerEnlightenment 2026).", "fix": "Keep LinkedIn complete and consistent with the CV; follow up once after applying; re-check company name, file name and attachments before every send.", "fixAr": "حافظ على اكتمال LinkedIn واتساقه مع السيرة؛ وتابع مرة واحدة بعد التقديم؛ وأعد فحص اسم الشركة واسم الملف والمرفقات قبل كل إرسال.", "before": "Outdated LinkedIn, no follow-up, wrong file attached", "after": "LinkedIn matches the CV; one polite follow-up; file name checked before sending", "beforeAr": "«LinkedIn قديم، وبلا متابعة، والمرفق خطأ»", "afterAr": "«LinkedIn مطابق للسيرة؛ ومتابعة واحدة مهذبة؛ واسم الملف مفحوص قبل الإرسال»"}];
+let MISTAKES=[{"n": 1, "t": "Typos and grammar errors", "tAr": "أخطاء إملائية ونحوية", "fig": "77% of hiring managers say typos or bad grammar are a deal-breaker; 59% reject for typos alone (Zippia, via JobSprout 2026).", "figAr": "77% من مديري التوظيف يقولون إن الأخطاء الإملائية أو النحوية سبب للرفض؛ و59% يرفضون بسبب الأخطاء وحدها (Zippia، عبر JobSprout 2026).", "fix": "Read the CV aloud once slowly; have someone else read it; check every proper noun (company names, job titles) separately.", "fixAr": "اقرأ السيرة بصوت عالٍ مرة ببطء؛ واطلب من شخص آخر قراءتها؛ وتحقق من كل اسم علم (أسماء الشركات والمسميات) على حدة.", "before": "Received customer complaints and solved network issues.", "after": "Received customer complaints and solved network issues."}, {"n": 2, "t": "Generic, untailored CV", "tAr": "سيرة عامة غير مخصصة", "fig": "72% of recruiters reject CVs not customised to the role; 54% of candidates send the same CV everywhere (CareerBuilder; Jobscan 2025).", "figAr": "72% من مسؤولي التوظيف يرفضون سيرة غير مخصصة للدور؛ و54% من المرشحين يرسلون السيرة نفسها لكل مكان (CareerBuilder؛ Jobscan 2025).", "fix": "Keep one master CV; for each application, copy it and change the headline to match the job title, reorder experience so the most relevant comes first, and mirror the advert's wording where it honestly describes your skills.", "fixAr": "احتفظ بسيرة رئيسية واحدة؛ ولكل طلب انسخها وغيّر العنوان ليطابق مسمى الوظيفة، وأعد ترتيب الخبرة بحيث تأتي الأكثر صلة أولًا، وطابق صياغة الإعلان حيث تصف مهاراتك بصدق.", "before": "IT Support Specialist (same CV sent to every job)", "after": "IT Support Specialist | Windows & Networking | CCNA — tailored to this ad"}, {"n": 3, "t": "Missing keywords (ATS mismatch)", "tAr": "كلمات مفتاحية ناقصة", "fig": "Candidates include only 51% of relevant keywords; 66% of ATS cannot understand synonyms (Zippia; Jobscan 2025). Ideal match: 60–80%.", "figAr": "المرشحون يضيفون 51% فقط من الكلمات ذات الصلة؛ و66% من أنظمة التتبع لا تفهم المرادفات (Zippia؛ Jobscan 2025). والمطابقة المثالية: 60–80%.", "fix": "Copy the exact terms from the advert (e.g. \"Microsoft Excel\", not just \"spreadsheets\"; exact tech names like Active Directory). Spread keywords across summary, experience and skills.", "fixAr": "انسخ المصطلحات بالضبط من الإعلان (مثال: «Microsoft Excel» وليس «spreadsheets» فقط؛ وأسماء تقنيات دقيقة مثل Active Directory). ووزّع الكلمات على النبذة والخبرة والمهارات.", "before": "Good with spreadsheets and computers", "after": "Microsoft Excel, Windows 11, Active Directory"}, {"n": 4, "t": "Duties instead of achievements", "tAr": "واجبات بدل إنجازات", "fig": "43% of employers cite failure to show impact; CVs with quantified achievements are 40% more likely to make the shortlist (OfficeNeedle; TalentWorks 2023).", "figAr": "43% من أصحاب العمل يذكرون عدم إظهار الأثر كسبب رفض؛ والسير ذات الإنجازات المُقاسة أكثر احتمالًا للقائمة المختصرة بـ 40% (OfficeNeedle؛ TalentWorks 2023).", "fix": "Action verb + what you did + result/scope with a number. If figures are confidential, describe scope and the before/after change.", "fixAr": "فعل إنجاز + ماذا فعلت + نتيجة/نطاق برقم. وإن كانت الأرقام سرية، فصف النطاق والتغيير قبل/بعد.", "before": "Handled customer calls.", "after": "Resolved [number] customer inquiries daily with a [number]% satisfaction score."}, {"n": 5, "t": "ATS-unfriendly format", "tAr": "تنسيق لا يناسب أنظمة التتبع", "fig": "34% of rejected CVs had a critical format failure (ResumeAdapter Q1 2026, n=10,000 — vendor study, own scoring). Plain .docx parse failure: 4%.", "figAr": "34% من السير المرفوضة فيها فشل تنسيق حرج (ResumeAdapter الربع الأول 2026، 10,000 — دراسة بائع بتقييمه الخاص). ونسبة فشل قراءة .docx العادي: 4%.", "fix": "Single column, standard font (Arial/Calibri/Times New Roman), standard headings, contact details in the body — never in header/footer. Plain .docx is safest; text-based PDF is fine; never a scanned/image PDF.", "fixAr": "عمود واحد، وخط قياسي (Arial/Calibri/Times New Roman)، وعناوين قياسية، وبيانات اتصال في نص السيرة — وليس في الترويسة أو التذييل. و.docx العادي هو الأأمن؛ وPDF النصي مقبول؛ ولا ترسل أبدًا PDF ممسوحًا أو مصورًا.", "before": "Two-column Canva design with skill bars and icons", "after": "Single-column .docx, standard headings, contact details in the body"}, {"n": 6, "t": "Lying or exaggerating", "tAr": "الكذب أو المبالغة", "fig": "70% of workers admit lying on CVs; 41% of caught liars had their offer rescinded (ResumeLab 2023; Resume Builder).", "figAr": "70% من العاملين يعترفون بالكذب في السير؛ و41% ممن كُشف كذبهم سُحب عرضهم (ResumeLab 2023؛ Resume Builder).", "fix": "Claim only what you can prove in an interview or a test. For a skill you are learning, say \"currently learning\". Honest wording for training: \"completed practical training\" — never \"certified\" unless it is a real certificate.", "fixAr": "ادّعِ فقط ما تستطيع إثباته في مقابلة أو اختبار. ولمهارة تتعلمها قل «أتعلمها حاليًا». والصياغة الصادقة للتدريب: «أكملت تدريبًا عمليًا» — ولا تقل «معتمد» أبدًا إلا بشهادة حقيقية.", "before": "Certified Network Engineer — Linux expert", "after": "Completed practical training in networking; CCNA in progress; Linux CLI: currently learning"}, {"n": 7, "t": "Unprofessional email", "tAr": "بريد إلكتروني غير احترافي", "fig": "76% of recruiters instantly ignore applications with unprofessional email addresses (Interview Guys compilation).", "figAr": "76% من مسؤولي التوظيف يتجاهلون فورًا الطلبات ببريد إلكتروني غير احترافي (تجميع Interview Guys).", "fix": "A plain professional email (firstname.lastname@…). Phone with country code (+20 for Egypt). LinkedIn URL.", "fixAr": "بريد احترافي بسيط (firstname.lastname@…). وهاتف برمز الدولة (+20 لمصر). ورابط LinkedIn.", "before": "coolking12345@example.com", "after": "amr@example.com"}, {"n": 8, "t": "Wrong length / wrong format", "tAr": "طول أو صيغة خاطئة", "fig": "57% of employers would likely reject a CV longer than two pages (OfficeNeedle). Gulf: file under 1 MB, Word or PDF only.", "figAr": "57% من أصحاب العمل قد يرفضون سيرة أطول من صفحتين (OfficeNeedle). وفي الخليج: الملف أقل من 1 ميجابايت، Word أو PDF فقط.", "fix": "Fresh graduates: 1 page. Experienced (10+ years): 2 pages. Cut old/irrelevant jobs and hobbies that do not help.", "fixAr": "حديثو التخرج: صفحة واحدة. وأصحاب الخبرة (10+ سنوات): صفحتان. واحذف الوظائف القديمة غير ذات الصلة والهوايات التي لا تفيد.", "before": "5-page CV for a fresh graduate", "after": "1-page CV: newest experience first, projects with links"}, {"n": 9, "t": "Unexplained gaps / vague dates", "tAr": "فجوات بلا تفسير أو تواريخ غامضة", "fig": "Only 18% of employers want gaps explained — but deleting dates is worse; vague dates cost 3–5 seconds of a 7-second scan (OfficeNeedle; ResuAI).", "figAr": "18% فقط من أصحاب العمل يريدون تفسير الفجوات — لكن حذف التواريخ أسوأ؛ والتواريخ الغامضة تكلف 3–5 ثوانٍ من فحص 7 ثوانٍ (OfficeNeedle؛ ResuAI).", "fix": "Keep real dates in one format throughout (e.g. March 2022 – June 2024), reverse-chronological, most recent first. Explain gaps briefly and honestly. Never delete dates.", "fixAr": "احتفظ بتواريخ حقيقية بصيغة واحدة طوال السيرة (مثال: مارس 2022 – يونيو 2024)، وبترتيب زمني عكسي، الأحدث أولًا. وفسّر الفجوات باختصار وصدق. ولا تحذف التواريخ أبدًا.", "before": "2022–2023 (job, no months, no explanation)", "after": "March 2022 – June 2024 — IT Support, Example Company (gap: military service, completed)"}, {"n": 10, "t": "Wrong company name / bad file name / missing LinkedIn", "tAr": "اسم شركة خاطئ / اسم ملف سيئ / بلا LinkedIn", "fig": "Clear file names received 40% more views and were 2.3× more likely to progress (TalentWall 2023 — secondary report, no published methodology; treat as weak evidence).", "figAr": "أسماء الملفات الواضحة حصلت على مشاهدات أكثر بـ 40% وكانت أكثر احتمالًا للتقدم بـ 2.3 ضعف (TalentWall 2023 — تقرير ثانوي بلا منهجية منشورة؛ دليل ضعيف).", "fix": "Search the document for every proper noun and the target company before each send. Name the file FirstName-LastName-Role.pdf. Keep LinkedIn updated and consistent with the CV.", "fixAr": "ابحث في المستند عن كل اسم علم وعن الشركة المستهدفة قبل كل إرسال. وسمِّ الملف FirstName-LastName-Role.pdf. وحافظ على تحديث LinkedIn واتساقه مع السيرة.", "before": "resume_final_v3 (2).pdf — addressed to the wrong company", "after": "Sam-Example-IT-Support-Specialist.pdf"}, {"n": 11, "t": "Clichés and generic objectives", "tAr": "كليشيهات وأهداف عامة", "fig": "Over 50% of recruiters will reject a CV full of clichés; 94% consider objective statements outdated (Zippia; TopResume 2023).", "figAr": "أكثر من 50% من مسؤولي التوظيف يرفضون سيرة مليئة بالكليشيهات؛ و94% يرون عبارات الهدف قديمة (Zippia؛ TopResume 2023).", "fix": "Replace the objective with a 3–4 line professional summary (what you are, your strongest skills, one proof). List only skills you can demonstrate.", "fixAr": "استبدل الهدف بنبذة مهنية من 3–4 سطور (من أنت، وأقوى مهاراتك، ودليل واحد). واذكر فقط المهارات التي تستطيع إثباتها.", "before": "Hard-working team player seeking a challenging position in a reputable company.", "after": "IT Support Specialist with hands-on experience in Windows, Active Directory and network troubleshooting, supporting [number] users a day."}, {"n": 12, "t": "Photo on the CV", "tAr": "صورة في السيرة", "fig": "US context: 88% of CVs rejected for including a photo (SHRM 2023, via DEV.to). Regional exception: photos are common in Egypt/Gulf CVs — but Egypt tech guidance says never include one.", "figAr": "في السياق الأمريكي: 88% من السير تُرفض لإرفاق صورة (SHRM 2023، عبر DEV.to). واستثناء إقليمي: الصور شائعة في سير مصر والخليج — لكن إرشاد التقنية في مصر يقول لا صورة أبدًا.", "fix": "Photo OFF by default for online/ATS submissions; photo ON only as an explicit user choice for employers who ask for it.", "fixAr": "الصورة مغلقة افتراضيًا للتقديم أونلاين/عبر أنظمة التتبع؛ وتُفعّل فقط باختيار صريح منك لأصحاب العمل الذين يطلبونها.", "before": "Selfie photo at the top of an online-application CV", "after": "No photo — photo added only when the employer asks for one"}, {"n": 13, "t": "Machine-generated CV without personalisation", "tAr": "سيرة مولّدة آليًا دون تخصيص", "fig": "62% of employers say machine-generated CVs without customisation are more likely to be rejected; 53% of hiring managers flag it as the biggest CV red flag in 2026 (Clever.cv, 2026).", "figAr": "62% من أصحاب العمل يقولون إن السير المولّدة آليًا دون تخصيص أكثر احتمالًا للرفض؛ و53% من مديري التوظيف يرونها أكبر علامة حمراء في 2026 (Clever.cv، 2026).", "fix": "Use templates for structure and wording help — then rewrite every bullet with your own real numbers, projects and wording.", "fixAr": "استخدم القوالب للمساعدة في البنية والصياغة — ثم أعد كتابة كل نقطة بأرقامك ومشاريعك وصياغتك الحقيقية.", "before": "Generic machine-written bullets, identical to thousands of others", "after": "Same structure, rewritten with my own projects, tools and results"}, {"n": 14, "t": "Applying without reading the job description", "tAr": "التقديم دون قراءة وصف الوظيفة", "fig": "70% of hirers say fewer than half their applicants even meet the role's criteria (LinkedIn data, via FoundRole).", "figAr": "70% من أصحاب العمل يقولون إن أقل من نصف المتقدمين يستوفون معايير الدور أصلًا (بيانات LinkedIn، عبر FoundRole).", "fix": "Read the JD fully; check every \"required\" item before applying; do not apply if you miss a hard requirement (e.g. a licence or a location you cannot move to).", "fixAr": "اقرأ وصف الوظيفة كاملًا؛ وتحقق من كل بند «مطلوب» قبل التقديم؛ ولا تقدم إن كنت تفتقد شرطًا صلبًا (مثل رخصة أو موقع لا تستطيع الانتقال إليه).", "before": "Applied to 50 jobs in one hour without reading any ad", "after": "Read the ad, checked every required item, tailored the CV, then applied"}, {"n": 15, "t": "Wrong job title / wrong headline", "tAr": "مسمى وظيفي خاطئ", "fig": "A resume title matching the job title makes a candidate 10.6× more likely to be interviewed (Jobscan, February 2025).", "figAr": "مطابقة عنوان السيرة لمسمى الوظيفة تجعل المرشح أكثر احتمالًا للمقابلة بـ 10.6 أضعاف (Jobscan، فبراير 2025).", "fix": "Headline = the exact job title you are applying for + 2–3 key skills (e.g. \"IT Support Specialist | Windows & Networking | CCNA\").", "fixAr": "العنوان = مسمى الوظيفة بالضبط + 2–3 مهارات أساسية (مثال: «IT Support Specialist | Windows & Networking | CCNA»).", "before": "Sales Professional (for a Business Development Manager role)", "after": "IT Support Specialist | Windows & Networking | CCNA"}, {"n": 16, "t": "Incomplete profiles / no follow-up / sloppy submission", "tAr": "ملفات ناقصة / بلا متابعة / إرسال مهمل", "fig": "67% of employers research candidates on social media before deciding; 54% have rejected applicants based solely on what they found (CareerBuilder, via CareerEnlightenment 2026).", "figAr": "67% من أصحاب العمل يبحثون عن المرشحين في وسائل التواصل قبل القرار؛ و54% رفضوا متقدمين بناءً على ما وجدوه فقط (CareerBuilder، عبر CareerEnlightenment 2026).", "fix": "Keep LinkedIn complete and consistent with the CV; follow up once after applying; re-check company name, file name and attachments before every send.", "fixAr": "حافظ على اكتمال LinkedIn واتساقه مع السيرة؛ وتابع مرة واحدة بعد التقديم؛ وأعد فحص اسم الشركة واسم الملف والمرفقات قبل كل إرسال.", "before": "Outdated LinkedIn, no follow-up, wrong file attached", "after": "LinkedIn matches the CV; one polite follow-up; file name checked before sending"}];
 let KEYWORDS=[]; /* app CVB_KEYWORDS (47) — loaded from data/cv-titles-keywords-v1.json */
 const LI_ITEMS=[
  {id:"li-title",en:"Same job title on LinkedIn and the CV",ar:"نفس المسمى الوظيفي في LinkedIn والسيرة"},
@@ -964,7 +907,7 @@ let state={tpl:"ats",docLang:"en",fresh:false,photo:false,
   proj:[{title:"",desc:""}]};
 function load(){try{const s=localStorage.getItem(SITE_KEY)||localStorage.getItem(LS_KEY);if(s){const p=JSON.parse(s);state=Object.assign(state,p);}}catch(e){}
   try{const f=localStorage.getItem(FRESH_KEY);if(f==="1"||f==="0")state.fresh=f==="1";}catch(e){}
-  try{const d=localStorage.getItem(DOCLANG_KEY);if(d==="en"||d==="ar")state.docLang=d;else state.docLang=(uiLang==="ar"?"ar":"en");}catch(e){}}
+  try{const d=localStorage.getItem(DOCLANG_KEY);if(d==="en"||d==="ar")state.docLang=d;}catch(e){}}
 function save(){try{localStorage.setItem(SITE_KEY,JSON.stringify(state));}catch(e){}}
 load();
 
@@ -988,9 +931,6 @@ function applyLang(lang){
   updateLangMenu();
   try{localStorage.setItem("amr-lang-v1",uiLang);}catch(e){}
   applyTheme(root.getAttribute("data-theme")==="dark",false);
-  try{ if(!localStorage.getItem(DOCLANG_KEY)){ var want=uiLang==="ar"?"ar":"en";
-    if(state.docLang!==want){ state.docLang=want; var _dl=$("docLang"); if(_dl)_dl.value=want;
-      if(state._ex){ fillExample(want); } else { save(); } } } }catch(e){}
   renderTemplates(); renderMistakes(); renderLinkedIn(); renderRows();
   if(SALARY_JSON)renderSalary(SALARY_JSON);
   render();
@@ -1049,15 +989,14 @@ FIELDS.forEach(([id,key])=>{const el=$(id);if(!el)return;el.value=state[key]||""
   el.addEventListener("input",()=>{state[key]=el.value;save();render();});});
 $("freshMode").checked=!!state.fresh; $("freshMode").addEventListener("change",e=>{state.fresh=e.target.checked;try{localStorage.setItem(FRESH_KEY,state.fresh?"1":"0");}catch(err){}save();render();});
 $("photoToggle").checked=!!state.photo; $("photoToggle").addEventListener("change",e=>{state.photo=e.target.checked;save();render();});
-$("docLang").value=state.docLang; $("docLang").addEventListener("change",e=>{state.docLang=e.target.value;try{localStorage.setItem(DOCLANG_KEY,state.docLang);}catch(err){}
-  if(state._ex&&isExampleUntouched()){fillExample(state.docLang);}else{save();render();}});
+$("docLang").value=state.docLang; $("docLang").addEventListener("change",e=>{state.docLang=e.target.value;try{localStorage.setItem(DOCLANG_KEY,state.docLang);}catch(err){}save();render();});
 
 /* titles + skills */
 $("titleList").innerHTML=TITLES.map(t=>`<option value="${esc(t)}">`).join("");
 const skillSet=new Set(state.skills);
 function renderSkills(){
   $("skillChips").innerHTML=SKILLS.filter((v,i,a)=>a.indexOf(v)===i).map(s=>
-    `<button type="button" class="chip${skillSet.has(s)?" on":""}" data-skill="${esc(s)}"><bdi>${esc(T(s,SKILL_AR[s]))}</bdi></button>`).join("");
+    `<button type="button" class="chip${skillSet.has(s)?" on":""}" data-skill="${esc(s)}">${esc(s)}</button>`).join("");
   document.querySelectorAll("[data-skill]").forEach(b=>b.addEventListener("click",()=>{
     const s=b.dataset.skill; skillSet.has(s)?skillSet.delete(s):skillSet.add(s);
     state.skills=[...skillSet]; save(); renderSkills(); render();}));
@@ -1121,43 +1060,21 @@ $("addProj").addEventListener("click",()=>{state.proj.push({title:"",desc:""});s
 renderRows();
 
 /* example fill (clearly marked — user must replace with real data) */
-const EXAMPLE={
- en:{name:"Ahmed Mohamed (example)",city:"Cairo, Egypt",phone:"+20 100 000 0000",email:"ahmed.mohamed@example.com",
-   linkedin:"linkedin.com/in/ahmed-mohamed",nationality:"Egyptian",military:"Exempt",avail:"Available immediately",
-   title:"IT Support Specialist",
-   summary:"IT Support Specialist with hands-on experience in Windows, Active Directory and network troubleshooting, supporting [number] users a day.",
-   degree:"Bachelor of Business Information Systems",school:"Example University",eduDates:"September 2021 – June 2025",grade:"Good",
-   langs:"Arabic (Native), English (Intermediate)",
-   skills:["Windows 11","Active Directory","TCP/IP","DNS","DHCP","CCNA"],
-   exp:[{title:"IT Support Technician",company:"Example Company",dates:"January 2024 – Present",bullets:"Resolved Windows, printer and network tickets and documented each fix so the same fault does not come back.\nSupported users in person and remotely and explained each step in plain words."},
-        {title:"Freelance Computer Technician",company:"Self-employed",dates:"January 2017 – June 2021",bullets:"Repaired and maintained computers and laptops for local customers, installing Windows, drivers and networks from scratch."}],
-   proj:[{title:"Graduation project — network lab",desc:"Designed the network with Cisco Packet Tracer, VLANs and OSPF; built a working lab network for training purposes."}]},
- ar:{name:"أحمد محمد (مثال)",city:"القاهرة، مصر",phone:"+20 100 000 0000",email:"ahmed.mohamed@example.com",
-   linkedin:"linkedin.com/in/ahmed-mohamed",nationality:"مصري",military:"معفى",avail:"متاح فورًا",
-   title:"أخصائي دعم فني",
-   summary:"أخصائي دعم فني بخبرة عملية في Windows وActive Directory واستكشاف أعطال الشبكات، أدعم [رقم] مستخدمًا يوميًا.",
-   degree:"بكالوريوس نظم معلومات الأعمال",school:"جامعة مثال",eduDates:"سبتمبر 2021 – يونيو 2025",grade:"جيد",
-   langs:"العربية (اللغة الأم)، الإنجليزية (متوسط)",
-   skills:["Windows 11","Active Directory","TCP/IP","DNS","DHCP","CCNA"],
-   exp:[{title:"فني دعم تقني",company:"شركة مثال",dates:"يناير 2024 – حتى الآن",bullets:"حللت تذاكر Windows والطابعات والشبكة ووثّقت كل إصلاح حتى لا يعود العطل نفسه.\nدعمت المستخدمين حضوريًا وعن بُعد وشرحت كل خطوة بكلمات بسيطة."},
-        {title:"فني كمبيوتر مستقل",company:"عمل حر",dates:"يناير 2017 – يونيو 2021",bullets:"أصلحت وصنت أجهزة كمبيوتر ولابتوبات لعملاء محليين، وثبّتت Windows والتعريفات والشبكات من الصفر."}],
-   proj:[{title:"مشروع التخرج — مختبر شبكات",desc:"صممت الشبكة على Cisco Packet Tracer مع VLANs وOSPF؛ وبنيت شبكة مختبر عاملة للتدريب."}]}
-};
-const EX_KEYS=Object.keys(EXAMPLE.en);
-function exampleSnap(){const o={};EX_KEYS.forEach(k=>o[k]=state[k]);return JSON.stringify(o);}
-let exSnap="";
-function isExampleUntouched(){return !!state._ex && exampleSnap()===exSnap;}
-function fillExample(lang){
-  const ex=EXAMPLE[lang]||EXAMPLE.en;
-  Object.assign(state,JSON.parse(JSON.stringify(ex)));
-  state.docLang=lang; state._ex=lang; exSnap=exampleSnap();
-  const dl=$("docLang"); if(dl)dl.value=lang;
+$("fillExample1").addEventListener("click",()=>{
+  Object.assign(state,{name:"Ahmed Mohamed",city:"Cairo, Egypt",phone:"+20 100 000 0000",email:"amr@example.com",
+    linkedin:"linkedin.com/in/ahmed-mohamed",nationality:"Egyptian",military:"Exempt",avail:"Available immediately",
+    title:"IT Support Specialist",summary:"IT Support Specialist with hands-on experience in Windows, Active Directory and network troubleshooting, supporting [number] users a day.",
+    degree:"Bachelor of Business Information Systems",school:"Example University",
+    eduDates:"September 2021 – June 2025",grade:"Good",langs:"Arabic (Native), English (Intermediate)",
+    skills:["Windows 11","Active Directory","TCP/IP","DNS","DHCP","CCNA"],
+    exp:[{title:"IT Support Technician",company:"Example Company",dates:"January 2024 – Present",bullets:"Resolved Windows, printer and network tickets and documented each fix so the same fault does not come back.\nSupported users in person and remotely and explained each step in plain words."},
+         {title:"Freelance Computer Technician",company:"Self-employed",dates:"January 2017 – June 2021",bullets:"Repaired and maintained computers and laptops for local customers, installing Windows, drivers and networks from scratch."}],
+    proj:[{title:"Graduation project — network lab",desc:"Designed the network with Cisco Packet Tracer, VLANs and OSPF; built a working lab network for training purposes."}]});
   FIELDS.forEach(([id,key])=>{const el=$(id);if(el)el.value=state[key]||"";});
   skillSet.clear(); state.skills.forEach(x=>skillSet.add(x));
   save(); renderSkills(); renderRows(); render();
   const m=$("exampleMsg"); if(m){m.textContent=T("Example filled — this is example data only. Replace every word with your own real information before exporting.","تم ملء المثال — هذه بيانات مثال فقط. بدّل كل كلمة ببياناتك الحقيقية قبل التصدير."); m.hidden=false;}
-}
-$("fillExample1").addEventListener("click",()=>{fillExample(state.docLang);});
+});
 $("clearAll").addEventListener("click",()=>{if(!confirm(T("Clear all data?","مسح كل البيانات؟")))return;
   try{localStorage.removeItem(SITE_KEY);localStorage.removeItem(LS_KEY);}catch(e){}
   location.reload();});
@@ -1218,9 +1135,9 @@ function examplePreviewHTML(){
   const badge=T("Example preview — replace this data with your own real information","مثال توضيحي — استبدل هذه البيانات ببياناتك الحقيقية");
   if(state.docLang==="ar"){
     return `<div class="cv-example-badge">${esc(badge)}</div>
-    <h1>أحمد محمد (مثال)</h1>
+    <h1>اسم مثال — Example Name</h1>
     <div class="cv-title">أخصائي دعم فني</div>
-    <div class="cv-contact"><span dir="ltr">ahmed.mohamed@example.com</span><span dir="ltr">+20 100 000 0000</span><span dir="rtl">القاهرة، مصر</span></div>
+    <div class="cv-contact">amr@example.com | +20 100 000 0000 | القاهرة، مصر</div>
     <h2>نبذة مهنية</h2><p>أخصائي دعم فني بخبرة عملية في Windows واستكشاف أعطال الشبكات، أدعم المستخدمين وأحل المشكلات التقنية اليومية.</p>
     <h2>الخبرة العملية</h2><div class="cv-job"><b>فني دعم تقني</b> — شركة مثال <span>(يناير 2024 – حتى الآن)</span><ul><li>حللت مشكلات المستخدمين اليومية ووثّقت الحلول للفريق.</li></ul></div>
     <h2>التعليم</h2><p><b>بكالوريوس نظم معلومات الأعمال</b> — جامعة مثال (2021 – 2025)</p>
@@ -1228,9 +1145,9 @@ function examplePreviewHTML(){
     <h2>اللغات</h2><p>العربية (اللغة الأم)، الإنجليزية (متوسط)</p>`;
   }
   return `<div class="cv-example-badge">${esc(badge)}</div>
-    <h1>Ahmed Mohamed (example)</h1>
+    <h1>Example Name — اسم مثال</h1>
     <div class="cv-title">IT Support Specialist</div>
-    <div class="cv-contact"><span dir="ltr">ahmed.mohamed@example.com</span><span dir="ltr">+20 100 000 0000</span><span dir="ltr">Cairo, Egypt</span></div>
+    <div class="cv-contact">amr@example.com | +20 100 000 0000 | Cairo, Egypt</div>
     <h2>Professional Summary</h2><p>IT Support Specialist with practical experience in Windows and network troubleshooting, supporting users and resolving daily technical issues.</p>
     <h2>Work Experience</h2><div class="cv-job"><b>IT Support Technician</b> — Example Company <span>(January 2024 – Present)</span><ul><li>Resolved daily user issues and documented solutions for the team.</li></ul></div>
     <h2>Education</h2><p><b>Bachelor of Business Information Systems</b> — Example University (2021 – 2025)</p>
@@ -1238,35 +1155,27 @@ function examplePreviewHTML(){
     <h2>Languages</h2><p>Arabic (Native), English (Intermediate)</p>`;
 }
 function cvText(){
-  const L=H[state.docLang]; const allSkills=[...state.skills,...(state.skillsCustom?state.skillsCustom.split(",").map(s=>s.trim()).filter(Boolean):[])].map(skillLabel);
+  const L=H[state.docLang]; const allSkills=[...state.skills,...(state.skillsCustom?state.skillsCustom.split(",").map(s=>s.trim()).filter(Boolean):[])];
   const expHtml=state.exp.filter(e=>e.title||e.company).map(e=>{
-    const bullets=e.bullets?e.bullets.split("\n").filter(Boolean).map(b=>`<li>${escB(b)}</li>`).join(""):"";
-    return `<div class="cv-job"><b>${escB(e.title)}</b>${e.company?` — ${escB(e.company)}`:""}${e.dates?` <span>(${escB(localizeDates(e.dates,state.docLang))})</span>`:""}${bullets?`<ul>${bullets}</ul>`:""}</div>`;}).join("");
-  const projHtml=state.proj.filter(p=>p.title).map(p=>`<div class="cv-job"><b>${escB(p.title)}</b>${p.desc?` — ${escB(p.desc)}`:""}</div>`).join("");
-  const eduHtml=(state.degree||state.school)?`<p><b>${escB(state.degree)}</b>${state.school?` — ${escB(state.school)}`:""}${state.eduDates?` (${escB(localizeDates(state.eduDates,state.docLang))})`:""}${state.grade?` — ${escB(state.grade)}`:""}</p>`:"";
-  const cdir=s=>/[\u0600-\u06FF]/.test(s)?"rtl":"ltr";
-  const citem=s=>'<span dir="'+cdir(s)+'">'+esc(s)+'</span>';
-  const citems=[state.phone,state.email,state.city,state.linkedin].filter(Boolean);
-  /* English documents keep the original "a | b | c" markup so the .doc export and print stay as before;
-     Arabic documents use isolated spans (flex gap on screen, plain spaces in Word). */
-  const contactHTML=state.docLang==="ar"?citems.map(citem).join(" "):citems.map(esc).join(" | ");
+    const bullets=e.bullets?e.bullets.split("\n").filter(Boolean).map(b=>`<li>${esc(b)}</li>`).join(""):"";
+    return `<div class="cv-job"><b>${esc(e.title)}</b>${e.company?` — ${esc(e.company)}`:""}${e.dates?` <span>(${esc(localizeDates(e.dates,state.docLang))})</span>`:""}${bullets?`<ul>${bullets}</ul>`:""}</div>`;}).join("");
+  const projHtml=state.proj.filter(p=>p.title).map(p=>`<div class="cv-job"><b>${esc(p.title)}</b>${p.desc?` — ${esc(p.desc)}`:""}</div>`).join("");
+  const eduHtml=(state.degree||state.school)?`<p><b>${esc(state.degree)}</b>${state.school?` — ${esc(state.school)}`:""}${state.eduDates?` (${esc(localizeDates(state.eduDates,state.docLang))})`:""}${state.grade?` — ${esc(state.grade)}`:""}</p>`:"";
   const contact=[state.phone,state.email,state.city,state.linkedin].filter(Boolean).join(" | ");
-  const gulfVals=(state.tpl==="gulf")?[state.nationality,state.military?(T("Military: ","التجنيد: ")+state.military):"",state.avail?(T("Availability: ","التوفر: ")+state.avail):""].filter(Boolean):[];
-  const gulfExtraHTML=state.docLang==="ar"?gulfVals.map(citem).join(" "):gulfVals.map(esc).join(" | ");
   const gulfExtra=(state.tpl==="gulf")?[state.nationality,state.military?("Military: "+state.military):"",state.avail?("Availability: "+state.avail):""].filter(Boolean).join(" | "):"";
   const sectionsFresh=state.fresh;
   const eduSec=eduHtml?`<h2>${L.edu}</h2>${eduHtml}`:"";
   const expSec=expHtml?`<h2>${L.exp}</h2>${expHtml}`:"";
   const projSec=projHtml?`<h2>${L.proj}</h2>${projHtml}`:"";
   const mid=sectionsFresh?eduSec+projSec+expSec:expSec+projSec+eduSec;
-  return {html:`<h1>${escB(state.name||(T("Your Name","اسمك هنا")))}</h1>
-    <div class="cv-title">${escB(state.title||"")}</div>
-    <div class="cv-contact">${contactHTML}${gulfExtraHTML?`<br>${gulfExtraHTML}`:""}</div>
-    ${state.summary?`<h2>${L.summary}</h2><p>${escB(state.summary)}</p>`:""}
+  return {html:`<h1>${esc(state.name||(T("Your Name","اسمك هنا")))}</h1>
+    <div class="cv-title">${esc(state.title||"")}</div>
+    <div class="cv-contact">${esc(contact)}${gulfExtra?`<br>${esc(gulfExtra)}`:""}</div>
+    ${state.summary?`<h2>${L.summary}</h2><p>${esc(state.summary)}</p>`:""}
     ${mid}
-    ${allSkills.length?`<h2>${L.skills}</h2><p>${allSkills.map(s=>'<bdi>'+esc(s)+'</bdi>').join(" • ")}</p>`:""}
-    ${state.langs?`<h2>${L.langs}</h2><p>${escB(state.langs)}</p>`:""}
-    ${state.certs?`<h2>${L.certs}</h2><p>${escB(state.certs)}</p>`:""}`,
+    ${allSkills.length?`<h2>${L.skills}</h2><p>${esc(allSkills.join(" • "))}</p>`:""}
+    ${state.langs?`<h2>${L.langs}</h2><p>${esc(state.langs)}</p>`:""}
+    ${state.certs?`<h2>${L.certs}</h2><p>${esc(state.certs)}</p>`:""}`,
    text:[state.name,state.title,contact,state.summary,
      state.exp.map(e=>[e.title,e.company,localizeDates(e.dates,state.docLang),e.bullets].join(" ")).join(" "),
      state.proj.map(p=>[p.title,p.desc].join(" ")).join(" "),
@@ -1300,26 +1209,6 @@ function review(){
   const fixes=checks.filter(c=>!c[0]).slice(0,3).map(c=>T(c[3],c[4]));
   return {score,checks,fixes,typoHits};
 }
-/* Bidi sweep: in Arabic, isolate every Latin run inside a text node with
-   U+2066/U+2069 so a technical term, a name or a bracketed source keeps its
-   order inside an Arabic line. Runs inside [dir="ltr"] (verb lists, the
-   labelled English originals) are left alone. */
-function bidiSweep(){
-  if(uiLang!=="ar")return;
-  const FSI="\u2066", PDI="\u2069";
-  const RE=/\([A-Za-z][A-Za-z0-9 ,.&\/'\u2019:\u2013\u2014-]*\)|[A-Za-z][A-Za-z0-9]*(?:[ .,\/&+#'\u2019:\u2013-][A-Za-z0-9]+)*/g;
-  const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
-  const nodes=[]; let n;
-  while((n=w.nextNode())){ if(n.nodeValue&&n.nodeValue.length>1)nodes.push(n); }
-  nodes.forEach(t=>{
-    const p=t.parentElement; if(!p)return;
-    if(p.closest('script,style,code,pre,textarea,input,option,[dir="ltr"],[data-no-bidi]'))return;
-    const v=t.nodeValue;
-    if(v.indexOf(FSI)>=0||!/[A-Za-z]/.test(v))return;
-    const out=v.replace(RE,m=>FSI+m+PDI);
-    if(out!==v)t.nodeValue=out;
-  });
-}
 function render(){
   const pv=$("cvPreview"); pv.className="tpl-"+state.tpl; pv.dir=state.docLang==="ar"?"rtl":"ltr";
   pv.innerHTML=isEmptyCV()?examplePreviewHTML():cvText().html;
@@ -1333,7 +1222,6 @@ function render(){
   $("pageMeter").textContent=w===0?T("No words yet — start filling in your details in step 1","لا كلمات بعد — ابدأ بملء بياناتك في الخطوة ١"):w<=600?T("1 page ✓","صفحة واحدة ✓")+" ("+w+" "+T("words","كلمة")+")":T("May exceed 1 page","قد تتجاوز صفحة واحدة")+" ("+w+" "+T("words","كلمة")+")"+T(" — shorten the longest bullets"," — قصّر أطول النقاط");
   if(r.typoHits.length)$("scoreFix").textContent+=" | "+(T("Possible typos: ","أخطاء إملائية محتملة: "))+r.typoHits.join(", ");
   updateDurations();
-  bidiSweep();
 }
 
 /* ---------- templates ---------- */
@@ -1351,12 +1239,10 @@ renderTemplates();
 function renderMistakes(){
   $("mistakeList").innerHTML=MISTAKES.map((m,i)=>{const t=T(m.t,m.tAr||m.ar||m.t);
    const fig=T(m.fig,m.figAr||m.fig); const fix=T(m.fix,m.fixAr||m.fix);
-   const bAr=T(m.before,m.beforeAr||m.before), aAr=T(m.after,m.afterAr||m.after);
-   const enLine=s=>uiLang==="ar"?`<div class="ba-en"><span class="ba-en-label">بالإنجليزية:</span> <bdi dir="ltr">${esc(s)}</bdi></div>`:"";
    return `<details class="mistake"><summary>${m.n||i+1}. ${esc(t)}</summary>
    <p class="fig">${esc(fig)}</p><p class="fix"><b>${T("Fix:","الإصلاح:")}</b> ${esc(fix)}</p>
-   <div class="before-after"><div class="ba-bad"><b>✕ ${T("Before","قبل")}</b><br>${esc(bAr)}${enLine(m.before)}</div>
-   <div class="ba-good"><b>✓ ${T("After","بعد")}</b><br>${esc(aAr)}${enLine(m.after)}</div></div></details>`;}).join("");
+   <div class="before-after"><div class="ba-bad"><b>✕ ${T("Before","قبل")}</b><br>${esc(m.before)}</div>
+   <div class="ba-good"><b>✓ ${T("After","بعد")}</b><br>${esc(m.after)}</div></div></details>`;}).join("");
 }
 renderMistakes();
 
@@ -1520,7 +1406,7 @@ async function loadSharedData(){
     const lib=tk.skillsLibrary;
     SKILLS=[...lib.it,...lib.networking,...lib.general].filter((v,i,a)=>a.indexOf(v)===i);
     $("titleList").innerHTML=TITLES.map(t=>`<option value="${esc(t)}">`).join("");
-    renderTemplates(); renderMistakes(); renderSkills(); renderSalary(sal); render(); bidiSweep();
+    renderTemplates(); renderMistakes(); renderSkills(); renderSalary(sal); render();
   }catch(e){/* offline/file:// — built-in fallback data stays in place */}
 }
 loadSharedData();
@@ -1529,7 +1415,7 @@ applyLang(); renderLinkedIn(); render();
 </script>
 <script>
 /* Firebase config — Amr Mahdey Apps (stats only; loaded on demand by the Amr Stats snippet). */
-var FB_CONFIG = {apiKey: 'AIzaSyBIukDVB57pQX7yxvyACfUlsNZ-09GvWjo', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: ''};
+var FB_CONFIG = {apiKey: 'AIzaSyBIukDVB57pQX7yxvyACfUlsNZ-09GvWjo', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: 'G-TYVZG08KG7'};
 </script>
 <script>
 /* ============ Amr Mahdey Stats — anonymous visit counter + dashboard ============
@@ -1676,7 +1562,7 @@ var FB_CONFIG = {apiKey: 'AIzaSyBIukDVB57pQX7yxvyACfUlsNZ-09GvWjo', authDomain: 
     try {
       if (typeof FB_CONFIG !== 'undefined' && FB_CONFIG && FB_CONFIG.projectId) return FB_CONFIG;
     } catch (e) {}
-    return { apiKey: 'AIzaSyBIukDVB57pQX7yxvyACfUlsNZ-09GvWjo', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: '' };
+    return { apiKey: 'AIzaSyBIukDVB57pQX7yxvyACfUlsNZ-09GvWjo', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: 'G-TYVZG08KG7' };
   }
   function measurementId() { try { var c = fbConfig(); return c.measurementId || ''; } catch (e) { return ''; } }
 
@@ -2327,18 +2213,6 @@ fix();new MutationObserver(function(){clearTimeout(t);t=setTimeout(fix,200)}).ob
 
   enhanceAll(document);
 })();
-</script>
-<div id="truth-note" style="max-width:1100px;margin:24px auto 8px;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-radius:12px;font-size:14px;line-height:1.7"><div data-tn="ar" dir="rtl" lang="ar" hidden><p style="margin:0 0 6px">الخصوصية بالدقة: عدّاد زيارات مجهول واحد يُسجَّل مرة واحدة في اليوم لكل جهاز في Firebase — مجموع زيارات ونطاق زمني من منطقة جهازك — بلا اسم ولا بريد ولا رقم جهاز. لا كوكيز ولا نماذج ولا حسابات. وكل أداة هنا تحسب في متصفحك.</p><p style="margin:0 0 6px">بلا إنترنت: لا يعمل. يحتاج اتصالًا عند كل فتح.</p><p style="margin:0">آخر تحديث: 4 ديسمبر 2026</p></div><div data-tn="en" dir="ltr" lang="en" hidden><p style="margin:0 0 6px">Privacy, precisely: one anonymous visit counter is recorded once per day per device in Firebase — a visit total plus a time-zone bucket from your device — with no name, no email and no device ID. No cookies, no forms, no accounts. Every tool here calculates in your browser.</p><p style="margin:0 0 6px">Offline: does not work. It needs a connection each time it opens.</p><p style="margin:0">Last updated: 4 December 2026</p></div><div data-tn="fr" dir="ltr" lang="fr" hidden><p style="margin:0 0 6px">Confidentialité, précisément : un seul compteur de visites anonyme est enregistré une fois par jour et par appareil dans Firebase — un total de visites et un fuseau horaire issu de votre appareil — sans nom, sans e-mail et sans identifiant d'appareil. Aucun cookie, aucun formulaire, aucun compte. Chaque outil ici calcule dans votre navigateur.</p><p style="margin:0 0 6px">Hors ligne : ne fonctionne pas. Une connexion est requise à chaque ouverture.</p><p style="margin:0">Dernière mise à jour : 4 décembre 2026</p></div><div data-tn="it" dir="ltr" lang="it" hidden><p style="margin:0 0 6px">Privacy, con precisione: un unico contatore anonimo delle visite viene registrato una volta al giorno per dispositivo in Firebase — un totale delle visite e un fuso orario dal tuo dispositivo — senza nome, senza e-mail e senza ID del dispositivo. Nessun cookie, nessun modulo, nessun account. Ogni strumento qui calcola nel tuo browser.</p><p style="margin:0 0 6px">Offline: non funziona. Richiede una connessione a ogni apertura.</p><p style="margin:0">Ultimo aggiornamento: 4 dicembre 2026</p></div><div data-tn="es" dir="ltr" lang="es" hidden><p style="margin:0 0 6px">Privacidad, con precisión: un único contador anónimo de visitas se registra una vez al día por dispositivo en Firebase — un total de visitas y una zona horaria de tu dispositivo — sin nombre, sin correo y sin ID del dispositivo. Sin cookies, sin formularios, sin cuentas. Cada herramienta aquí calcula en tu navegador.</p><p style="margin:0 0 6px">Sin conexión: no funciona. Necesita conexión cada vez que se abre.</p><p style="margin:0">Última actualización: 4 de diciembre de 2026</p></div><div data-tn="de" dir="ltr" lang="de" hidden><p style="margin:0 0 6px">Datenschutz, genau genommen: Ein anonymer Besuchszähler wird einmal pro Tag und Gerät in Firebase gespeichert — eine Besuchssumme plus eine Zeitzone von Ihrem Gerät — ohne Name, ohne E-Mail und ohne Geräte-ID. Keine Cookies, keine Formulare, keine Konten. Jedes Tool hier rechnet in Ihrem Browser.</p><p style="margin:0 0 6px">Offline: funktioniert nicht. Bei jedem Öffnen ist eine Verbindung nötig.</p><p style="margin:0">Zuletzt aktualisiert: 4. Dezember 2026</p></div><div data-tn="tr" dir="ltr" lang="tr" hidden><p style="margin:0 0 6px">Gizlilik, tam olarak: Firebase'de cihaz başına günde bir kez tek bir anonim ziyaret sayacı kaydedilir — bir ziyaret toplamı ve cihazınızdan bir saat dilimi — isim, e-posta ve cihaz kimliği olmadan. Çerez yok, form yok, hesap yok. Buradaki her araç tarayıcınızda hesaplar.</p><p style="margin:0 0 6px">Çevrimdışı: çalışmaz. Her açılışta bağlantı gerekir.</p><p style="margin:0">Son güncelleme: 4 Aralık 2026</p></div></div>
-<script>(function(){function tn(){var l=(document.documentElement.lang||'en').slice(0,2);var ok=false;document.querySelectorAll('[data-tn]').forEach(function(e){var m=e.getAttribute('data-tn')===l;e.hidden=!m;if(m)ok=true;});if(!ok)document.querySelectorAll('[data-tn]').forEach(function(e){e.hidden=e.getAttribute('data-tn')!=='en';});}tn();new MutationObserver(tn).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});})();</script>
-<style>/* Unified header: scroll-row edge fade + arrow (2026-12-04). */
-.amr-xwrap{position:relative;display:block;min-width:0}
-.amr-xfade{mask-image:linear-gradient(90deg,transparent,#000 22px,#000 calc(100% - 22px),transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 22px,#000 calc(100% - 22px),transparent)}
-.amr-xarrow{position:absolute;inset-inline-end:2px;top:50%;transform:translateY(-50%);width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:15px;line-height:1;pointer-events:none;background:color-mix(in srgb,currentColor 14%,transparent);z-index:3}
-</style>
-<script>/* Unified header: mark scrollable rows with fade + arrow (2026-12-04). */
-(function(){function arrow(w,s){var a=w.querySelector('.amr-xarrow');if(!a){a=document.createElement('span');a.className='amr-xarrow';a.setAttribute('aria-hidden','true');w.appendChild(a);}var rtl=document.documentElement.dir==='rtl',max=s.scrollWidth-s.clientWidth,atEnd=rtl?s.scrollLeft<=-max+2:s.scrollLeft>=max-2;a.textContent=rtl?'‹':'›';a.style.display=(max>4&&!atEnd)?'grid':'none';}
-function scan(){document.querySelectorAll('*').forEach(function(el){if(el.dataset.amrX||/^(TEXTAREA|PRE|INPUT|SELECT|HTML|BODY)$/.test(el.tagName))return;var cs=getComputedStyle(el);if((cs.overflowX==='auto'||cs.overflowX==='scroll')&&el.scrollWidth>el.clientWidth+4&&cs.position!=='fixed'){el.dataset.amrX='1';var w=document.createElement('span');w.className='amr-xwrap';var p=el.parentNode;if(p&&getComputedStyle(p).display.indexOf('flex')>-1)w.style.flex='1 1 auto';p.insertBefore(w,el);w.appendChild(el);el.classList.add('amr-xfade');arrow(w,el);el.addEventListener('scroll',function(){arrow(w,el)},{passive:true});}});}
-scan();addEventListener('resize',scan);setTimeout(scan,600);setTimeout(scan,1800);var t;new MutationObserver(function(){clearTimeout(t);t=setTimeout(scan,400)}).observe(document.body,{childList:true,subtree:true});})();
 </script>
 </body>
 </html>
