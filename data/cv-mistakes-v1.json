@@ -19,8 +19,8 @@
       "figAr": "77% من مديري التوظيف يقولون إن الأخطاء الإملائية أو النحوية سبب للرفض؛ و59% يرفضون بسبب الأخطاء وحدها (Zippia، عبر JobSprout 2026).",
       "fix": "Read the CV aloud once slowly; have someone else read it; check every proper noun (company names, job titles) separately.",
       "fixAr": "اقرأ السيرة بصوت عالٍ مرة ببطء؛ واطلب من شخص آخر قراءتها؛ وتحقق من كل اسم علم (أسماء الشركات والمسميات) على حدة.",
-      "before": "Received customer complaints and solved network issues.",
-      "after": "Received customer complaints and solved network issues."
+      "before": "Recieved costumer complants and solved netwrok isues.",
+      "after": "Received customer complaints and resolved network issues, documenting each fix so repeat faults are solved faster."
     },
     {
       "n": 2,
@@ -119,7 +119,7 @@
       "fix": "Search the document for every proper noun and the target company before each send. Name the file FirstName-LastName-Role.pdf. Keep LinkedIn updated and consistent with the CV.",
       "fixAr": "ابحث في المستند عن كل اسم علم وعن الشركة المستهدفة قبل كل إرسال. وسمِّ الملف FirstName-LastName-Role.pdf. وحافظ على تحديث LinkedIn واتساقه مع السيرة.",
       "before": "resume_final_v3 (2).pdf — addressed to the wrong company",
-      "after": "Sam-Example-IT-Support-Specialist.pdf"
+      "after": "Amr-Mahdey-IT-Support-Specialist.pdf"
     },
     {
       "n": 11,
@@ -227,7 +227,7 @@
       },
       {
         "n": 1,
-        "site": "before/after example differs (app: \"Received customer complaints and solved network issues.\" both before and after — app before/after are identical, likely a placeholder; site uses a typo example). App wins on figures; before/after example: site version is better but not from the app — record as site-only."
+        "site": "before/after example fixed 2026-12-06: typo example (\"Recieved costumer complants and solved netwrok isues.\" → corrected sentence) now in app, site and data; previously identical in app/data. App wins on figures."
       },
       {
         "n": 9,
