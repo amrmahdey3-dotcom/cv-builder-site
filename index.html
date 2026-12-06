@@ -26,12 +26,14 @@
   --bg:#EEF2F7; --surface:#FFFFFF; --surface-2:#F5F8FB; --ink:#17222E; --muted:#4F6276;
   --line:#93AECB; --line-strong:#6E8AAD; --good:#067647; --good-bg:#DCFAE6;
   --warn:#B54708; --warn-bg:#FFFAEB; --bad:#B42318; --bad-bg:#FEF3F2; --accent:#0EA5E9;
+  --hero-a:#FFFFFF;--hero-b:#E7EEF8;--hero-b2:#E7EEF8;--hero-ink:#17222E;--hero-muted:#3A5069;--hero-line:rgba(16,35,63,.28);--hero-gold:#8A6100;--stat-bg:#FFFFFF;--stat-line:#B9C9DC;
 }
 html[data-theme="dark"]{
   --bg:#0B1424; --surface:#1E3355; --surface-2:#273F66; --ink:#E6EDF5; --muted:#A8BCD4;
   --line:#718DB3; --line-strong:#8FA9C9; --gold-text:#FFD666; --gold-soft:#2A2410;
   --good:#34D399; --good-bg:#0E3B2C; --warn:#FBBF24; --warn-bg:#3A2E0A; --bad:#F87171; --bad-bg:#3B1414;
   --accent:#38BDF8;
+  --hero-a:#10233F;--hero-b:#1F4E8C;--hero-b2:#0A1B33;--hero-ink:#FFFFFF;--hero-muted:#CFE0F2;--hero-line:rgba(255,255,255,.38);--hero-gold:#FFD666;--stat-bg:rgba(255,255,255,.12);--stat-line:rgba(255,255,255,.38);
 }
 html[data-theme="dark"] a{color:#8FB8F5}
 html[data-theme="dark"] section.block h2{color:#E6EDF5}
@@ -59,14 +61,14 @@ body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg
 a{color:var(--navy-700)}
 button,input,select,textarea{font:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 14px}
-header.site{background:linear-gradient(135deg,var(--navy-900),var(--navy-700));color:#fff;padding:14px 0;position:sticky;top:0;z-index:50}
+header.site{background:linear-gradient(135deg,var(--hero-a),var(--hero-b));color:var(--hero-ink);padding:14px 0;position:sticky;top:0;z-index:50}
 header.site .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:var(--fs-lead)}
 .brand-mark{width:48px;height:48px;border-radius:50%;flex:none}
-.brand-txt span{color:var(--gold)}
+.brand-txt span{color:var(--hero-gold)}
 nav.main{display:flex;gap:4px;flex-wrap:wrap;margin-inline-start:auto}
-nav.main a{color:#CFE0F2;text-decoration:none;padding:8px 10px;border-radius:8px;font-size:1rem;min-height:44px;display:inline-flex;align-items:center}
-nav.main a:hover{background:rgba(255,255,255,.12);color:#fff}
+nav.main a{color:var(--hero-muted);text-decoration:none;padding:8px 10px;border-radius:8px;font-size:1rem;min-height:44px;display:inline-flex;align-items:center}
+nav.main a:hover{background:var(--stat-bg);color:var(--hero-ink)}
 .langbtn{background:var(--gold);color:var(--navy-900);border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer;min-height:44px}
 /* Language dropdown (portal pattern, round 22) — 7 languages, 44px targets */
 .lang-wrap{position:relative;flex:none}
@@ -76,21 +78,22 @@ nav.main a:hover{background:rgba(255,255,255,.12);color:#fff}
 .lang-menu [role="menuitemradio"]:hover,.lang-menu [role="menuitemradio"]:focus-visible{background:var(--surface-2)}
 .lang-menu [role="menuitemradio"] .lang-check{visibility:hidden;color:var(--navy-700);font-weight:800}
 .lang-menu [role="menuitemradio"].on .lang-check{visibility:visible}
-.hero{background:var(--navy-900);color:#fff;padding:44px 0 36px}
+.hero{background:var(--hero-a);color:var(--hero-ink);padding:44px 0 36px}
 .hero h1{margin:.2em 0;font-size:var(--fs-h1);line-height:1.35}
-.hero h1 span{color:var(--gold)}
-.hero p.lead{color:#CFE0F2;max-width:640px;font-size:var(--fs-lead)}
+.hero h1 span{color:var(--hero-gold)}
+.hero p.lead{color:var(--hero-muted);max-width:640px;font-size:var(--fs-lead)}
 .hero .cta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 .btn{display:inline-block;background:var(--gold-500);color:var(--navy-900);border:0;border-radius:10px;padding:12px 20px;font-weight:700;cursor:pointer;text-decoration:none;min-height:48px}
 .btn:hover{filter:brightness(1.07)}
-.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.btn.ghost{background:transparent;color:var(--hero-ink);border:2px solid var(--hero-ink)}
+.btn.ghost:hover{background:var(--stat-bg)}
 .btn.navy{background:var(--navy-700);color:#fff}
 .btn.small{padding:8px 12px;min-height:44px;font-size:1rem}
 .btn.secondary{background:#fff;color:var(--navy-700);border:1px solid var(--line-strong)}
 .stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:10px 14px;min-width:120px}
-.stat b{display:block;font-size:var(--fs-h3);color:var(--gold)}
-.stat span{font-size:1rem;color:#CFE0F2}
+.stat{background:var(--stat-bg);border:1px solid var(--stat-line);border-radius:12px;padding:10px 14px;min-width:120px}
+.stat b{display:block;font-size:var(--fs-h3);color:var(--hero-gold)}
+.stat span{font-size:1rem;color:var(--hero-muted)}
 section.block{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;margin:22px 0;scroll-margin-top:157px}
 @media(max-width:1107px){section.block{scroll-margin-top:245px}}
 section.block h2{margin-top:0;color:var(--navy-900);font-size:var(--fs-h2)}
@@ -189,22 +192,22 @@ tr:nth-child(even) td{background:var(--surface-2)}
    prose into the stylesheet and the CSS parser drops the xnav rule that
    follows it. NOTE: never write a literal closing style tag inside a
    comment in this block — the HTML parser ends the style element there. */
-.amui-xnav{background:linear-gradient(135deg,var(--navy-900,#10233F),var(--navy-950,#0A1B33));color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,214,102,.35)}
+.amui-xnav{background:linear-gradient(135deg,var(--hero-a),var(--hero-b2));color:var(--hero-ink);position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,214,102,.35)}
 .amui-xnav-row{display:flex;align-items:center;gap:2px;max-width:1080px;margin:0 auto;padding:6px 12px;padding-inline-end:36px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
 .amui-xnav-row::-webkit-scrollbar{display:none}
-.amui-xnav-brand{font-weight:800;font-size:1rem;color:#fff;text-decoration:none;padding:6px 10px;flex:none}
-.amui-xnav-brand span{color:var(--gold,#FFD666)}
-.amui-xnav-row a.amui-xlink{color:var(--gold,#FFD666);text-decoration:none;padding:6px 9px;border-radius:8px;font-size:1rem;flex:none}
-.amui-xnav-row a.amui-xlink:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.amui-xnav-brand{font-weight:800;font-size:1rem;color:var(--hero-ink);text-decoration:none;padding:6px 10px;flex:none}
+.amui-xnav-brand span{color:var(--hero-gold)}
+.amui-xnav-row a.amui-xlink{color:var(--hero-gold);text-decoration:none;padding:6px 9px;border-radius:8px;font-size:1rem;flex:none}
+.amui-xnav-row a.amui-xlink:hover{background:var(--stat-bg);color:var(--hero-ink);text-decoration:none}
 .amui-xnav-row a.amui-xlink[aria-current="page"]{background:#FFD666;color:#0B1424;font-weight:700}
-.amui-xnav-sep{color:rgba(255,255,255,.6);flex:none;padding:0 2px}
-.amui-xfoot{background:linear-gradient(135deg,var(--navy-900,#10233F),var(--navy-950,#0A1B33));color:#CFE0F2;margin-top:32px}
+.amui-xnav-sep{color:var(--hero-line);flex:none;padding:0 2px}
+.amui-xfoot{background:linear-gradient(135deg,var(--hero-a),var(--hero-b2));color:var(--hero-muted);margin-top:32px}
 .amui-xfoot-inner{max-width:1080px;margin:0 auto;padding:20px 16px 24px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
 .amui-xfoot-links{display:flex;flex-wrap:wrap;gap:6px 16px}
-.amui-xfoot a{color:var(--gold,#FFD666);text-decoration:none;font-size:1rem;display:inline-flex;align-items:center;min-height:44px}
-.amui-xfoot a:hover{color:#fff;text-decoration:underline}
-.amui-xfoot-credit{font-size:1rem;color:#CFE0F2}
-.amui-xfoot-credit b{color:#fff}
+.amui-xfoot a{color:var(--hero-gold);text-decoration:none;font-size:1rem;display:inline-flex;align-items:center;min-height:44px}
+.amui-xfoot a:hover{color:var(--hero-ink);text-decoration:underline}
+.amui-xfoot-credit{font-size:1rem;color:var(--hero-muted)}
+.amui-xfoot-credit b{color:var(--hero-ink)}
 
 
 /* AMUI shared snippet (shared/amui-shared-snippet.css v1) — :root brace fixed on inject, see report */
@@ -337,7 +340,7 @@ a.btn{display:inline-block}
 <style>@media(pointer:coarse){button,.btn{min-height:44px!important;min-width:44px!important}a.btn{display:inline-flex;align-items:center;justify-content:center}}</style>
 <style>
 :root{--brand-2:#2E6DB4;--accent-soft:#E3EFFB;--shadow-lg:0 12px 32px rgba(10,27,51,.22)}
-html[data-theme="dark"]{--brand:#7FB3F7;--brand-2:#8FC1FF;--accent-soft:#1D3557;--shadow-lg:0 12px 32px rgba(0,0,0,.5)}
+html[data-theme="dark"]{color-scheme:dark;--brand:#7FB3F7;--brand-2:#8FC1FF;--accent-soft:#1D3557;--shadow-lg:0 12px 32px rgba(0,0,0,.5)}html[data-theme="dark"] input,html[data-theme="dark"] select,html[data-theme="dark"] textarea{background-color:#24385a;color:var(--ink);border-color:#8FA9C9}html[data-theme="dark"] input:-webkit-autofill{-webkit-box-shadow:0 0 0 60px #24385a inset;-webkit-text-fill-color:var(--ink);caret-color:var(--ink)}
 html[data-theme="dark"] .amr-dd-check{color:var(--gold)}
 .amr-dd-btn{padding:11px 12px}
 
@@ -387,7 +390,6 @@ body.dark .amr-dd-check{color:var(--gold)}
    Selected controls use a gold ring plus a check badge in both themes. */
 .card,.app-card,section.block,.stat{box-shadow:0 1px 4px rgba(16,35,63,.10)}
 html[data-theme="dark"] .card,html[data-theme="dark"] .app-card,html[data-theme="dark"] section.block{box-shadow:0 2px 10px rgba(0,0,0,.45)}
-.stat{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.32)}
 :focus-visible{outline:3px solid #B97F06;outline-offset:2px}
 html[data-theme="dark"] :focus-visible{outline-color:#FFD666}
 .filter-btn.active,.btn.active,.chip.on{background:#FDF3D7;color:#17222E;border-color:#B97E10;box-shadow:inset 0 0 0 2px #B97E10}
@@ -398,7 +400,7 @@ html[data-theme="dark"] .filter-btn.active,html[data-theme="dark"] .btn.active,h
 ::placeholder{color:#5B6B7C;opacity:1}
 html[data-theme="dark"] ::placeholder{color:#A8BCD4;opacity:1}
 html[data-theme="dark"] a.btn{color:#10233F}
-html[data-theme="dark"] a.btn.ghost{color:#fff}
+html[data-theme="dark"] a.btn.ghost{color:var(--hero-ink)}
 html[data-theme="dark"] a.btn.active{color:#EEF4FB}
 #cvPreview{color:#17222E;--muted:#5B6B7C;--line:#DBE2EA;--line-strong:#C3CEDB;overflow-wrap:break-word}
 #cvPreview a{color:#1F4E8C}
@@ -453,32 +455,6 @@ html[data-theme="dark"] .miss-chip{border-color:#F87171}
 .amr-theme-switch[aria-checked="true"] .amr-ts-k-moon{display:block}
 .amr-theme-switch:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 @media (prefers-reduced-motion: reduce){.amr-ts-knob,.amr-ts-track{transition:none}}
-</style>
-<style>
-/* Light-mode top block: the shared cross-links bar, the site header and the hero.
-   Added 2026-12-04 so the top of the page follows the theme instead of staying
-   hard-coded navy while everything under it turns light. Dark mode untouched. */
-html[data-theme="light"] nav.amui-xnav{background:#FFFFFF;color:#17222E;border-bottom:1px solid var(--line,#93AECB)}
-html[data-theme="light"] nav.amui-xnav .amui-xnav-brand{color:var(--navy-900,#10233F)}
-html[data-theme="light"] nav.amui-xnav .amui-xnav-brand span{color:#7A5B00}
-html[data-theme="light"] nav.amui-xnav .amui-xnav-sep{color:#4F6276}
-html[data-theme="light"] nav.amui-xnav .amui-xlink{color:#0B4F8A}
-html[data-theme="light"] nav.amui-xnav .amui-xlink:hover{background:rgba(16,35,63,.08);color:#10233F}
-html[data-theme="light"] nav.amui-xnav .amui-xlink[aria-current="page"]{background:#FFD666;color:#0B1424;box-shadow:inset 0 -2px 0 #B8860B}
-html[data-theme="light"] header.site{background:linear-gradient(135deg,#FFFFFF,#E7EFFA);color:#17222E;border-bottom:1px solid var(--line,#93AECB)}
-html[data-theme="light"] header.site .brand{color:#10233F}
-html[data-theme="light"] header.site .brand-txt span{color:#7A5B00}
-html[data-theme="light"] header.site nav.main a{color:#1E4E7C}
-html[data-theme="light"] header.site nav.main a:hover{background:rgba(16,35,63,.08);color:#10233F}
-html[data-theme="light"] header.site .amr-theme-switch{color:#10233F}
-html[data-theme="light"] .hero{background:var(--surface-2,#F5F8FB);color:#17222E;border-bottom:1px solid var(--line,#93AECB)}
-html[data-theme="light"] .hero h1 span{color:#7A5B00}
-html[data-theme="light"] .hero p.lead{color:#4F6276}
-html[data-theme="light"] .hero .stat{background:#FFFFFF;border-color:var(--line,#93AECB)}
-html[data-theme="light"] .hero .stat b{color:#7A5B00}
-html[data-theme="light"] .hero .stat span{color:#4F6276}
-html[data-theme="light"] .hero a.btn.ghost{background:transparent;color:#10233F;border-color:#10233F}
-html[data-theme="light"] .hero a.btn.ghost:hover{background:rgba(16,35,63,.06)}
 </style>
 <link rel="stylesheet" href="https://amrmahdey3-dotcom.github.io/apps/print.css" media="all">
 <style id="amr-lang-unify">
